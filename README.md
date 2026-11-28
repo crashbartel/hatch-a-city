@@ -76,6 +76,11 @@ Size: 151 Luau modules, about 102,000 lines.
 Some scripts and notes mention local folders such as `D:\Vault\Roblox\Hatch a City Dev`; that was the project root
 on the development PC.
 
+## Credits
+
+The game's buttons, panels and other UI components come from **UIPack Plus by sebattfg**, a purchased, proprietary
+UI pack. Its licence does not allow redistribution, so none of its files are in this repository.
+
 ## Licence
 
 No open-source licence is attached. The code and art are shown for review.
