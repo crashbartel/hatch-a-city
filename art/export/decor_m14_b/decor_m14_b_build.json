@@ -1,0 +1,746 @@
+{
+ "format": "hac-decor-m14b-build/1",
+ "generator": "art/blender/hac_decor_m14_b.py",
+ "kit": "art/blender/hac_suburban_kit.py",
+ "kitVersion": "1.2",
+ "blender": "5.2.2 LTS",
+ "palette": {
+  "file": "hac_decor_m14_b_palette.png",
+  "size": [
+   512,
+   512
+  ],
+  "columns": 64,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "roof_slate",
+    "hex": "#5D7391",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.0078125,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_slate_dark",
+    "hex": "#455672",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.0234375,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal",
+    "hex": "#51555F",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.0390625,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal_dark",
+    "hex": "#3A3D45",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.0546875,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_cream",
+    "hex": "#F3E4C4",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.0703125,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_sage",
+    "hex": "#AFC49E",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.0859375,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_blue",
+    "hex": "#97B1CC",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.1015625,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_grey",
+    "hex": "#C2B6A6",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.1171875,
+     0.5
+    ]
+   },
+   {
+    "name": "shingle_honey",
+    "hex": "#D2A877",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.1328125,
+     0.5
+    ]
+   },
+   {
+    "name": "trim_white",
+    "hex": "#FBF8F0",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.1484375,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_light",
+    "hex": "#CFC5B4",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.1640625,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_dark",
+    "hex": "#978B7C",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.1796875,
+     0.5
+    ]
+   },
+   {
+    "name": "brick",
+    "hex": "#B9654B",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.1953125,
+     0.5
+    ]
+   },
+   {
+    "name": "porch_wood",
+    "hex": "#BE8758",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.2109375,
+     0.5
+    ]
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#7A5238",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.2265625,
+     0.5
+    ]
+   },
+   {
+    "name": "door_red",
+    "hex": "#C9483E",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.2421875,
+     0.5
+    ]
+   },
+   {
+    "name": "door_teal",
+    "hex": "#3F8F8B",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.2578125,
+     0.5
+    ]
+   },
+   {
+    "name": "door_navy",
+    "hex": "#3A5684",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.2734375,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_green",
+    "hex": "#50805C",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.2890625,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_navy",
+    "hex": "#3E5276",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.3046875,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_dark",
+    "hex": "#3E5876",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.3203125,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_light",
+    "hex": "#A9D3E7",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.3359375,
+     0.5
+    ]
+   },
+   {
+    "name": "lawn",
+    "hex": "#8DC765",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.3515625,
+     0.5
+    ]
+   },
+   {
+    "name": "hedge",
+    "hex": "#56A24A",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.3671875,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3D7D39",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.3828125,
+     0.5
+    ]
+   },
+   {
+    "name": "maple",
+    "hex": "#E9783D",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.3984375,
+     0.5
+    ]
+   },
+   {
+    "name": "maple_dark",
+    "hex": "#C35B2F",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.4140625,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_pink",
+    "hex": "#F592B3",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.4296875,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_yellow",
+    "hex": "#FFD65F",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.4453125,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_lilac",
+    "hex": "#B89DEA",
+    "column": 29,
+    "emissive": false,
+    "uv": [
+     0.4609375,
+     0.5
+    ]
+   },
+   {
+    "name": "path_stone",
+    "hex": "#D8CDBA",
+    "column": 30,
+    "emissive": false,
+    "uv": [
+     0.4765625,
+     0.5
+    ]
+   },
+   {
+    "name": "concrete",
+    "hex": "#C9C3B8",
+    "column": 31,
+    "emissive": false,
+    "uv": [
+     0.4921875,
+     0.5
+    ]
+   },
+   {
+    "name": "metal",
+    "hex": "#4C505B",
+    "column": 32,
+    "emissive": false,
+    "uv": [
+     0.5078125,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 33,
+    "emissive": false,
+    "uv": [
+     0.5234375,
+     0.5
+    ]
+   },
+   {
+    "name": "hair",
+    "hex": "#6E4428",
+    "column": 34,
+    "emissive": false,
+    "uv": [
+     0.5390625,
+     0.5
+    ]
+   },
+   {
+    "name": "shirt",
+    "hex": "#5C90D8",
+    "column": 35,
+    "emissive": false,
+    "uv": [
+     0.5546875,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 36,
+    "emissive": false,
+    "uv": [
+     0.5703125,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFC85E",
+    "column": 37,
+    "emissive": true,
+    "uv": [
+     0.5859375,
+     0.5
+    ]
+   },
+   {
+    "name": "lit_warm",
+    "hex": "#FFAA4A",
+    "column": 38,
+    "emissive": true,
+    "uv": [
+     0.6015625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_timber_dark",
+    "hex": "#6E4729",
+    "column": 39,
+    "emissive": false,
+    "uv": [
+     0.6171875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_timber",
+    "hex": "#A8703F",
+    "column": 40,
+    "emissive": false,
+    "uv": [
+     0.6328125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_timber_light",
+    "hex": "#C9965E",
+    "column": 41,
+    "emissive": false,
+    "uv": [
+     0.6484375,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_hedge_light",
+    "hex": "#6BB650",
+    "column": 42,
+    "emissive": false,
+    "uv": [
+     0.6640625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_hedge",
+    "hex": "#3B8C40",
+    "column": 43,
+    "emissive": false,
+    "uv": [
+     0.6796875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_hedge_dark",
+    "hex": "#275C31",
+    "column": 44,
+    "emissive": false,
+    "uv": [
+     0.6953125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_stone",
+    "hex": "#AAA196",
+    "column": 45,
+    "emissive": false,
+    "uv": [
+     0.7109375,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_stone_dark",
+    "hex": "#7C746B",
+    "column": 46,
+    "emissive": false,
+    "uv": [
+     0.7265625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_iron",
+    "hex": "#353841",
+    "column": 47,
+    "emissive": false,
+    "uv": [
+     0.7421875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_iron_dark",
+    "hex": "#24262D",
+    "column": 48,
+    "emissive": false,
+    "uv": [
+     0.7578125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_gold",
+    "hex": "#E0B04A",
+    "column": 49,
+    "emissive": false,
+    "uv": [
+     0.7734375,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_red",
+    "hex": "#C8433F",
+    "column": 50,
+    "emissive": false,
+    "uv": [
+     0.7890625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_red_dark",
+    "hex": "#962F2E",
+    "column": 51,
+    "emissive": false,
+    "uv": [
+     0.8046875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_green",
+    "hex": "#2F7D4E",
+    "column": 52,
+    "emissive": false,
+    "uv": [
+     0.8203125,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_gold",
+    "hex": "#EDBB3F",
+    "column": 53,
+    "emissive": false,
+    "uv": [
+     0.8359375,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_blue",
+    "hex": "#5D86C2",
+    "column": 54,
+    "emissive": false,
+    "uv": [
+     0.8515625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_kraft",
+    "hex": "#D2A064",
+    "column": 55,
+    "emissive": false,
+    "uv": [
+     0.8671875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_string",
+    "hex": "#26352B",
+    "column": 56,
+    "emissive": false,
+    "uv": [
+     0.8828125,
+     0.5
+    ]
+   },
+   {
+    "name": "wn_snow",
+    "hex": "#F2F6FC",
+    "column": 57,
+    "emissive": false,
+    "uv": [
+     0.8984375,
+     0.5
+    ]
+   },
+   {
+    "name": "wn_snow_shade",
+    "hex": "#D6E0EE",
+    "column": 58,
+    "emissive": false,
+    "uv": [
+     0.9140625,
+     0.5
+    ]
+   },
+   {
+    "name": "wn_snow_deep",
+    "hex": "#BAC8DC",
+    "column": 59,
+    "emissive": false,
+    "uv": [
+     0.9296875,
+     0.5
+    ]
+   }
+  ]
+ },
+ "pieces": {
+  "dc_string_lights": {
+   "obj": "obj/dc_string_lights.obj",
+   "fbx": "fbx/dc_string_lights.fbx",
+   "objects": {
+    "dc_string_lights_Base": {
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_gold",
+      "dc_stone",
+      "dc_stone_dark",
+      "dc_timber",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_red",
+      "xm_string"
+     ]
+    },
+    "dc_string_lights_stage1_lights": {
+     "group": "stage1_lights",
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ]
+    }
+   }
+  },
+  "dc_lantern_stand": {
+   "obj": "obj/dc_lantern_stand.obj",
+   "fbx": "fbx/dc_lantern_stand.fbx",
+   "objects": {
+    "dc_lantern_stand_Base": {
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_timber",
+      "dc_timber_dark",
+      "dc_timber_light",
+      "xm_red_dark",
+      "xm_string"
+     ]
+    },
+    "dc_lantern_stand_stage1_lights": {
+     "group": "stage1_lights",
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ]
+    }
+   }
+  },
+  "dc_twinkle_bush": {
+   "obj": "obj/dc_twinkle_bush.obj",
+   "fbx": "fbx/dc_twinkle_bush.fbx",
+   "objects": {
+    "dc_twinkle_bush_Base": {
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_hedge",
+      "dc_hedge_dark",
+      "dc_hedge_light"
+     ]
+    },
+    "dc_twinkle_bush_stage1_lights": {
+     "group": "stage1_lights",
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ]
+    }
+   }
+  },
+  "dc_gift_pile": {
+   "obj": "obj/dc_gift_pile.obj",
+   "fbx": "fbx/dc_gift_pile.fbx",
+   "objects": {
+    "dc_gift_pile_Base": {
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "trim_white",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_kraft",
+      "xm_red"
+     ]
+    }
+   }
+  },
+  "dc_snow_sled": {
+   "obj": "obj/dc_snow_sled.obj",
+   "fbx": "fbx/dc_snow_sled.fbx",
+   "objects": {
+    "dc_snow_sled_Base": {
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_iron",
+      "dc_timber",
+      "dc_timber_dark",
+      "wn_snow",
+      "wn_snow_shade",
+      "xm_red"
+     ]
+    }
+   }
+  },
+  "dc_snow_fort": {
+   "obj": "obj/dc_snow_fort.obj",
+   "fbx": "fbx/dc_snow_fort.fbx",
+   "objects": {
+    "dc_snow_fort_Base": {
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "wn_snow",
+      "wn_snow_deep",
+      "wn_snow_shade"
+     ]
+    }
+   }
+  }
+ }
+}

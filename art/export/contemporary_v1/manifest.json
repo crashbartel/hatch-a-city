@@ -1,0 +1,2476 @@
+{
+ "format": "hac-contemporary-v1/1",
+ "theme": "contemporary",
+ "part": "contemporary",
+ "generator": "art/blender/hac_contemporary_v1.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/contemporary_v1/",
+ "texture": "rbxasset://HAC/contemporary_v1/hac_contemporary_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "concrete_white",
+   "hex": "#F7F6F2",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "concrete_grey",
+   "hex": "#BFC3C7",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "glass_sky",
+   "hex": "#9CCBE4",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "glass_teal",
+   "hex": "#3E8CA4",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "glass_deep",
+   "hex": "#2D5878",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "bronze",
+   "hex": "#5A4A3E",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "steel",
+   "hex": "#AEB6C0",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "wood_soffit",
+   "hex": "#C99766",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "roof_garden",
+   "hex": "#84C25B",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "garden_dark",
+   "hex": "#4A9244",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "pool",
+   "hex": "#4CC9E0",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "paving",
+   "hex": "#D6D3CB",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "rail_glass",
+   "hex": "#BEDDEA",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "lit_amber",
+   "hex": "#E8892F",
+   "column": 52,
+   "emissive": true
+  }
+ ],
+ "buildings": {
+  "ct_glass_bungalow": {
+   "name": "Glass Bungalow",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "ct_glass_bungalow_Base": {
+     "mesh": "ct_glass_bungalow_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 498,
+     "verts": 980,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       5.45,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      5.45,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_grey",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "lawn",
+      "paving",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_glass_bungalow_stage1_lights": {
+     "mesh": "ct_glass_bungalow_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 36,
+     "verts": 72,
+     "bbox": [
+      [
+       -1.267,
+       0.6,
+       -0.95
+      ],
+      [
+       2.265,
+       4.348,
+       0.85
+      ]
+     ],
+     "size": [
+      3.532,
+      3.748,
+      1.8
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_glass_bungalow_stage2_extras": {
+     "mesh": "ct_glass_bungalow_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 130,
+     "verts": 324,
+     "bbox": [
+      [
+       -3.171,
+       0.149,
+       -3.638
+      ],
+      [
+       3.186,
+       3.138,
+       -0.973
+      ]
+     ],
+     "size": [
+      6.357,
+      2.989,
+      2.665
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      247,
+      246,
+      242
+     ],
+     "colours": [
+      "concrete_white",
+      "garden_dark",
+      "hedge",
+      "leaf_dark",
+      "roof_garden",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ct_glass_bungalow_stage3_resident": {
+     "mesh": "ct_glass_bungalow_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       1.305,
+       0.52,
+       -1.748
+      ],
+      [
+       2.095,
+       1.66,
+       -1.352
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "pool",
+      "skin"
+     ]
+    }
+   },
+   "tris": 816,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.638
+    ],
+    [
+     3.6,
+     5.45,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    5.45,
+    7.238
+   ],
+   "subset": "contemporary"
+  },
+  "ct_cube_house": {
+   "name": "Cube House",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "ct_cube_house_Base": {
+     "mesh": "ct_cube_house_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 400,
+     "verts": 792,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       6.71,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      6.71,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "lawn",
+      "paving",
+      "rail_glass",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_cube_house_stage1_lights": {
+     "mesh": "ct_cube_house_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       0.97,
+       4.02,
+       -1.615
+      ],
+      [
+       2.43,
+       5.28,
+       -1.585
+      ]
+     ],
+     "size": [
+      1.46,
+      1.26,
+      0.03
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_cube_house_stage2_extras": {
+     "mesh": "ct_cube_house_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 164,
+     "verts": 396,
+     "bbox": [
+      [
+       -3.276,
+       0.149,
+       -3.355
+      ],
+      [
+       3.186,
+       7.45,
+       1.95
+      ]
+     ],
+     "size": [
+      6.462,
+      7.301,
+      5.305
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      191,
+      195,
+      199
+     ],
+     "colours": [
+      "concrete_grey",
+      "concrete_white",
+      "garden_dark",
+      "hedge",
+      "leaf_dark",
+      "roof_garden",
+      "steel",
+      "trim_white",
+      "wood_dark",
+      "wood_soffit"
+     ]
+    },
+    "ct_cube_house_stage3_resident": {
+     "mesh": "ct_cube_house_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       1.355,
+       0.2,
+       -1.548
+      ],
+      [
+       2.145,
+       1.34,
+       -1.152
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "flower_lilac",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 728,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     7.45,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    7.45,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_courtyard_home": {
+   "name": "Courtyard Home",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "ct_courtyard_home_Base": {
+     "mesh": "ct_courtyard_home_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 636,
+     "verts": 1264,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       5.52,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      5.52,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "lawn",
+      "paving",
+      "pool",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_courtyard_home_stage1_lights": {
+     "mesh": "ct_courtyard_home_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 24,
+     "verts": 48,
+     "bbox": [
+      [
+       -1.475,
+       0.282,
+       0.725
+      ],
+      [
+       0.317,
+       3.062,
+       1.18
+      ]
+     ],
+     "size": [
+      1.792,
+      2.78,
+      0.455
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_courtyard_home_stage2_extras": {
+     "mesh": "ct_courtyard_home_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 180,
+     "verts": 468,
+     "bbox": [
+      [
+       -3.04,
+       0.152,
+       -3.394
+      ],
+      [
+       3.3,
+       5.19,
+       0.5
+      ]
+     ],
+     "size": [
+      6.34,
+      5.038,
+      3.894
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      74,
+      146,
+      68
+     ],
+     "colours": [
+      "garden_dark",
+      "leaf_dark",
+      "roof_garden",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ct_courtyard_home_stage3_resident": {
+     "mesh": "ct_courtyard_home_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       -1.245,
+       0.24,
+       -1.598
+      ],
+      [
+       -0.455,
+       1.38,
+       -1.202
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "flower_yellow",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 992,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     5.52,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    5.52,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_cantilever_villa": {
+   "name": "Cantilever Villa",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "ct_cantilever_villa_Base": {
+     "mesh": "ct_cantilever_villa_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 622,
+     "verts": 1236,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       8.75,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      8.75,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "lawn",
+      "paving",
+      "pool",
+      "rail_glass",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_cantilever_villa_stage1_lights": {
+     "mesh": "ct_cantilever_villa_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 48,
+     "verts": 96,
+     "bbox": [
+      [
+       -1.733,
+       0.3,
+       -2.715
+      ],
+      [
+       3.03,
+       7.47,
+       1.1
+      ]
+     ],
+     "size": [
+      4.763,
+      7.17,
+      3.815
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_cantilever_villa_stage2_extras": {
+     "mesh": "ct_cantilever_villa_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 210,
+     "verts": 468,
+     "bbox": [
+      [
+       -3.266,
+       0.152,
+       -3.331
+      ],
+      [
+       2.86,
+       7.55,
+       2.06
+      ]
+     ],
+     "size": [
+      6.126,
+      7.398,
+      5.39
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      191,
+      195,
+      199
+     ],
+     "colours": [
+      "concrete_grey",
+      "garden_dark",
+      "leaf_dark",
+      "roof_garden",
+      "steel",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ct_cantilever_villa_stage3_resident": {
+     "mesh": "ct_cantilever_villa_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 334,
+     "bbox": [
+      [
+       2.005,
+       6.06,
+       -0.398
+      ],
+      [
+       2.795,
+       7.2,
+       -0.002
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      72,
+      62
+     ],
+     "colours": [
+      "door_red",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1032,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     8.75,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    8.75,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_skyline_duplex": {
+   "name": "Skyline Duplex",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "ct_skyline_duplex_Base": {
+     "mesh": "ct_skyline_duplex_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 806,
+     "verts": 1604,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.26,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.26,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "lawn",
+      "paving",
+      "rail_glass",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_skyline_duplex_stage1_lights": {
+     "mesh": "ct_skyline_duplex_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 48,
+     "verts": 96,
+     "bbox": [
+      [
+       -2.9,
+       0.302,
+       -1.4
+      ],
+      [
+       3.415,
+       7.982,
+       2.705
+      ]
+     ],
+     "size": [
+      6.315,
+      7.68,
+      4.105
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_skyline_duplex_stage2_extras": {
+     "mesh": "ct_skyline_duplex_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 228,
+     "verts": 564,
+     "bbox": [
+      [
+       -3.05,
+       0.2,
+       -3.25
+      ],
+      [
+       3.05,
+       9.85,
+       1.74
+      ]
+     ],
+     "size": [
+      6.1,
+      9.65,
+      4.99
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      191,
+      195,
+      199
+     ],
+     "colours": [
+      "concrete_grey",
+      "concrete_white",
+      "garden_dark",
+      "leaf_dark",
+      "roof_garden",
+      "steel",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ct_skyline_duplex_stage3_resident": {
+     "mesh": "ct_skyline_duplex_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       1.605,
+       2.95,
+       -1.948
+      ],
+      [
+       2.395,
+       4.09,
+       -1.552
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "shirt",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1234,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.85,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.85,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_garden_pavilion": {
+   "name": "Garden Pavilion",
+   "family": "Green",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "ct_garden_pavilion_Base": {
+     "mesh": "ct_garden_pavilion_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 624,
+     "verts": 1296,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.023,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.023,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "garden_dark",
+      "glass_sky",
+      "glass_teal",
+      "lawn",
+      "paving",
+      "pool",
+      "roof_garden",
+      "steel",
+      "wood_dark",
+      "wood_soffit"
+     ]
+    },
+    "ct_garden_pavilion_stage1_lights": {
+     "mesh": "ct_garden_pavilion_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 84,
+     "verts": 168,
+     "bbox": [
+      [
+       -3.15,
+       0.3,
+       -3.48
+      ],
+      [
+       0.93,
+       6.8,
+       1.38
+      ]
+     ],
+     "size": [
+      4.08,
+      6.5,
+      4.86
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_garden_pavilion_stage2_extras": {
+     "mesh": "ct_garden_pavilion_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 254,
+     "verts": 576,
+     "bbox": [
+      [
+       -2.98,
+       0.2,
+       -3.379
+      ],
+      [
+       3.4,
+       5.262,
+       2.933
+      ]
+     ],
+     "size": [
+      6.38,
+      5.062,
+      6.312
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      191,
+      195,
+      199
+     ],
+     "colours": [
+      "concrete_grey",
+      "concrete_white",
+      "garden_dark",
+      "leaf_dark",
+      "roof_garden",
+      "steel",
+      "trim_white",
+      "wood_dark",
+      "wood_soffit"
+     ]
+    },
+    "ct_garden_pavilion_stage3_resident": {
+     "mesh": "ct_garden_pavilion_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       1.305,
+       0.25,
+       -0.798
+      ],
+      [
+       2.095,
+       1.39,
+       -0.402
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "pool",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1114,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.023,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.023,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_terrace_tower": {
+   "name": "Terrace Tower",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "ct_terrace_tower_Base": {
+     "mesh": "ct_terrace_tower_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1272,
+     "verts": 2528,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       14.38,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      14.38,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_grey",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "paving",
+      "pool",
+      "rail_glass",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_terrace_tower_stage1_lights": {
+     "mesh": "ct_terrace_tower_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 156,
+     "verts": 312,
+     "bbox": [
+      [
+       -3.48,
+       0.296,
+       -1.35
+      ],
+      [
+       2.25,
+       14.04,
+       3.48
+      ]
+     ],
+     "size": [
+      5.73,
+      13.744,
+      4.83
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_terrace_tower_stage2_extras": {
+     "mesh": "ct_terrace_tower_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 374,
+     "verts": 872,
+     "bbox": [
+      [
+       -2.433,
+       0.2,
+       -3.442
+      ],
+      [
+       3.374,
+       13.86,
+       1.16
+      ]
+     ],
+     "size": [
+      5.806,
+      13.66,
+      4.602
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      191,
+      195,
+      199
+     ],
+     "colours": [
+      "concrete_grey",
+      "garden_dark",
+      "hedge",
+      "leaf_dark",
+      "roof_garden",
+      "steel",
+      "trim_white",
+      "wood_dark",
+      "wood_soffit"
+     ]
+    },
+    "ct_terrace_tower_stage3_resident": {
+     "mesh": "ct_terrace_tower_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 332,
+     "bbox": [
+      [
+       1.305,
+       3.8,
+       -1.798
+      ],
+      [
+       2.095,
+       4.94,
+       -1.402
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "pool",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1954,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.38,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    14.38,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_infinity_residence": {
+   "name": "Infinity Residence",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "ct_infinity_residence_Base": {
+     "mesh": "ct_infinity_residence_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 974,
+     "verts": 1940,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       12.95,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      12.95,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "lawn",
+      "paving",
+      "pool",
+      "rail_glass",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_infinity_residence_stage1_lights": {
+     "mesh": "ct_infinity_residence_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 72,
+     "verts": 144,
+     "bbox": [
+      [
+       -3.415,
+       0.31,
+       -0.95
+      ],
+      [
+       0.4,
+       12.128,
+       1.58
+      ]
+     ],
+     "size": [
+      3.815,
+      11.818,
+      2.53
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_infinity_residence_stage2_extras": {
+     "mesh": "ct_infinity_residence_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 236,
+     "verts": 540,
+     "bbox": [
+      [
+       -3.271,
+       0.152,
+       -3.455
+      ],
+      [
+       3.45,
+       12.375,
+       0.76
+      ]
+     ],
+     "size": [
+      6.721,
+      12.223,
+      4.215
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      191,
+      195,
+      199
+     ],
+     "colours": [
+      "concrete_grey",
+      "garden_dark",
+      "leaf_dark",
+      "roof_garden",
+      "steel",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ct_infinity_residence_stage3_resident": {
+     "mesh": "ct_infinity_residence_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 328,
+     "bbox": [
+      [
+       -2.395,
+       5.4,
+       -1.048
+      ],
+      [
+       -1.605,
+       6.54,
+       -0.652
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      72,
+      62
+     ],
+     "colours": [
+      "door_red",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1434,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     12.95,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    12.95,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_atrium_lofts": {
+   "name": "Atrium Gallery Lofts",
+   "family": "Shop",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "ct_atrium_lofts_Base": {
+     "mesh": "ct_atrium_lofts_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1214,
+     "verts": 2412,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       14.0,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      14.0,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "paving",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ]
+    },
+    "ct_atrium_lofts_stage1_lights": {
+     "mesh": "ct_atrium_lofts_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 132,
+     "verts": 264,
+     "bbox": [
+      [
+       -2.93,
+       0.296,
+       -1.45
+      ],
+      [
+       2.93,
+       12.41,
+       -0.685
+      ]
+     ],
+     "size": [
+      5.86,
+      12.114,
+      0.765
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_atrium_lofts_stage2_extras": {
+     "mesh": "ct_atrium_lofts_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 252,
+     "verts": 552,
+     "bbox": [
+      [
+       -2.92,
+       0.2,
+       -3.437
+      ],
+      [
+       2.97,
+       13.505,
+       1.677
+      ]
+     ],
+     "size": [
+      5.89,
+      13.305,
+      5.114
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_grey",
+      "concrete_white",
+      "garden_dark",
+      "leaf_dark",
+      "roof_garden",
+      "steel",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ct_atrium_lofts_stage3_resident": {
+     "mesh": "ct_atrium_lofts_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 328,
+     "bbox": [
+      [
+       0.605,
+       0.2,
+       -2.098
+      ],
+      [
+       1.395,
+       1.34,
+       -1.702
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "flower_pink",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1750,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.0,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    14.0,
+    7.2
+   ],
+   "subset": "contemporary"
+  },
+  "ct_skygarden_tower": {
+   "name": "Skygarden Tower",
+   "family": "Green",
+   "rarity": "Mythic",
+   "signature": "contemporary_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "ct_skygarden_tower_Base": {
+     "mesh": "ct_skygarden_tower_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1452,
+     "verts": 2952,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       18.45,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      18.45,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      90,
+      74,
+      62
+     ],
+     "colours": [
+      "bronze",
+      "concrete_grey",
+      "concrete_white",
+      "garden_dark",
+      "glass_deep",
+      "glass_sky",
+      "glass_teal",
+      "leaf_dark",
+      "paving",
+      "pool",
+      "roof_garden",
+      "steel",
+      "wood_dark",
+      "wood_soffit"
+     ]
+    },
+    "ct_skygarden_tower_stage1_lights": {
+     "mesh": "ct_skygarden_tower_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 288,
+     "verts": 576,
+     "bbox": [
+      [
+       -2.25,
+       0.334,
+       -0.95
+      ],
+      [
+       1.85,
+       17.9,
+       3.05
+      ]
+     ],
+     "size": [
+      4.1,
+      17.566,
+      4.0
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      232,
+      137,
+      47
+     ],
+     "colours": [
+      "lit_amber"
+     ]
+    },
+    "ct_skygarden_tower_stage2_extras": {
+     "mesh": "ct_skygarden_tower_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 316,
+     "verts": 792,
+     "bbox": [
+      [
+       -3.076,
+       0.2,
+       -3.36
+      ],
+      [
+       3.4,
+       15.238,
+       2.957
+      ]
+     ],
+     "size": [
+      6.476,
+      15.038,
+      6.317
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      74,
+      146,
+      68
+     ],
+     "colours": [
+      "garden_dark",
+      "hedge",
+      "roof_garden",
+      "wood_dark",
+      "wood_soffit"
+     ]
+    },
+    "ct_skygarden_tower_stage3_resident": {
+     "mesh": "ct_skygarden_tower_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 344,
+     "bbox": [
+      [
+       -0.895,
+       8.4,
+       -0.748
+      ],
+      [
+       -0.105,
+       9.54,
+       -0.352
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "pool",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2208,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     18.45,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    18.45,
+    7.2
+   ],
+   "subset": "contemporary",
+   "signatureNote": "themed signature `contemporary_mythic`: NO Anim parts on purpose (whole-model effect, src/client/Signature.luau / worker 21)."
+  }
+ },
+ "copy": "art/export/contemporary_v1/rbxmesh/*.mesh + art/export/contemporary_v1/hac_contemporary_palette.png into <Studio content>/HAC/contemporary_v1/ (one flat folder)",
+ "order": [
+  "ct_glass_bungalow",
+  "ct_cube_house",
+  "ct_courtyard_home",
+  "ct_cantilever_villa",
+  "ct_skyline_duplex",
+  "ct_garden_pavilion",
+  "ct_terrace_tower",
+  "ct_infinity_residence",
+  "ct_atrium_lofts",
+  "ct_skygarden_tower"
+ ],
+ "heightBands": {
+  "Common": [
+   5.0,
+   8.0
+  ],
+  "Rare": [
+   8.5,
+   10.0
+  ],
+  "Legendary": [
+   12.0,
+   14.5
+  ],
+  "Mythic": [
+   17.0,
+   18.5
+  ]
+ }
+}

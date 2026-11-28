@@ -1,0 +1,265 @@
+{
+ "format": "hac-vfx-v2/1",
+ "generator": "art/blender/hac_vfx_v2.py",
+ "blender": "5.2.2 LTS",
+ "mesh_id_prefix": "rbxasset://HAC/vfx_v2/",
+ "texture": "rbxasset://textures/whiteCircle.png",
+ "texture_note": "no painted texture: engine whiteCircle.png, every UV inside [0.30, 0.70]^2 (its opaque white centre); tint and brightness through SpecialMesh.VertexColor (may exceed 1)",
+ "axes": "Roblox axes, studs at SpecialMesh.Scale 1, +Y up, front -Z",
+ "copy": "content/HAC/vfx_v2/ <- art/export/vfx_v2/rbxmesh/*.mesh",
+ "meshes": {
+  "trace_line": {
+   "pivot": "tail end (0, 0, 0)",
+   "axes": "length +Y (1 stud at scale 1); width X / Z",
+   "scale": "Scale = (w, L, w): L = segment length, w = 1 (0.12 thick) .. 3",
+   "use": "Mythic outline traces (2.45-3.45: base corners -> eaves -> roof peak); Celestial constellation lines (1.80-3.00)",
+   "mesh": "vfx_trace_line.mesh",
+   "tris": 42,
+   "verts": 126,
+   "double_sided": false,
+   "closed": true,
+   "bbox": [
+    [
+     -0.074,
+     0.0,
+     -0.085
+    ],
+    [
+     0.074,
+     1.0,
+     0.085
+    ]
+   ],
+   "size": [
+    0.147,
+    1.0,
+    0.17
+   ]
+  },
+  "star_dot": {
+   "pivot": "centre",
+   "axes": "flat in XY, front -Z (billboard: CFrame.lookAt(pos, camera) turns -Z to the camera)",
+   "scale": "uniform; 0.8 across at 1, use 2-4 at 9-14 studs above the nest so it reads from ~30 studs",
+   "use": "Celestial constellation stars at the building's key points (1.80-3.00), scattered at the pop (3.00)",
+   "mesh": "vfx_star_dot.mesh",
+   "tris": 48,
+   "verts": 144,
+   "double_sided": true,
+   "closed": false,
+   "bbox": [
+    [
+     -0.4,
+     -0.4,
+     -0.004
+    ],
+    [
+     0.4,
+     0.4,
+     0.004
+    ]
+   ],
+   "size": [
+    0.8,
+    0.8,
+    0.008
+   ]
+  },
+  "star_finial": {
+   "pivot": "centre",
+   "axes": "upright in XY (one point +Y), depth along Z; spin about Y",
+   "scale": "uniform; 1.4 across at 1",
+   "use": "Celestial: the star above the roof from touchdown (4.21) for 10 s after the sequence",
+   "mesh": "vfx_star_finial.mesh",
+   "tris": 20,
+   "verts": 60,
+   "double_sided": false,
+   "closed": true,
+   "bbox": [
+    [
+     -0.666,
+     -0.566,
+     -0.18
+    ],
+    [
+     0.666,
+     0.7,
+     0.18
+    ]
+   ],
+   "size": [
+    1.331,
+    1.266,
+    0.36
+   ]
+  },
+  "ring_thin": {
+   "pivot": "centre",
+   "axes": "flat in XZ (normal +Y), radius 1",
+   "scale": "Scale = (R, 1, R); thickness scales with R (4 % of R)",
+   "use": "Mythic real pop: 3 shock rings across the plot, staggered 0.12 s (2.45); false-pop ring (1.60); land (4.60)",
+   "mesh": "vfx_ring_thin.mesh",
+   "tris": 128,
+   "verts": 384,
+   "double_sided": true,
+   "closed": false,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -1.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "size": [
+    2.0,
+    0.0,
+    2.0
+   ]
+  },
+  "ring_wide": {
+   "pivot": "centre",
+   "axes": "flat in XZ (normal +Y), outer radius 1, inner 0.5",
+   "scale": "Scale = (R, 1, R)",
+   "use": "Celestial touchdown ring (4.21); Mythic land shock (4.60)",
+   "mesh": "vfx_ring_wide.mesh",
+   "tris": 384,
+   "verts": 1152,
+   "double_sided": true,
+   "closed": false,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -1.0
+    ],
+    [
+     1.0,
+     0.04,
+     1.0
+    ]
+   ],
+   "size": [
+    2.0,
+    0.04,
+    2.0
+   ]
+  },
+  "shard_orbit": {
+   "pivot": "centre",
+   "axes": "long axis +Y (about 0.6), point +Y along the motion for trails",
+   "scale": "uniform",
+   "use": "Mythic false-pop sparks hanging in the air (1.60); Celestial orbiting shards (0.60-1.80)",
+   "mesh": "vfx_shard_orbit.mesh",
+   "tris": 12,
+   "verts": 36,
+   "double_sided": false,
+   "closed": true,
+   "bbox": [
+    [
+     -0.09,
+     -0.27,
+     -0.08
+    ],
+    [
+     0.11,
+     0.33,
+     0.083
+    ]
+   ],
+   "size": [
+    0.2,
+    0.6,
+    0.163
+   ]
+  },
+  "burst_spikes": {
+   "pivot": "centre",
+   "axes": "flat in XY, front -Z (billboard like star_dot), radius 1",
+   "scale": "uniform; pop with Fx's 'pop' / 'back' ease",
+   "use": "Mythic real pop (2.45); Celestial pop aloft (3.00)",
+   "mesh": "vfx_burst_spikes.mesh",
+   "tris": 96,
+   "verts": 288,
+   "double_sided": true,
+   "closed": false,
+   "bbox": [
+    [
+     -0.866,
+     -1.0,
+     0.0
+    ],
+    [
+     0.866,
+     1.0,
+     0.0
+    ]
+   ],
+   "size": [
+    1.732,
+    2.0,
+    0.0
+   ]
+  },
+  "trail_ribbon": {
+   "pivot": "head (0, 0, 0)",
+   "axes": "length +Y (head -> tail), crossed ribbons in XY and ZY",
+   "scale": "Scale = (w, L, w): L = trail length",
+   "use": "Celestial orbit trails (0.60-1.80) and the thin trail above the descending building (3.40-4.20)",
+   "mesh": "vfx_trail_ribbon.mesh",
+   "tris": 88,
+   "verts": 264,
+   "double_sided": true,
+   "closed": false,
+   "bbox": [
+    [
+     -0.16,
+     -0.08,
+     -0.16
+    ],
+    [
+     0.16,
+     1.0,
+     0.16
+    ]
+   ],
+   "size": [
+    0.32,
+    1.08,
+    0.32
+   ]
+  },
+  "motes": {
+   "pivot": "centre",
+   "axes": "20 quads in a unit sphere (radius ~1)",
+   "scale": "uniform R; spin slowly about Y, drift up, fade",
+   "use": "Celestial descent sparkles (3.40-4.20) and touchdown hold; Mythic presentation shimmer",
+   "mesh": "vfx_motes.mesh",
+   "tris": 80,
+   "verts": 240,
+   "double_sided": true,
+   "closed": false,
+   "bbox": [
+    [
+     -0.686,
+     -0.849,
+     -0.808
+    ],
+    [
+     0.929,
+     0.719,
+     0.85
+    ]
+   ],
+   "size": [
+    1.614,
+    1.569,
+    1.658
+   ]
+  }
+ },
+ "total_tris": 898
+}

@@ -1,0 +1,1352 @@
+{
+ "format": "hac-suburban-v1/1",
+ "theme": "suburban",
+ "part": "high",
+ "generator": "art/blender/hac_suburban_high_v1.py + art/blender/hac_suburban_kit.py (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/suburban_v1/",
+ "texture": "rbxasset://HAC/suburban_v1/hac_suburban_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  }
+ ],
+ "buildings": {
+  "sb_wraparound": {
+   "name": "Wraparound Porch House",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "sb_wraparound_Base": {
+     "mesh": "sb_wraparound_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1724,
+     "verts": 3460,
+     "bbox": [
+      [
+       -3.7,
+       0.0,
+       -3.62
+      ],
+      [
+       3.65,
+       11.46,
+       3.67
+      ]
+     ],
+     "size": [
+      7.35,
+      11.46,
+      7.29
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      72,
+      62
+     ],
+     "colours": [
+      "door_red",
+      "flower_yellow",
+      "glass_dark",
+      "lawn",
+      "metal",
+      "path_stone",
+      "porch_wood",
+      "roof_slate",
+      "shingle_honey",
+      "siding_blue",
+      "siding_cream",
+      "siding_sage",
+      "stone_dark",
+      "stone_light",
+      "trim_white"
+     ]
+    },
+    "sb_wraparound_stage1_lights": {
+     "mesh": "sb_wraparound_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 180,
+     "verts": 360,
+     "bbox": [
+      [
+       -3.55,
+       1.38,
+       -3.36
+      ],
+      [
+       1.65,
+       8.795,
+       2.29
+      ]
+     ],
+     "size": [
+      5.2,
+      7.415,
+      5.65
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "sb_wraparound_stage2_extras": {
+     "mesh": "sb_wraparound_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 244,
+     "verts": 612,
+     "bbox": [
+      [
+       -3.572,
+       0.142,
+       -3.55
+      ],
+      [
+       3.55,
+       0.718,
+       1.056
+      ]
+     ],
+     "size": [
+      7.122,
+      0.576,
+      4.606
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "stone_dark"
+     ]
+    },
+    "sb_wraparound_stage3_resident": {
+     "mesh": "sb_wraparound_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       2.155,
+       0.75,
+       -0.948
+      ],
+      [
+       2.945,
+       1.89,
+       -0.552
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      143,
+      139
+     ],
+     "colours": [
+      "door_teal",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2300,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.7,
+     0.0,
+     -3.62
+    ],
+    [
+     3.65,
+     11.46,
+     3.67
+    ]
+   ],
+   "size": [
+    7.35,
+    11.46,
+    7.29
+   ]
+  },
+  "sb_turret_house": {
+   "name": "Turret Corner House",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "sb_turret_house_Base": {
+     "mesh": "sb_turret_house_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1846,
+     "verts": 3604,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.62
+      ],
+      [
+       3.65,
+       14.28,
+       3.7
+      ]
+     ],
+     "size": [
+      7.25,
+      14.28,
+      7.32
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      185,
+      101,
+      75
+     ],
+     "colours": [
+      "brick",
+      "door_teal",
+      "flower_yellow",
+      "glass_dark",
+      "lawn",
+      "metal",
+      "path_stone",
+      "porch_wood",
+      "roof_charcoal",
+      "roof_slate",
+      "shingle_honey",
+      "siding_blue",
+      "siding_cream",
+      "stone_dark",
+      "stone_light",
+      "trim_white"
+     ]
+    },
+    "sb_turret_house_stage1_lights": {
+     "mesh": "sb_turret_house_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 204,
+     "verts": 420,
+     "bbox": [
+      [
+       -3.271,
+       1.11,
+       -3.23
+      ],
+      [
+       3.55,
+       8.07,
+       2.245
+      ]
+     ],
+     "size": [
+      6.821,
+      6.96,
+      5.475
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "sb_turret_house_stage2_extras": {
+     "mesh": "sb_turret_house_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 184,
+     "verts": 528,
+     "bbox": [
+      [
+       -3.436,
+       0.149,
+       -3.122
+      ],
+      [
+       3.225,
+       0.83,
+       -2.191
+      ]
+     ],
+     "size": [
+      6.661,
+      0.681,
+      0.931
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      72,
+      62
+     ],
+     "colours": [
+      "door_red",
+      "flower_lilac",
+      "flower_pink",
+      "hedge",
+      "leaf_dark",
+      "stone_dark"
+     ]
+    },
+    "sb_turret_house_stage3_resident": {
+     "mesh": "sb_turret_house_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       0.04,
+       0.7,
+       -1.642
+      ],
+      [
+       0.804,
+       1.803,
+       -1.258
+      ]
+     ],
+     "size": [
+      0.764,
+      1.103,
+      0.384
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "flower_lilac",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2386,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.62
+    ],
+    [
+     3.65,
+     14.28,
+     3.7
+    ]
+   ],
+   "size": [
+    7.25,
+    14.28,
+    7.32
+   ]
+  },
+  "sb_stonegate_lodge": {
+   "name": "Stonegate Lodge",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "sb_stonegate_lodge_Base": {
+     "mesh": "sb_stonegate_lodge_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1756,
+     "verts": 3484,
+     "bbox": [
+      [
+       -3.665,
+       0.0,
+       -3.65
+      ],
+      [
+       3.665,
+       11.42,
+       3.65
+      ]
+     ],
+     "size": [
+      7.33,
+      11.42,
+      7.3
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      185,
+      101,
+      75
+     ],
+     "colours": [
+      "brick",
+      "concrete",
+      "flower_yellow",
+      "glass_dark",
+      "lawn",
+      "metal",
+      "porch_wood",
+      "roof_charcoal",
+      "shingle_honey",
+      "siding_cream",
+      "stone_dark",
+      "stone_light",
+      "wood_dark"
+     ]
+    },
+    "sb_stonegate_lodge_stage1_lights": {
+     "mesh": "sb_stonegate_lodge_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 168,
+     "verts": 336,
+     "bbox": [
+      [
+       -3.1,
+       1.23,
+       -3.5
+      ],
+      [
+       3.1,
+       5.365,
+       2.92
+      ]
+     ],
+     "size": [
+      6.2,
+      4.135,
+      6.42
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "sb_stonegate_lodge_stage2_extras": {
+     "mesh": "sb_stonegate_lodge_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 292,
+     "verts": 774,
+     "bbox": [
+      [
+       -3.397,
+       0.152,
+       -3.432
+      ],
+      [
+       3.397,
+       1.04,
+       -0.45
+      ]
+     ],
+     "size": [
+      6.795,
+      0.888,
+      2.982
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "wood_dark"
+     ]
+    },
+    "sb_stonegate_lodge_stage3_resident": {
+     "mesh": "sb_stonegate_lodge_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       0.455,
+       0.2,
+       -1.648
+      ],
+      [
+       1.245,
+       1.34,
+       -1.252
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "shutter_green",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2368,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.665,
+     0.0,
+     -3.65
+    ],
+    [
+     3.665,
+     11.42,
+     3.65
+    ]
+   ],
+   "size": [
+    7.33,
+    11.42,
+    7.3
+   ]
+  },
+  "sb_lantern_estate": {
+   "name": "Lantern Hill Estate",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "estate_lights",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "sb_lantern_estate_Base": {
+     "mesh": "sb_lantern_estate_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 760,
+     "verts": 1814,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.62
+      ],
+      [
+       3.6,
+       6.568,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      6.568,
+      7.22
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "lawn",
+      "leaf_dark",
+      "metal",
+      "path_stone",
+      "porch_wood",
+      "stone_dark",
+      "stone_light",
+      "wood_dark"
+     ]
+    },
+    "sb_lantern_estate_stage3_resident": {
+     "mesh": "sb_lantern_estate_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       -0.345,
+       0.9,
+       -1.748
+      ],
+      [
+       0.445,
+       2.04,
+       -1.352
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      72,
+      62
+     ],
+     "colours": [
+      "door_red",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    },
+    "sb_lantern_estate_anim_CupolaLight": {
+     "mesh": "sb_lantern_estate_anim_CupolaLight.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "CupolaLight",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -0.91,
+       11.46,
+       1.165
+      ],
+      [
+       0.26,
+       12.84,
+       2.335
+      ]
+     ],
+     "size": [
+      1.17,
+      1.38,
+      1.17
+     ],
+     "pivot": [
+      -0.325,
+      12.15,
+      1.75
+     ],
+     "emissive": true,
+     "starStage": 1,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "sb_lantern_estate_anim_Level1": {
+     "mesh": "sb_lantern_estate_anim_Level1.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Level1",
+     "tris": 1126,
+     "verts": 2258,
+     "bbox": [
+      [
+       -3.64,
+       0.9,
+       -2.62
+      ],
+      [
+       3.62,
+       4.9,
+       3.25
+      ]
+     ],
+     "size": [
+      7.26,
+      4.0,
+      5.87
+     ],
+     "pivot": [
+      0.0,
+      0.9,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "glass_dark",
+      "metal",
+      "porch_wood",
+      "roof_charcoal",
+      "roof_slate",
+      "roof_slate_dark",
+      "shutter_navy",
+      "siding_blue",
+      "stone_dark",
+      "stone_light",
+      "trim_white"
+     ]
+    },
+    "sb_lantern_estate_anim_Level2": {
+     "mesh": "sb_lantern_estate_anim_Level2.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Level2",
+     "tris": 404,
+     "verts": 808,
+     "bbox": [
+      [
+       -2.35,
+       4.3,
+       -1.942
+      ],
+      [
+       3.6,
+       10.8,
+       3.65
+      ]
+     ],
+     "size": [
+      5.95,
+      6.5,
+      5.592
+     ],
+     "pivot": [
+      0.0,
+      4.3,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      88,
+      118
+     ],
+     "colours": [
+      "glass_dark",
+      "roof_charcoal",
+      "shingle_honey",
+      "siding_blue",
+      "stone_light",
+      "trim_white"
+     ]
+    },
+    "sb_lantern_estate_anim_Level3": {
+     "mesh": "sb_lantern_estate_anim_Level3.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Level3",
+     "tris": 430,
+     "verts": 884,
+     "bbox": [
+      [
+       -2.15,
+       7.7,
+       -1.192
+      ],
+      [
+       1.25,
+       16.08,
+       2.896
+      ]
+     ],
+     "size": [
+      3.4,
+      8.38,
+      4.088
+     ],
+     "pivot": [
+      0.0,
+      7.7,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "glass_dark",
+      "metal",
+      "roof_charcoal",
+      "roof_slate",
+      "shingle_honey",
+      "siding_cream",
+      "trim_white"
+     ]
+    },
+    "sb_lantern_estate_anim_PorchLantern": {
+     "mesh": "sb_lantern_estate_anim_PorchLantern.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "PorchLantern",
+     "tris": 36,
+     "verts": 72,
+     "bbox": [
+      [
+       -1.89,
+       1.74,
+       -3.41
+      ],
+      [
+       0.09,
+       3.795,
+       -1.5
+      ]
+     ],
+     "size": [
+      1.98,
+      2.055,
+      1.91
+     ],
+     "pivot": [
+      -0.9,
+      3.55,
+      -1.6
+     ],
+     "emissive": true,
+     "starStage": 1,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "sb_lantern_estate_anim_Windows1": {
+     "mesh": "sb_lantern_estate_anim_Windows1.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows1",
+     "tris": 132,
+     "verts": 264,
+     "bbox": [
+      [
+       -3.57,
+       1.205,
+       -1.65
+      ],
+      [
+       3.55,
+       3.22,
+       2.945
+      ]
+     ],
+     "size": [
+      7.12,
+      2.015,
+      4.595
+     ],
+     "pivot": [
+      0.0,
+      0.9,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": 1,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "sb_lantern_estate_anim_Windows2": {
+     "mesh": "sb_lantern_estate_anim_Windows2.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows2",
+     "tris": 72,
+     "verts": 144,
+     "bbox": [
+      [
+       -2.1,
+       5.33,
+       -1.65
+      ],
+      [
+       2.595,
+       6.795,
+       1.82
+      ]
+     ],
+     "size": [
+      4.695,
+      1.465,
+      3.47
+     ],
+     "pivot": [
+      0.0,
+      4.3,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": 1,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "sb_lantern_estate_anim_Windows3": {
+     "mesh": "sb_lantern_estate_anim_Windows3.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows3",
+     "tris": 36,
+     "verts": 72,
+     "bbox": [
+      [
+       -0.99,
+       8.005,
+       -0.8
+      ],
+      [
+       0.09,
+       10.53,
+       -0.77
+      ]
+     ],
+     "size": [
+      1.08,
+      2.525,
+      0.03
+     ],
+     "pivot": [
+      0.0,
+      7.7,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": 1,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    }
+   },
+   "tris": 3160,
+   "parts": 10,
+   "bbox": [
+    [
+     -3.64,
+     0.0,
+     -3.62
+    ],
+    [
+     3.62,
+     16.08,
+     3.65
+    ]
+   ],
+   "size": [
+    7.26,
+    16.08,
+    7.27
+   ]
+  }
+ }
+}

@@ -1,0 +1,1454 @@
+{
+ "format": "hac-suburban-v1-build/1",
+ "generator": "art/blender/hac_artdeco_v1.py",
+ "kit": "art/blender/hac_suburban_kit.py",
+ "kitVersion": "1.2",
+ "blender": "5.2.2 LTS",
+ "foot": 7.4,
+ "scale": 1.0,
+ "palette": {
+  "file": "hac_artdeco_palette.png",
+  "size": [
+   512,
+   512
+  ],
+  "columns": 64,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "roof_slate",
+    "hex": "#5D7391",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.0078125,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_slate_dark",
+    "hex": "#455672",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.0234375,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal",
+    "hex": "#51555F",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.0390625,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal_dark",
+    "hex": "#3A3D45",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.0546875,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_cream",
+    "hex": "#F3E4C4",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.0703125,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_sage",
+    "hex": "#AFC49E",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.0859375,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_blue",
+    "hex": "#97B1CC",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.1015625,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_grey",
+    "hex": "#C2B6A6",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.1171875,
+     0.5
+    ]
+   },
+   {
+    "name": "shingle_honey",
+    "hex": "#D2A877",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.1328125,
+     0.5
+    ]
+   },
+   {
+    "name": "trim_white",
+    "hex": "#FBF8F0",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.1484375,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_light",
+    "hex": "#CFC5B4",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.1640625,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_dark",
+    "hex": "#978B7C",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.1796875,
+     0.5
+    ]
+   },
+   {
+    "name": "brick",
+    "hex": "#B9654B",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.1953125,
+     0.5
+    ]
+   },
+   {
+    "name": "porch_wood",
+    "hex": "#BE8758",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.2109375,
+     0.5
+    ]
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#7A5238",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.2265625,
+     0.5
+    ]
+   },
+   {
+    "name": "door_red",
+    "hex": "#C9483E",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.2421875,
+     0.5
+    ]
+   },
+   {
+    "name": "door_teal",
+    "hex": "#3F8F8B",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.2578125,
+     0.5
+    ]
+   },
+   {
+    "name": "door_navy",
+    "hex": "#3A5684",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.2734375,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_green",
+    "hex": "#50805C",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.2890625,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_navy",
+    "hex": "#3E5276",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.3046875,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_dark",
+    "hex": "#3E5876",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.3203125,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_light",
+    "hex": "#A9D3E7",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.3359375,
+     0.5
+    ]
+   },
+   {
+    "name": "lawn",
+    "hex": "#8DC765",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.3515625,
+     0.5
+    ]
+   },
+   {
+    "name": "hedge",
+    "hex": "#56A24A",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.3671875,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3D7D39",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.3828125,
+     0.5
+    ]
+   },
+   {
+    "name": "maple",
+    "hex": "#E9783D",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.3984375,
+     0.5
+    ]
+   },
+   {
+    "name": "maple_dark",
+    "hex": "#C35B2F",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.4140625,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_pink",
+    "hex": "#F592B3",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.4296875,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_yellow",
+    "hex": "#FFD65F",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.4453125,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_lilac",
+    "hex": "#B89DEA",
+    "column": 29,
+    "emissive": false,
+    "uv": [
+     0.4609375,
+     0.5
+    ]
+   },
+   {
+    "name": "path_stone",
+    "hex": "#D8CDBA",
+    "column": 30,
+    "emissive": false,
+    "uv": [
+     0.4765625,
+     0.5
+    ]
+   },
+   {
+    "name": "concrete",
+    "hex": "#C9C3B8",
+    "column": 31,
+    "emissive": false,
+    "uv": [
+     0.4921875,
+     0.5
+    ]
+   },
+   {
+    "name": "metal",
+    "hex": "#4C505B",
+    "column": 32,
+    "emissive": false,
+    "uv": [
+     0.5078125,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 33,
+    "emissive": false,
+    "uv": [
+     0.5234375,
+     0.5
+    ]
+   },
+   {
+    "name": "hair",
+    "hex": "#6E4428",
+    "column": 34,
+    "emissive": false,
+    "uv": [
+     0.5390625,
+     0.5
+    ]
+   },
+   {
+    "name": "shirt",
+    "hex": "#5C90D8",
+    "column": 35,
+    "emissive": false,
+    "uv": [
+     0.5546875,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 36,
+    "emissive": false,
+    "uv": [
+     0.5703125,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFC85E",
+    "column": 37,
+    "emissive": true,
+    "uv": [
+     0.5859375,
+     0.5
+    ]
+   },
+   {
+    "name": "lit_warm",
+    "hex": "#FFAA4A",
+    "column": 38,
+    "emissive": true,
+    "uv": [
+     0.6015625,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_cream",
+    "hex": "#F3E3C3",
+    "column": 39,
+    "emissive": false,
+    "uv": [
+     0.6171875,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_sand",
+    "hex": "#DCC08E",
+    "column": 40,
+    "emissive": false,
+    "uv": [
+     0.6328125,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_stone",
+    "hex": "#B89A6A",
+    "column": 41,
+    "emissive": false,
+    "uv": [
+     0.6484375,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_black",
+    "hex": "#2B2B35",
+    "column": 42,
+    "emissive": false,
+    "uv": [
+     0.6640625,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_teal",
+    "hex": "#2F9A93",
+    "column": 43,
+    "emissive": false,
+    "uv": [
+     0.6796875,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_teal_dark",
+    "hex": "#1E6F6C",
+    "column": 44,
+    "emissive": false,
+    "uv": [
+     0.6953125,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_gold",
+    "hex": "#DE8B1F",
+    "column": 45,
+    "emissive": false,
+    "uv": [
+     0.7109375,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_brass",
+    "hex": "#A9692A",
+    "column": 46,
+    "emissive": false,
+    "uv": [
+     0.7265625,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_glass",
+    "hex": "#3A3330",
+    "column": 47,
+    "emissive": false,
+    "uv": [
+     0.7421875,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_paving",
+    "hex": "#E6DCC8",
+    "column": 48,
+    "emissive": false,
+    "uv": [
+     0.7578125,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_lit",
+    "hex": "#FFB04A",
+    "column": 49,
+    "emissive": true,
+    "uv": [
+     0.7734375,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_bronze",
+    "hex": "#6E4A2E",
+    "column": 50,
+    "emissive": false,
+    "uv": [
+     0.7890625,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_chrome",
+    "hex": "#CDD3DA",
+    "column": 51,
+    "emissive": false,
+    "uv": [
+     0.8046875,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_red",
+    "hex": "#C9443B",
+    "column": 52,
+    "emissive": false,
+    "uv": [
+     0.8203125,
+     0.5
+    ]
+   },
+   {
+    "name": "deco_mint",
+    "hex": "#A9DCCB",
+    "column": 53,
+    "emissive": false,
+    "uv": [
+     0.8359375,
+     0.5
+    ]
+   }
+  ]
+ },
+ "buildings": {
+  "ad_corner_diner": {
+   "name": "Chrome Corner Diner",
+   "family": "Shop",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "obj": "obj/ad_corner_diner.obj",
+   "fbx": "fbx/ad_corner_diner.fbx",
+   "objects": {
+    "ad_corner_diner_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_chrome",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_red",
+      "deco_sand",
+      "deco_teal"
+     ],
+     "starStage": null
+    },
+    "ad_corner_diner_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_corner_diner_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_chrome",
+      "deco_gold",
+      "deco_mint",
+      "deco_red",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_corner_diner_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_red",
+      "eye",
+      "metal",
+      "skin",
+      "trim_white"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_brass_flats": {
+   "name": "Brass Flats",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "obj": "obj/ad_brass_flats.obj",
+   "fbx": "fbx/ad_brass_flats.fbx",
+   "objects": {
+    "ad_brass_flats_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_teal",
+      "lawn"
+     ],
+     "starStage": null
+    },
+    "ad_brass_flats_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_brass_flats_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_gold",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_brass_flats_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_mint",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_cinema_palace": {
+   "name": "Cinema Palace",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/ad_cinema_palace.obj",
+   "fbx": "fbx/ad_cinema_palace.fbx",
+   "objects": {
+    "ad_cinema_palace_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_red",
+      "deco_sand",
+      "deco_teal",
+      "deco_teal_dark"
+     ],
+     "starStage": null
+    },
+    "ad_cinema_palace_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_cinema_palace_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_gold",
+      "deco_red",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_cinema_palace_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_red",
+      "eye",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_zigzag_apartments": {
+   "name": "Zigzag Apartments",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/ad_zigzag_apartments.obj",
+   "fbx": "fbx/ad_zigzag_apartments.fbx",
+   "objects": {
+    "ad_zigzag_apartments_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_bronze",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_teal",
+      "lawn"
+     ],
+     "starStage": null
+    },
+    "ad_zigzag_apartments_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_zigzag_apartments_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_gold",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_zigzag_apartments_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_teal",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_sunburst_bank": {
+   "name": "Sunburst Bank",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/ad_sunburst_bank.obj",
+   "fbx": "fbx/ad_sunburst_bank.fbx",
+   "objects": {
+    "ad_sunburst_bank_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_bronze",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_stone"
+     ],
+     "starStage": null
+    },
+    "ad_sunburst_bank_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_sunburst_bank_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_gold",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_sunburst_bank_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_teal_dark",
+      "eye",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_stepped_tower": {
+   "name": "Stepped Tower",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "obj": "obj/ad_stepped_tower.obj",
+   "fbx": "fbx/ad_stepped_tower.fbx",
+   "objects": {
+    "ad_stepped_tower_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_bronze",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_teal"
+     ],
+     "starStage": null
+    },
+    "ad_stepped_tower_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_stepped_tower_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_gold",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_stepped_tower_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_teal",
+      "eye",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_grand_hotel": {
+   "name": "Grand Deco Hotel",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "obj": "obj/ad_grand_hotel.obj",
+   "fbx": "fbx/ad_grand_hotel.fbx",
+   "objects": {
+    "ad_grand_hotel_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_bronze",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_teal",
+      "deco_teal_dark"
+     ],
+     "starStage": null
+    },
+    "ad_grand_hotel_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_grand_hotel_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_gold",
+      "deco_red",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_grand_hotel_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_red",
+      "eye",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_sunray_spire": {
+   "name": "Sunray Spire",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "artdeco_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "obj": "obj/ad_sunray_spire.obj",
+   "fbx": "fbx/ad_sunray_spire.fbx",
+   "objects": {
+    "ad_sunray_spire_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_bronze",
+      "deco_chrome",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_teal"
+     ],
+     "starStage": null
+    },
+    "ad_sunray_spire_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_sunray_spire_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_gold",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_sunray_spire_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_teal",
+      "eye",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_golden_terminal": {
+   "name": "Golden Terminal",
+   "family": "Shop",
+   "rarity": "Mythic",
+   "signature": "artdeco_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "obj": "obj/ad_golden_terminal.obj",
+   "fbx": "fbx/ad_golden_terminal.fbx",
+   "objects": {
+    "ad_golden_terminal_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_bronze",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_teal"
+     ],
+     "starStage": null
+    },
+    "ad_golden_terminal_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_golden_terminal_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_gold",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_golden_terminal_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_red",
+      "eye",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "ad_crown_tower": {
+   "name": "Crown Tower",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "artdeco_celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "obj": "obj/ad_crown_tower.obj",
+   "fbx": "fbx/ad_crown_tower.fbx",
+   "objects": {
+    "ad_crown_tower_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_bronze",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_paving",
+      "deco_sand",
+      "deco_teal"
+     ],
+     "starStage": null
+    },
+    "ad_crown_tower_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_crown_tower_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_brass",
+      "deco_gold",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_crown_tower_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "deco_black",
+      "deco_teal",
+      "eye",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "format": "hac-walls-v1-build/1",
+ "generator": "art/blender/hac_walls_m14.py",
+ "kit": "art/blender/hac_suburban_kit.py",
+ "kitVersion": "1.2",
+ "blender": "5.2.2 LTS",
+ "palette": {
+  "file": "hac_walls_m14_t2e_palette.png",
+  "size": [
+   512,
+   512
+  ],
+  "columns": 64,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "roof_slate",
+    "hex": "#5D7391",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.0078125,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_slate_dark",
+    "hex": "#455672",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.0234375,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal",
+    "hex": "#51555F",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.0390625,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal_dark",
+    "hex": "#3A3D45",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.0546875,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_cream",
+    "hex": "#F3E4C4",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.0703125,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_sage",
+    "hex": "#AFC49E",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.0859375,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_blue",
+    "hex": "#97B1CC",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.1015625,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_grey",
+    "hex": "#C2B6A6",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.1171875,
+     0.5
+    ]
+   },
+   {
+    "name": "shingle_honey",
+    "hex": "#D2A877",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.1328125,
+     0.5
+    ]
+   },
+   {
+    "name": "trim_white",
+    "hex": "#FBF8F0",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.1484375,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_light",
+    "hex": "#CFC5B4",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.1640625,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_dark",
+    "hex": "#978B7C",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.1796875,
+     0.5
+    ]
+   },
+   {
+    "name": "brick",
+    "hex": "#B9654B",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.1953125,
+     0.5
+    ]
+   },
+   {
+    "name": "porch_wood",
+    "hex": "#BE8758",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.2109375,
+     0.5
+    ]
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#7A5238",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.2265625,
+     0.5
+    ]
+   },
+   {
+    "name": "door_red",
+    "hex": "#C9483E",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.2421875,
+     0.5
+    ]
+   },
+   {
+    "name": "door_teal",
+    "hex": "#3F8F8B",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.2578125,
+     0.5
+    ]
+   },
+   {
+    "name": "door_navy",
+    "hex": "#3A5684",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.2734375,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_green",
+    "hex": "#50805C",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.2890625,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_navy",
+    "hex": "#3E5276",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.3046875,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_dark",
+    "hex": "#3E5876",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.3203125,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_light",
+    "hex": "#A9D3E7",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.3359375,
+     0.5
+    ]
+   },
+   {
+    "name": "lawn",
+    "hex": "#8DC765",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.3515625,
+     0.5
+    ]
+   },
+   {
+    "name": "hedge",
+    "hex": "#56A24A",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.3671875,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3D7D39",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.3828125,
+     0.5
+    ]
+   },
+   {
+    "name": "maple",
+    "hex": "#E9783D",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.3984375,
+     0.5
+    ]
+   },
+   {
+    "name": "maple_dark",
+    "hex": "#C35B2F",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.4140625,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_pink",
+    "hex": "#F592B3",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.4296875,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_yellow",
+    "hex": "#FFD65F",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.4453125,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_lilac",
+    "hex": "#B89DEA",
+    "column": 29,
+    "emissive": false,
+    "uv": [
+     0.4609375,
+     0.5
+    ]
+   },
+   {
+    "name": "path_stone",
+    "hex": "#D8CDBA",
+    "column": 30,
+    "emissive": false,
+    "uv": [
+     0.4765625,
+     0.5
+    ]
+   },
+   {
+    "name": "concrete",
+    "hex": "#C9C3B8",
+    "column": 31,
+    "emissive": false,
+    "uv": [
+     0.4921875,
+     0.5
+    ]
+   },
+   {
+    "name": "metal",
+    "hex": "#4C505B",
+    "column": 32,
+    "emissive": false,
+    "uv": [
+     0.5078125,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 33,
+    "emissive": false,
+    "uv": [
+     0.5234375,
+     0.5
+    ]
+   },
+   {
+    "name": "hair",
+    "hex": "#6E4428",
+    "column": 34,
+    "emissive": false,
+    "uv": [
+     0.5390625,
+     0.5
+    ]
+   },
+   {
+    "name": "shirt",
+    "hex": "#5C90D8",
+    "column": 35,
+    "emissive": false,
+    "uv": [
+     0.5546875,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 36,
+    "emissive": false,
+    "uv": [
+     0.5703125,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFC85E",
+    "column": 37,
+    "emissive": true,
+    "uv": [
+     0.5859375,
+     0.5
+    ]
+   },
+   {
+    "name": "lit_warm",
+    "hex": "#FFAA4A",
+    "column": 38,
+    "emissive": true,
+    "uv": [
+     0.6015625,
+     0.5
+    ]
+   },
+   {
+    "name": "snow",
+    "hex": "#F4F7FB",
+    "column": 39,
+    "emissive": false,
+    "uv": [
+     0.6171875,
+     0.5
+    ]
+   },
+   {
+    "name": "snow_side",
+    "hex": "#DCE6F0",
+    "column": 40,
+    "emissive": false,
+    "uv": [
+     0.6328125,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_brick",
+    "hex": "#A9533C",
+    "column": 41,
+    "emissive": false,
+    "uv": [
+     0.6484375,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_brick_dark",
+    "hex": "#8C4232",
+    "column": 42,
+    "emissive": false,
+    "uv": [
+     0.6640625,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_brick_light",
+    "hex": "#BE6B4C",
+    "column": 43,
+    "emissive": false,
+    "uv": [
+     0.6796875,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_mortar",
+    "hex": "#CDBFA8",
+    "column": 44,
+    "emissive": false,
+    "uv": [
+     0.6953125,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_stone",
+    "hex": "#D6C9B0",
+    "column": 45,
+    "emissive": false,
+    "uv": [
+     0.7109375,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_stone_top",
+    "hex": "#E2D7C2",
+    "column": 46,
+    "emissive": false,
+    "uv": [
+     0.7265625,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_iron",
+    "hex": "#2B2E35",
+    "column": 47,
+    "emissive": false,
+    "uv": [
+     0.7421875,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_slate",
+    "hex": "#4A5466",
+    "column": 48,
+    "emissive": false,
+    "uv": [
+     0.7578125,
+     0.5
+    ]
+   },
+   {
+    "name": "t2_brass",
+    "hex": "#C99A3E",
+    "column": 49,
+    "emissive": false,
+    "uv": [
+     0.7734375,
+     0.5
+    ]
+   }
+  ]
+ },
+ "pieces": {
+  "m14t2e_bay_low": {
+   "kind": "bay_low",
+   "tier": "town_brick",
+   "budget": 188,
+   "castShadow": true,
+   "obj": "obj/m14t2e_bay_low.obj",
+   "fbx": "fbx/m14t2e_bay_low.fbx",
+   "objects": {
+    "m14t2e_bay_low_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "snow",
+      "t2_brick",
+      "t2_brick_dark",
+      "t2_iron",
+      "t2_mortar",
+      "t2_stone",
+      "t2_stone_top"
+     ]
+    }
+   }
+  },
+  "m14t2e_bay_high": {
+   "kind": "bay_high",
+   "tier": "town_brick",
+   "budget": 232,
+   "castShadow": true,
+   "obj": "obj/m14t2e_bay_high.obj",
+   "fbx": "fbx/m14t2e_bay_high.fbx",
+   "objects": {
+    "m14t2e_bay_high_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "snow",
+      "t2_brick",
+      "t2_brick_dark",
+      "t2_iron",
+      "t2_mortar",
+      "t2_stone",
+      "t2_stone_top"
+     ]
+    }
+   }
+  },
+  "m14t2e_post_low": {
+   "kind": "post_low",
+   "tier": "town_brick",
+   "budget": 122,
+   "castShadow": true,
+   "obj": "obj/m14t2e_post_low.obj",
+   "fbx": "fbx/m14t2e_post_low.fbx",
+   "objects": {
+    "m14t2e_post_low_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "snow",
+      "t2_brick",
+      "t2_mortar",
+      "t2_slate",
+      "t2_stone",
+      "t2_stone_top"
+     ]
+    }
+   }
+  },
+  "m14t2e_post_high": {
+   "kind": "post_high",
+   "tier": "town_brick",
+   "budget": 198,
+   "castShadow": true,
+   "obj": "obj/m14t2e_post_high.obj",
+   "fbx": "fbx/m14t2e_post_high.fbx",
+   "objects": {
+    "m14t2e_post_high_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "snow",
+      "t2_brick",
+      "t2_mortar",
+      "t2_slate",
+      "t2_stone",
+      "t2_stone_top"
+     ]
+    }
+   }
+  },
+  "m14t2e_gate_post": {
+   "kind": "gate_post",
+   "tier": "town_brick",
+   "budget": 220,
+   "castShadow": true,
+   "obj": "obj/m14t2e_gate_post.obj",
+   "fbx": "fbx/m14t2e_gate_post.fbx",
+   "objects": {
+    "m14t2e_gate_post_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "t2_brick",
+      "t2_mortar",
+      "t2_stone",
+      "t2_stone_top"
+     ]
+    }
+   }
+  },
+  "m14t2e_arch": {
+   "kind": "arch",
+   "tier": "town_brick",
+   "budget": 232,
+   "castShadow": true,
+   "obj": "obj/m14t2e_arch.obj",
+   "fbx": "fbx/m14t2e_arch.fbx",
+   "objects": {
+    "m14t2e_arch_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "snow",
+      "snow_side",
+      "t2_brass",
+      "t2_brick",
+      "t2_slate",
+      "t2_stone",
+      "t2_stone_top"
+     ]
+    }
+   }
+  },
+  "m14t2e_lantern": {
+   "kind": "lantern",
+   "tier": "town_brick",
+   "budget": 84,
+   "castShadow": false,
+   "obj": "obj/m14t2e_lantern.obj",
+   "fbx": "fbx/m14t2e_lantern.fbx",
+   "objects": {
+    "m14t2e_lantern_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "t2_brass",
+      "t2_iron"
+     ]
+    },
+    "m14t2e_lantern_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ]
+    }
+   }
+  }
+ }
+}

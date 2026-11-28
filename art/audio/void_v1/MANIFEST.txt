@@ -1,0 +1,82 @@
+Hatch a City Void reveal + city wall audio v1 (B64, M13 Part 3). ORIGINAL: synthesised by
+tools/synth_sfx_v3.py (helpers from tools/synth_sfx.py and synth_sfx_v2.py), no samples or third-party
+audio. Cleared for the game. STATUS: original, UNHEARD (nobody has listened yet).
+Re-generate: python tools/synth_sfx_v3.py ; verify: selfcheck ; previews: mix
+Format: 44100 Hz, 16-bit, mono, peak -3.0 dBFS, 5 ms fades, tails trimmed at -60.0 dBFS. Key: F major. Seed 20261118.
+Ticks D5-E5-F5-G5-A5-Bb5 lead into the Legendary sting (C5-F5-A5-C6): next step after Bb is C.
+
+cue                ms  pk dB rms dB cent Hz   f0 Hz   f0 note clar <150Hz  >6kHz  envelope          designed
+void_charge    1400.0  -3.00 -16.62    1059   174.7     F3+1c 0.96   0.0%   1.1%  [:...:-=+*==**#%@]  F4/C5 pad, A5-C6-F6
+void_lid        350.0  -3.00 -16.44     760   370.8    F#4+4c 0.90   0.0%   0.2%  [@=*#*++-::..    ]  F4 knock, F4->C5
+void_tick_1     220.0  -3.00 -15.32     591   588.1     D5+2c 0.99   0.0%   0.0%  [@%*+=-::...     ]  D5
+void_tick_2     220.0  -3.00 -15.70     664   659.3     E5+0c 0.99   0.0%   0.0%  [@%*+-:.....     ]  E5
+void_tick_3     220.0  -3.00 -15.19     703   698.3     F5-0c 0.99   0.0%   0.0%  [@%*+==-::....   ]  F5
+void_tick_4     220.0  -3.00 -15.03     789   785.1     G5+2c 0.99   0.0%   0.0%  [@%*+==-::....   ]  G5
+void_tick_5     220.0  -3.00 -15.22     885   881.1     A5+2c 0.99   0.0%   0.0%  [@%*+=--:....    ]  A5
+void_tick_6     250.0  -3.00 -16.53     980   933.4    Bb5+2c 0.99   0.0%   0.0%  [@%+=-::::...... ]  Bb5
+void_sparkle    800.0  -3.00 -14.76    1461  1754.4     A6-5c 0.96   0.0%   0.2%  [%*##@%@%**++.   ]  C6..F7 rising
+wall_post       300.0  -3.00 -22.93     229   130.6     C3-3c 0.51  22.2%   0.0%  [@=-::.......    ]  F3/C4 body
+wall_bay_1      149.8  -3.00 -18.08     494   196.0     G3+0c 0.75   0.0%   0.0%  [@@*=-:..        ]  G4
+wall_bay_2      136.3  -3.00 -18.31     562   218.8     A3-9c 0.71   0.0%   0.0%  [@%+-::..        ]  A4
+wall_bay_3      143.4  -3.00 -20.01     656   266.6    C4+32c 0.68   0.0%   0.0%  [@@+-:...        ]  C5
+wall_bay_4      134.9  -3.00 -17.66     737   295.9    D4+13c 0.80   0.0%   0.0%  [#@#+-::..       ]  D5
+wall_arch       450.0  -3.00 -20.88     371   174.6     F3-1c 0.68  12.7%   0.0%  [@#+=-:::.....   ]  F3/C4 + F4-C5-F5
+wall_ring       900.0  -3.00 -17.98     885   174.9     F3+3c 0.99   0.0%   0.0%  [=@@#++++=-:::...]  F5-A5-C6 + F6
+
+void_charge: clean cut, last 50 ms 0.0 dB below the loudest 50 ms
+void ticks f0: 588 < 659 < 698 < 785 < 881 < 933 (rising)
+
+sha256 (first 16 hex)
+8eea234c0ae415e1  void_charge.wav
+009f9c7ec8363465  void_lid.wav
+1ee05158dfb45845  void_tick_1.wav
+1e100ec1a33234e4  void_tick_2.wav
+957ab029cdb7ac90  void_tick_3.wav
+f07eaa634cd4b1ed  void_tick_4.wav
+1f17498bf0aa2708  void_tick_5.wav
+eb5ef901144bc7cd  void_tick_6.wav
+7c7a3d346763078c  void_sparkle.wav
+0d49cf9b2008fae0  wall_post.wav
+8ab026c2cf43b92a  wall_bay_1.wav
+16282c4a96203441  wall_bay_2.wav
+123627e4ecc6358d  wall_bay_3.wav
+94fda2c59b17a880  wall_bay_4.wav
+8e09888ddc4b0096  wall_arch.wav
+6a30f228c85b5dd4  wall_ring.wav
+
+void_charge.wav  void charge 0-1.40 s: inward starry swell, clean cut at 1400 ms
+void_lid.wav  lid hinges back: soft knock, tilt glide, whoosh
+void_tick_1.wav  piece 1 pops in: plucked glass D5
+void_tick_2.wav  piece 2 pops in: plucked glass E5
+void_tick_3.wav  piece 3 pops in: plucked glass F5
+void_tick_4.wav  piece 4 pops in: plucked glass G5
+void_tick_5.wav  piece 5 pops in: plucked glass A5
+void_tick_6.wav  piece 6 pops in: plucked glass Bb5 + F6 + Bb4 (signature)
+void_sparkle.wav  sparkle rising off the last piece: glass glitter C6 -> F7
+wall_post.wav  gate post rises: soft stone thud
+wall_bay_1.wav  wall bay pops up: stone clack, variant 1 (G4)
+wall_bay_2.wav  wall bay pops up: stone clack, variant 2 (A4)
+wall_bay_3.wav  wall bay pops up: stone clack, variant 3 (C5)
+wall_bay_4.wav  wall bay pops up: stone clack, variant 4 (D5)
+wall_arch.wav  arch sets down on the gate posts: heavier thud + warm bloom
+wall_ring.wav  ground ring spreads: soft chime swell
+
+Suggested Sfx.luau rows:
+	local VOID_V1 = { -- name = { volume, fallback cue, motion-only (skipped in reduced motion) }
+		void_charge = { 0.35, "hatch_buildup_legendary", true },
+		void_lid = { 0.35, "hatch_pop", true },
+		void_tick_1 = { 0.24, "star_tick_1", true },
+		void_tick_2 = { 0.25, "star_tick_2", true },
+		void_tick_3 = { 0.26, "star_tick_3", true },
+		void_tick_4 = { 0.27, "star_tick_4", true },
+		void_tick_5 = { 0.28, "star_tick_5", true },
+		void_tick_6 = { 0.3, "star_tick_5", true },
+		void_sparkle = { 0.3, "signature_glint", true },
+		wall_post = { 0.35, "building_land", true },
+		wall_bay_1 = { 0.2, "place_settle", true },
+		wall_bay_2 = { 0.2, "place_settle", true },
+		wall_bay_3 = { 0.2, "place_settle", true },
+		wall_bay_4 = { 0.2, "place_settle", true },
+		wall_arch = { 0.4, "building_land", true },
+		wall_ring = { 0.3, "chime_common", false },
+	}  -- SOURCES[name] = { "rbxasset://HAC/audio/void_v1/" .. name .. ".wav" }

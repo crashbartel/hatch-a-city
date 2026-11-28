@@ -1,0 +1,687 @@
+{
+ "format": "hac-characters/1",
+ "set": "vendors_v3_santa",
+ "generator": "art/blender/hac_vendors_v3_santa.py (kit art/blender/hac_vendors_v3.py, read-only) + art/blender/hac_suburban_kit.py (read-only) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, front faces -Z (Blender +Y); origin of each character model = ground between the feet; vertices are in MODEL space (not recentred): every Part rests at the model origin, PivotOffset = pivot",
+ "mesh_id_prefix": "rbxasset://HAC/vendors_v3_santa/",
+ "texture": "rbxasset://HAC/vendors_v3_santa/hac_vendors_v3_santa_palette.png",
+ "vertex_size": 36,
+ "budget": {
+  "santa": 2200
+ },
+ "motion": "vendors_v3_santa_motion.json",
+ "maxPieces": 12,
+ "scale_rule": "only Gift is scaled (scale keys in thanks, about its pivot; 0 = hidden); no other piece",
+ "transparency_rule": "\"transparency\" > 0: suggested Part.Transparency (none in this set)",
+ "palette": [
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "white",
+   "hex": "#FBF8F0",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "mouth",
+   "hex": "#B04A5A",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "cheek",
+   "hex": "#F29A8E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "gh_pale",
+   "hex": "#FBDDE8",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "gh_mid",
+   "hex": "#F3A3BF",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "gh_deep",
+   "hex": "#E26E96",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "pink_deep",
+   "hex": "#D9667F",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "cream",
+   "hex": "#FFF2DC",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "coral",
+   "hex": "#E8505B",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "navy",
+   "hex": "#3A5684",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "shoe",
+   "hex": "#7A5238",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wicker",
+   "hex": "#D2A877",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "wicker_dark",
+   "hex": "#B07A4C",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "egg_pink",
+   "hex": "#F7B3CB",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "egg_yellow",
+   "hex": "#FFD65F",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "egg_lilac",
+   "hex": "#C3AEEE",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "egg_blue",
+   "hex": "#A9D3E7",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "egg_mint",
+   "hex": "#B5E3C4",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "brass",
+   "hex": "#D4A73E",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "brass_dark",
+   "hex": "#A0782A",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "pencil",
+   "hex": "#FFC21F",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "pencil_wood",
+   "hex": "#E9C9A0",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "eraser",
+   "hex": "#F48FB1",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "santa_red",
+   "hex": "#C8433F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "santa_red_dark",
+   "hex": "#A3332F",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "fur",
+   "hex": "#F5F8FF",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "beard",
+   "hex": "#FBF8F0",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "beard_shade",
+   "hex": "#D9E1EC",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "boot",
+   "hex": "#2A2230",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "gold",
+   "hex": "#EDBB3F",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "mitten",
+   "hex": "#2F7D4E",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "kraft",
+   "hex": "#D2A064",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "kraft_dark",
+   "hex": "#9A6B45",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "nose",
+   "hex": "#EE9A86",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 37,
+   "emissive": false
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  }
+ ],
+ "characters": {
+  "santa": {
+   "label": "Santa",
+   "order": [
+    "Body",
+    "Torso",
+    "Head",
+    "ArmR",
+    "ArmL",
+    "ForeR",
+    "ForeL",
+    "Gift",
+    "Lamp"
+   ],
+   "pieces": {
+    "Body": {
+     "mesh": "vn3_santa_Body.mesh",
+     "parent": null,
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tris": 506,
+     "verts": 1020,
+     "bbox": [
+      [
+       -7.527,
+       -0.01,
+       -1.865
+      ],
+      [
+       1.2,
+       4.037,
+       0.69
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "boot",
+      "fur",
+      "kraft",
+      "kraft_dark",
+      "metal",
+      "mitten",
+      "santa_red",
+      "santa_red_dark"
+     ],
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "Torso": {
+     "mesh": "vn3_santa_Torso.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      3.05,
+      0.0
+     ],
+     "tris": 212,
+     "verts": 438,
+     "bbox": [
+      [
+       -1.185,
+       3.01,
+       -0.965
+      ],
+      [
+       1.185,
+       5.15,
+       0.66
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "beard",
+      "boot",
+      "fur",
+      "gold",
+      "santa_red",
+      "santa_red_dark"
+     ],
+     "color": [
+      251,
+      248,
+      240
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "Head": {
+     "mesh": "vn3_santa_Head.mesh",
+     "parent": "Torso",
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      5.15,
+      0.0
+     ],
+     "tris": 490,
+     "verts": 965,
+     "bbox": [
+      [
+       -0.83,
+       5.15,
+       -1.105
+      ],
+      [
+       1.102,
+       7.514,
+       0.76
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "beard",
+      "beard_shade",
+      "eye",
+      "fur",
+      "mouth",
+      "nose",
+      "santa_red",
+      "skin",
+      "white"
+     ],
+     "color": [
+      251,
+      248,
+      240
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ArmR": {
+     "mesh": "vn3_santa_ArmR.mesh",
+     "parent": "Torso",
+     "group": "Anim",
+     "pivot": [
+      1.65,
+      4.85,
+      0.0
+     ],
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       1.15,
+       3.532,
+       -0.709
+      ],
+      [
+       2.15,
+       5.232,
+       0.544
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "santa_red_dark"
+     ],
+     "color": [
+      163,
+      51,
+      47
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ArmL": {
+     "mesh": "vn3_santa_ArmL.mesh",
+     "parent": "Torso",
+     "group": "Anim",
+     "pivot": [
+      -1.65,
+      4.85,
+      0.0
+     ],
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -2.15,
+       3.532,
+       -0.709
+      ],
+      [
+       -1.15,
+       5.232,
+       0.544
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "santa_red_dark"
+     ],
+     "color": [
+      163,
+      51,
+      47
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ForeR": {
+     "mesh": "vn3_santa_ForeR.mesh",
+     "parent": "ArmR",
+     "group": "Anim",
+     "pivot": [
+      1.65,
+      3.6682,
+      -0.2084
+     ],
+     "tris": 76,
+     "verts": 144,
+     "bbox": [
+      [
+       1.17,
+       2.392,
+       -1.286
+      ],
+      [
+       2.13,
+       4.092,
+       0.215
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "fur",
+      "mitten",
+      "santa_red_dark"
+     ],
+     "color": [
+      245,
+      248,
+      255
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ForeL": {
+     "mesh": "vn3_santa_ForeL.mesh",
+     "parent": "ArmL",
+     "group": "Anim",
+     "pivot": [
+      -1.65,
+      3.6682,
+      -0.2084
+     ],
+     "tris": 76,
+     "verts": 144,
+     "bbox": [
+      [
+       -2.13,
+       2.392,
+       -1.286
+      ],
+      [
+       -1.17,
+       4.092,
+       0.215
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "fur",
+      "mitten",
+      "santa_red_dark"
+     ],
+     "color": [
+      245,
+      248,
+      255
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "Gift": {
+     "mesh": "vn3_santa_Gift.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      -3.05,
+      2.62,
+      -1.0
+     ],
+     "tris": 300,
+     "verts": 708,
+     "bbox": [
+      [
+       -3.362,
+       2.214,
+       -1.312
+      ],
+      [
+       -2.738,
+       3.196,
+       -0.688
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "cream",
+      "gold",
+      "santa_red"
+     ],
+     "color": [
+      255,
+      242,
+      220
+     ],
+     "scaled": true,
+     "transparency": 0.0
+    },
+    "Lamp": {
+     "mesh": "vn3_santa_Lamp.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      -6.46,
+      2.54,
+      -1.44
+     ],
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -6.66,
+       2.27,
+       -1.64
+      ],
+      [
+       -6.26,
+       2.81,
+       -1.24
+      ]
+     ],
+     "emissive": true,
+     "starStage": 0,
+     "colours": [
+      "lit_warm"
+     ],
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    }
+   },
+   "gameHeight": 6.7,
+   "stall": "santa_corner",
+   "height": 6.7,
+   "headTop": 6.7,
+   "top": 7.514,
+   "tris": 1696,
+   "clips": {
+    "idle": {
+     "carry": [
+      {
+       "piece": "Gift",
+       "by": "ForeL",
+       "t0": 2.35,
+       "t1": 3.5
+      }
+     ],
+     "busy": [
+      {
+       "piece": "ForeL",
+       "t0": 2.35,
+       "t1": 3.5
+      }
+     ]
+    },
+    "greet": {
+     "carry": [],
+     "busy": []
+    },
+    "thanks": {
+     "carry": [
+      {
+       "piece": "Gift",
+       "by": "ForeL",
+       "t0": 0.45,
+       "t1": 1.62
+      }
+     ],
+     "busy": []
+    },
+    "shrug": {
+     "carry": [],
+     "busy": []
+    },
+    "action": {
+     "carry": [],
+     "busy": []
+    }
+   },
+   "bbox": [
+    [
+     -7.527,
+     -0.01,
+     -1.865
+    ],
+    [
+     2.15,
+     7.514,
+     0.76
+    ]
+   ],
+   "size": [
+    9.677,
+    7.524,
+    2.625
+   ]
+  }
+ },
+ "tris": 1696,
+ "emissive_rule": "\"emissive\": true = the piece glows (Lamp: the lantern glass, as santa_v1's LanternLit)"
+}

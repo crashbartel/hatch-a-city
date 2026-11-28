@@ -1,0 +1,950 @@
+{
+ "format": "hac-walls-v1/1",
+ "theme": "walls",
+ "set": "walls_m14_t3",
+ "tier": "royal_marble",
+ "tierName": "Royal Marble",
+ "generator": "art/blender/hac_walls_m14.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: X along the run, +Y up; origin = bottom centre of the INNER face line (ground, local Z 0); thickness on local -Z, so the piece's LookVector (-Z) points OUTWARD from the plot; geometry is stored relative to the origin (1 x 1 x 1 holder parts at the origin). The arch's origin is at ground under the middle of the opening; a lantern's origin is its wall plate. Piece keys are walls_v1's (wl_<kind>); mesh files are this set's own.",
+ "mesh_id_prefix": "rbxasset://HAC/walls_m14_t3/",
+ "texture": "rbxasset://HAC/walls_m14_t3/hac_walls_m14_t3e_palette.png",
+ "vertex_size": 36,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "snow",
+   "hex": "#F4F7FB",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "snow_side",
+   "hex": "#DCE6F0",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "t3_marble",
+   "hex": "#EBCFA2",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "t3_marble_shade",
+   "hex": "#D5B484",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "t3_marble_top",
+   "hex": "#F2DCB4",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "t3_slate",
+   "hex": "#2F3D5C",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "t3_slate_dark",
+   "hex": "#212B42",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "t3_gold",
+   "hex": "#DAAB37",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "t3_gold_dark",
+   "hex": "#A87E21",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "t3_blue",
+   "hex": "#2545A0",
+   "column": 48,
+   "emissive": false
+  }
+ ],
+ "order": [
+  "wl_bay_low",
+  "wl_bay_high",
+  "wl_post_low",
+  "wl_post_high",
+  "wl_gate_post",
+  "wl_arch",
+  "wl_lantern"
+ ],
+ "pieces": {
+  "wl_bay_low": {
+   "kind": "bay_low",
+   "tier": "royal_marble",
+   "budget": 198,
+   "castShadow": true,
+   "objects": {
+    "m14t3e_bay_low_Base": {
+     "mesh": "m14t3e_bay_low_Base.mesh",
+     "group": "Base",
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       -4.0,
+       0.0,
+       -0.97
+      ],
+      [
+       4.0,
+       2.88,
+       -0.03
+      ]
+     ],
+     "size": [
+      8.0,
+      2.88,
+      0.94
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "snow",
+      "t3_gold",
+      "t3_marble",
+      "t3_marble_shade",
+      "t3_slate",
+      "t3_slate_dark"
+     ],
+     "color": [
+      244,
+      247,
+      251
+     ]
+    }
+   },
+   "nominal": [
+    8.0,
+    3.0,
+    1.0
+   ],
+   "stretchX": [
+    0.85,
+    1.15
+   ],
+   "tris": 152,
+   "parts": 1,
+   "bbox": [
+    [
+     -4.0,
+     0.0,
+     -0.97
+    ],
+    [
+     4.0,
+     2.88,
+     -0.03
+    ]
+   ],
+   "size": [
+    8.0,
+    2.88,
+    0.94
+   ]
+  },
+  "wl_bay_high": {
+   "kind": "bay_high",
+   "tier": "royal_marble",
+   "budget": 150,
+   "castShadow": true,
+   "objects": {
+    "m14t3e_bay_high_Base": {
+     "mesh": "m14t3e_bay_high_Base.mesh",
+     "group": "Base",
+     "tris": 96,
+     "verts": 188,
+     "bbox": [
+      [
+       -4.0,
+       0.0,
+       -0.97
+      ],
+      [
+       4.0,
+       4.78,
+       -0.03
+      ]
+     ],
+     "size": [
+      8.0,
+      4.78,
+      0.94
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "snow",
+      "t3_blue",
+      "t3_gold",
+      "t3_marble",
+      "t3_slate",
+      "t3_slate_dark"
+     ],
+     "color": [
+      244,
+      247,
+      251
+     ]
+    }
+   },
+   "nominal": [
+    8.0,
+    5.0,
+    1.0
+   ],
+   "stretchX": [
+    0.85,
+    1.15
+   ],
+   "tris": 96,
+   "parts": 1,
+   "bbox": [
+    [
+     -4.0,
+     0.0,
+     -0.97
+    ],
+    [
+     4.0,
+     4.78,
+     -0.03
+    ]
+   ],
+   "size": [
+    8.0,
+    4.78,
+    0.94
+   ]
+  },
+  "wl_post_low": {
+   "kind": "post_low",
+   "tier": "royal_marble",
+   "budget": 91,
+   "castShadow": true,
+   "objects": {
+    "m14t3e_post_low_Base": {
+     "mesh": "m14t3e_post_low_Base.mesh",
+     "group": "Base",
+     "tris": 69,
+     "verts": 141,
+     "bbox": [
+      [
+       -1.0,
+       0.0,
+       -2.0
+      ],
+      [
+       1.0,
+       5.95,
+       0.0
+      ]
+     ],
+     "size": [
+      2.0,
+      5.95,
+      2.0
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "snow",
+      "snow_side",
+      "t3_blue",
+      "t3_gold",
+      "t3_gold_dark",
+      "t3_marble",
+      "t3_slate",
+      "t3_slate_dark"
+     ],
+     "color": [
+      244,
+      247,
+      251
+     ]
+    }
+   },
+   "nominal": [
+    2.0,
+    3.6,
+    2.0
+   ],
+   "lanternMount": {
+    "position": [
+     0.0,
+     4.05,
+     -1.42
+    ],
+    "facing": "-Z",
+    "note": "lantern origin on the post's recessed shaft face (local z -1.42); the lantern ends at local z -1.98, inside the post's 2 x 2 footprint"
+   },
+   "lanternLight": [
+    0.0,
+    3.7,
+    -1.72
+   ],
+   "tris": 69,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -2.0
+    ],
+    [
+     1.0,
+     5.95,
+     0.0
+    ]
+   ],
+   "size": [
+    2.0,
+    5.95,
+    2.0
+   ]
+  },
+  "wl_post_high": {
+   "kind": "post_high",
+   "tier": "royal_marble",
+   "budget": 107,
+   "castShadow": true,
+   "objects": {
+    "m14t3e_post_high_Base": {
+     "mesh": "m14t3e_post_high_Base.mesh",
+     "group": "Base",
+     "tris": 83,
+     "verts": 171,
+     "bbox": [
+      [
+       -1.0,
+       0.0,
+       -2.0
+      ],
+      [
+       1.0,
+       9.5,
+       0.0
+      ]
+     ],
+     "size": [
+      2.0,
+      9.5,
+      2.0
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "snow",
+      "snow_side",
+      "t3_blue",
+      "t3_gold",
+      "t3_gold_dark",
+      "t3_marble",
+      "t3_slate",
+      "t3_slate_dark"
+     ],
+     "color": [
+      244,
+      247,
+      251
+     ]
+    }
+   },
+   "nominal": [
+    2.0,
+    5.6,
+    2.0
+   ],
+   "lanternMount": {
+    "position": [
+     0.0,
+     5.6,
+     -1.42
+    ],
+    "facing": "-Z",
+    "note": "lantern origin on the post's recessed shaft face (local z -1.42); the lantern ends at local z -1.98, inside the post's 2 x 2 footprint"
+   },
+   "lanternLight": [
+    0.0,
+    5.25,
+    -1.72
+   ],
+   "tris": 83,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -2.0
+    ],
+    [
+     1.0,
+     9.5,
+     0.0
+    ]
+   ],
+   "size": [
+    2.0,
+    9.5,
+    2.0
+   ]
+  },
+  "wl_gate_post": {
+   "kind": "gate_post",
+   "tier": "royal_marble",
+   "budget": 111,
+   "castShadow": true,
+   "objects": {
+    "m14t3e_gate_post_Base": {
+     "mesh": "m14t3e_gate_post_Base.mesh",
+     "group": "Base",
+     "tris": 63,
+     "verts": 125,
+     "bbox": [
+      [
+       -1.0,
+       0.0,
+       -2.0
+      ],
+      [
+       1.0,
+       6.5,
+       0.0
+      ]
+     ],
+     "size": [
+      2.0,
+      6.5,
+      2.0
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "t3_blue",
+      "t3_gold",
+      "t3_marble",
+      "t3_slate",
+      "t3_slate_dark"
+     ],
+     "color": [
+      37,
+      69,
+      160
+     ]
+    }
+   },
+   "nominal": [
+    2.0,
+    6.5,
+    2.0
+   ],
+   "lanternMount": {
+    "position": [
+     0.0,
+     5.45,
+     -1.42
+    ],
+    "facing": "-Z",
+    "note": "lantern origin on the post's recessed shaft face (local z -1.42); the lantern ends at local z -1.98, inside the post's 2 x 2 footprint"
+   },
+   "lanternLight": [
+    0.0,
+    5.1,
+    -1.72
+   ],
+   "tris": 63,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -2.0
+    ],
+    [
+     1.0,
+     6.5,
+     0.0
+    ]
+   ],
+   "size": [
+    2.0,
+    6.5,
+    2.0
+   ]
+  },
+  "wl_arch": {
+   "kind": "arch",
+   "tier": "royal_marble",
+   "budget": 296,
+   "castShadow": true,
+   "objects": {
+    "m14t3e_arch_Base": {
+     "mesh": "m14t3e_arch_Base.mesh",
+     "group": "Base",
+     "tris": 264,
+     "verts": 524,
+     "bbox": [
+      [
+       -6.0,
+       6.5,
+       -2.0
+      ],
+      [
+       6.0,
+       12.0,
+       0.0
+      ]
+     ],
+     "size": [
+      12.0,
+      5.5,
+      2.0
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "snow",
+      "t3_blue",
+      "t3_gold",
+      "t3_gold_dark",
+      "t3_marble",
+      "t3_marble_shade",
+      "t3_marble_top",
+      "t3_slate",
+      "t3_slate_dark"
+     ],
+     "color": [
+      244,
+      247,
+      251
+     ]
+    }
+   },
+   "nominal": [
+    12.0,
+    9.5,
+    2.0
+   ],
+   "arch": {
+    "clearWidth": 8.0,
+    "clearHeightMin": 7.5,
+    "gatePostOrigins": [
+     [
+      -5.0,
+      0,
+      0
+     ],
+     [
+      5.0,
+      0,
+      0
+     ]
+    ],
+    "footprint": [
+     12.0,
+     2.0
+    ],
+    "bottom": 6.5,
+    "top": 12.0,
+    "note": "origin at ground under the middle of the opening on the inner face line; legs sit on both gate post caps (y 6.5); clear walking height >= 7.5 over the 8-wide opening; top 12.00"
+   },
+   "tris": 264,
+   "parts": 1,
+   "bbox": [
+    [
+     -6.0,
+     6.5,
+     -2.0
+    ],
+    [
+     6.0,
+     12.0,
+     0.0
+    ]
+   ],
+   "size": [
+    12.0,
+    5.5,
+    2.0
+   ]
+  },
+  "wl_lantern": {
+   "kind": "lantern",
+   "tier": "royal_marble",
+   "budget": 84,
+   "castShadow": false,
+   "objects": {
+    "m14t3e_lantern_Base": {
+     "mesh": "m14t3e_lantern_Base.mesh",
+     "group": "Base",
+     "tris": 66,
+     "verts": 144,
+     "bbox": [
+      [
+       -0.29,
+       -0.84,
+       -0.555
+      ],
+      [
+       0.29,
+       0.38,
+       0.0
+      ]
+     ],
+     "size": [
+      0.58,
+      1.22,
+      0.555
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "t3_gold",
+      "t3_slate_dark"
+     ],
+     "color": [
+      218,
+      171,
+      55
+     ]
+    },
+    "m14t3e_lantern_stage1_lights": {
+     "mesh": "m14t3e_lantern_stage1_lights.mesh",
+     "group": "stage1_lights",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -0.22,
+       -0.66,
+       -0.48
+      ],
+      [
+       0.22,
+       -0.04,
+       -0.12
+      ]
+     ],
+     "size": [
+      0.44,
+      0.62,
+      0.36
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "color": [
+      255,
+      200,
+      94
+     ]
+    }
+   },
+   "lightPoint": [
+    0.0,
+    -0.35,
+    -0.3
+   ],
+   "tris": 78,
+   "parts": 2,
+   "bbox": [
+    [
+     -0.29,
+     -0.84,
+     -0.555
+    ],
+    [
+     0.29,
+     0.38,
+     0.0
+    ]
+   ],
+   "size": [
+    0.58,
+    1.22,
+    0.555
+   ]
+  }
+ },
+ "totalTris": 805
+}

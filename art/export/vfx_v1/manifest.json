@@ -1,0 +1,243 @@
+{
+ "format": "hac-vfx-v1/1",
+ "generator": "art/blender/hac_vfx_v1.py",
+ "blender": "5.2.2 LTS",
+ "mesh_id_prefix": "rbxasset://HAC/vfx_v1/",
+ "texture_revision": "t1",
+ "axes": "Roblox axes, studs at SpecialMesh.Scale 1, +Y up, front -Z; origin = the effect's focal point",
+ "copy": "content/HAC/vfx_v1/ <- art/export/vfx_v1/rbxmesh/*.mesh + art/export/vfx_v1/tex/*.png",
+ "textures": "256 x 256 RGBA, white / greyscale (tint with SpecialMesh.VertexColor), straight alpha",
+ "meshes": {
+  "ring_soft": {
+   "uv": "u around (tiles), v radial: top row = outer lip",
+   "motion": "expand outward (scale XZ), fade",
+   "tint": [
+    255,
+    214,
+    150
+   ],
+   "use": "place_settle (dust tint), egg_ready_pulse, rarity_ring, estate halo",
+   "mesh": "vfx_ring_soft.mesh",
+   "texture": "vfx_ring_soft_t1.png",
+   "tris": 96,
+   "verts": 288,
+   "double_sided": true,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -1.0
+    ],
+    [
+     1.0,
+     0.04,
+     1.0
+    ]
+   ],
+   "size": [
+    2.0,
+    0.04,
+    2.0
+   ],
+   "alpha_coverage": 0.719
+  },
+  "ring_stepped": {
+   "uv": "u around, v up: top row = tooth tips",
+   "motion": "grow + rise, spin slowly, fade",
+   "tint": [
+    255,
+    196,
+    72
+   ],
+   "use": "hatch_pop, rarity_ring (Rare+), place_first_legendary",
+   "mesh": "vfx_ring_stepped.mesh",
+   "texture": "vfx_ring_stepped_t1.png",
+   "tris": 48,
+   "verts": 144,
+   "double_sided": true,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -1.0
+    ],
+    [
+     1.0,
+     0.6,
+     1.0
+    ]
+   ],
+   "size": [
+    2.0,
+    0.6,
+    2.0
+   ],
+   "alpha_coverage": 0.914
+  },
+  "dust_puff": {
+   "uv": "spherical: u around, v from the top pole",
+   "motion": "pop up (stepped scale), drift out, fade",
+   "tint": [
+    236,
+    222,
+    196
+   ],
+   "use": "building_land",
+   "mesh": "vfx_dust_puff.mesh",
+   "texture": "vfx_dust_puff_t1.png",
+   "tris": 128,
+   "verts": 384,
+   "double_sided": true,
+   "bbox": [
+    [
+     -0.476,
+     -0.323,
+     -0.474
+    ],
+    [
+     0.528,
+     0.535,
+     0.455
+    ]
+   ],
+   "size": [
+    1.004,
+    0.858,
+    0.929
+   ],
+   "alpha_coverage": 0.7
+  },
+  "sparkle_star": {
+   "uv": "planar per crossed copy",
+   "motion": "pop (back-out scale), spin, shrink in steps",
+   "tint": [
+    255,
+    236,
+    170
+   ],
+   "use": "place_first_*, hatch_pop (Legendary+), estate motes",
+   "mesh": "vfx_sparkle_star.mesh",
+   "texture": "vfx_sparkle_star_t1.png",
+   "tris": 64,
+   "verts": 192,
+   "double_sided": true,
+   "bbox": [
+    [
+     -1.0,
+     -1.0,
+     -1.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "size": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "alpha_coverage": 0.618
+  },
+  "light_beam": {
+   "uv": "u around, v up: top row = the top (fades out)",
+   "motion": "stretch up (scale Y), fade",
+   "tint": [
+    255,
+    210,
+    120
+   ],
+   "use": "rarity_ring Legendary (flicker) / Mythic / Celestial, shop_egg_idle",
+   "mesh": "vfx_light_beam.mesh",
+   "texture": "vfx_light_beam_t1.png",
+   "tris": 144,
+   "verts": 432,
+   "double_sided": true,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -1.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "size": [
+    2.0,
+    1.0,
+    2.0
+   ],
+   "alpha_coverage": 0.854
+  },
+  "confetti_sheet": {
+   "uv": "4 x 4 atlas, one cell per card",
+   "motion": "grow outward, fall, tumble, fade",
+   "tint": [
+    255,
+    160,
+    120
+   ],
+   "use": "hatch_pop by tier",
+   "mesh": "vfx_confetti_sheet.mesh",
+   "texture": "vfx_confetti_sheet_t1.png",
+   "tris": 48,
+   "verts": 144,
+   "double_sided": true,
+   "bbox": [
+    [
+     -0.967,
+     -0.378,
+     -1.116
+    ],
+    [
+     0.914,
+     0.39,
+     1.132
+    ]
+   ],
+   "size": [
+    1.882,
+    0.768,
+    2.248
+   ],
+   "alpha_coverage": 0.45
+  },
+  "crack_glow_arc": {
+   "uv": "u along the crack, v across",
+   "motion": "fixed at the seam, VertexColor brightens per step",
+   "tint": [
+    255,
+    170,
+    60
+   ],
+   "use": "crack_light",
+   "mesh": "vfx_crack_glow_arc.mesh",
+   "texture": "vfx_crack_glow_arc_t1.png",
+   "tris": 80,
+   "verts": 240,
+   "double_sided": true,
+   "bbox": [
+    [
+     -1.0,
+     -0.17,
+     -1.0
+    ],
+    [
+     1.0,
+     0.17,
+     0.174
+    ]
+   ],
+   "size": [
+    2.0,
+    0.34,
+    1.174
+   ],
+   "alpha_coverage": 0.859
+  }
+ }
+}

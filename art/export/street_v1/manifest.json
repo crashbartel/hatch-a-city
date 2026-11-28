@@ -1,0 +1,1383 @@
+{
+ "format": "hac-street-v1/1",
+ "theme": "street",
+ "generator": "art/blender/hac_street_v1.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up; origin = the piece's base point (see 'pivotNote'); front = -Z (Blender +Y); geometry is stored relative to the piece origin (1 x 1 x 1 holder parts at the origin, as decor_v1)",
+ "mesh_id_prefix": "rbxasset://HAC/street_v1/",
+ "texture": "rbxasset://HAC/street_v1/hac_street_palette.png",
+ "textureSnow": "rbxasset://HAC/street_v1/hac_street_palette_snow.png",
+ "vertex_size": 36,
+ "snowColumns": {
+  "st_cap_top": {
+   "column": 2,
+   "snow": "#F0F4F8"
+  },
+  "st_pine_top": {
+   "column": 7,
+   "snow": "#F0F4F8"
+  },
+  "st_hedge_top": {
+   "column": 10,
+   "snow": "#F0F4F8"
+  },
+  "st_leaf_top": {
+   "column": 13,
+   "snow": "#F0F4F8"
+  },
+  "st_rim_top": {
+   "column": 19,
+   "snow": "#E6ECF3"
+  }
+ },
+ "palette": [
+  {
+   "name": "st_iron_dark",
+   "hex": "#1F302B",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "st_iron",
+   "hex": "#2E463E",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "st_cap_top",
+   "hex": "#38544A",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "st_sign_dark",
+   "hex": "#245A45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "st_sign",
+   "hex": "#2E6F55",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "st_pine_dark",
+   "hex": "#22513C",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "st_pine",
+   "hex": "#2F6E50",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "st_pine_top",
+   "hex": "#3B7F5C",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "st_hedge_dark",
+   "hex": "#275C31",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "st_hedge",
+   "hex": "#3B8C40",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "st_hedge_top",
+   "hex": "#5AA84A",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "st_leaf_dark",
+   "hex": "#2E6E35",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "st_leaf",
+   "hex": "#4F9A45",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "st_leaf_top",
+   "hex": "#6BB650",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "st_bark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "st_bark_dark",
+   "hex": "#5C3D2A",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "st_planter_dark",
+   "hex": "#B9A27C",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "st_planter",
+   "hex": "#D9C59B",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "st_rim",
+   "hex": "#EADBB8",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "st_rim_top",
+   "hex": "#F1E5C8",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "st_cream",
+   "hex": "#F1E2BF",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "st_stone",
+   "hex": "#C9BFAF",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "st_stone_dark",
+   "hex": "#978B7C",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "st_red_dark",
+   "hex": "#962F2E",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "st_red",
+   "hex": "#C8433F",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "st_bloom_rose",
+   "hex": "#EE5A87",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "st_bloom_gold",
+   "hex": "#FFC233",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "st_bloom_violet",
+   "hex": "#9063DC",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "st_bloom_white",
+   "hex": "#FFF1D6",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "st_gold",
+   "hex": "#E0B04A",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "st_spare",
+   "hex": "#808080",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 31,
+   "emissive": true
+  }
+ ],
+ "order": [
+  "st1_lamp",
+  "st1_bollard",
+  "st1_tree_a",
+  "st1_tree_b",
+  "st1_planter",
+  "st1_planter_nose",
+  "st1_hedge",
+  "st1_shrub",
+  "st1_topiary",
+  "st1_post",
+  "st1_blade_post",
+  "st1_blade_cap",
+  "st1_finger_tip",
+  "st1_hanger"
+ ],
+ "pieces": {
+  "st1_lamp": {
+   "name": "Street lamp",
+   "budget": 160,
+   "uses": 28,
+   "castShadow": true,
+   "objects": {
+    "st1_lamp_Base": {
+     "mesh": "st1_lamp_Base.mesh",
+     "group": "Base",
+     "tris": 138,
+     "verts": 264,
+     "bbox": [
+      [
+       -0.658,
+       0.0,
+       -0.76
+      ],
+      [
+       0.658,
+       9.58,
+       0.76
+      ]
+     ],
+     "size": [
+      1.316,
+      9.58,
+      1.52
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ],
+     "snowColours": [
+      "st_cap_top"
+     ],
+     "color": [
+      56,
+      84,
+      74
+     ]
+    },
+    "st1_lamp_stage1_lights": {
+     "mesh": "st1_lamp_stage1_lights.mesh",
+     "group": "stage1_lights",
+     "tris": 20,
+     "verts": 36,
+     "bbox": [
+      [
+       -0.433,
+       7.34,
+       -0.5
+      ],
+      [
+       0.433,
+       8.66,
+       0.5
+      ]
+     ],
+     "size": [
+      0.866,
+      1.32,
+      1.0
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "snowColours": [],
+     "color": [
+      255,
+      200,
+      94
+     ]
+    }
+   },
+   "light": {
+    "position": [
+     0.0,
+     8.0,
+     0.0
+    ],
+    "note": "PointLight here (lantern centre)"
+   },
+   "tris": 158,
+   "streetTris": 4424,
+   "parts": 2,
+   "bbox": [
+    [
+     -0.658,
+     0.0,
+     -0.76
+    ],
+    [
+     0.658,
+     9.58,
+     0.76
+    ]
+   ],
+   "size": [
+    1.316,
+    9.58,
+    1.52
+   ]
+  },
+  "st1_bollard": {
+   "name": "Bollard / low lantern",
+   "budget": 100,
+   "uses": 11,
+   "castShadow": true,
+   "objects": {
+    "st1_bollard_Base": {
+     "mesh": "st1_bollard_Base.mesh",
+     "group": "Base",
+     "tris": 78,
+     "verts": 156,
+     "bbox": [
+      [
+       -0.381,
+       0.0,
+       -0.44
+      ],
+      [
+       0.381,
+       2.56,
+       0.44
+      ]
+     ],
+     "size": [
+      0.762,
+      2.56,
+      0.88
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ],
+     "snowColours": [
+      "st_cap_top"
+     ],
+     "color": [
+      56,
+      84,
+      74
+     ]
+    },
+    "st1_bollard_stage1_lights": {
+     "mesh": "st1_bollard_stage1_lights.mesh",
+     "group": "stage1_lights",
+     "tris": 20,
+     "verts": 36,
+     "bbox": [
+      [
+       -0.225,
+       1.6,
+       -0.26
+      ],
+      [
+       0.225,
+       2.04,
+       0.26
+      ]
+     ],
+     "size": [
+      0.45,
+      0.44,
+      0.52
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "snowColours": [],
+     "color": [
+      255,
+      200,
+      94
+     ]
+    }
+   },
+   "light": {
+    "position": [
+     0.0,
+     1.82,
+     0.0
+    ],
+    "note": "PointLight here (head centre)"
+   },
+   "tris": 98,
+   "streetTris": 1078,
+   "parts": 2,
+   "bbox": [
+    [
+     -0.381,
+     0.0,
+     -0.44
+    ],
+    [
+     0.381,
+     2.56,
+     0.44
+    ]
+   ],
+   "size": [
+    0.762,
+    2.56,
+    0.88
+   ]
+  },
+  "st1_tree_a": {
+   "name": "Median tree (round)",
+   "budget": 260,
+   "uses": 5,
+   "castShadow": true,
+   "objects": {
+    "st1_tree_a_Base": {
+     "mesh": "st1_tree_a_Base.mesh",
+     "group": "Base",
+     "tris": 216,
+     "verts": 552,
+     "bbox": [
+      [
+       -2.074,
+       0.0,
+       -2.006
+      ],
+      [
+       2.058,
+       9.038,
+       2.006
+      ]
+     ],
+     "size": [
+      4.133,
+      9.038,
+      4.011
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_bark",
+      "st_iron",
+      "st_iron_dark",
+      "st_leaf",
+      "st_leaf_dark",
+      "st_leaf_top",
+      "st_stone"
+     ],
+     "snowColours": [
+      "st_leaf_top"
+     ],
+     "color": [
+      122,
+      82,
+      56
+     ]
+    }
+   },
+   "tris": 216,
+   "streetTris": 1080,
+   "parts": 1,
+   "bbox": [
+    [
+     -2.074,
+     0.0,
+     -2.006
+    ],
+    [
+     2.058,
+     9.038,
+     2.006
+    ]
+   ],
+   "size": [
+    4.132,
+    9.038,
+    4.012
+   ]
+  },
+  "st1_tree_b": {
+   "name": "Median tree (pine)",
+   "budget": 260,
+   "uses": 4,
+   "castShadow": true,
+   "objects": {
+    "st1_tree_b_Base": {
+     "mesh": "st1_tree_b_Base.mesh",
+     "group": "Base",
+     "tris": 220,
+     "verts": 412,
+     "bbox": [
+      [
+       -2.361,
+       0.0,
+       -2.398
+      ],
+      [
+       2.315,
+       8.45,
+       2.205
+      ]
+     ],
+     "size": [
+      4.675,
+      8.45,
+      4.603
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_bark",
+      "st_iron",
+      "st_iron_dark",
+      "st_pine",
+      "st_pine_dark",
+      "st_pine_top",
+      "st_stone"
+     ],
+     "snowColours": [
+      "st_pine_top"
+     ],
+     "color": [
+      122,
+      82,
+      56
+     ]
+    }
+   },
+   "tris": 220,
+   "streetTris": 880,
+   "parts": 1,
+   "bbox": [
+    [
+     -2.361,
+     0.0,
+     -2.398
+    ],
+    [
+     2.315,
+     8.45,
+     2.205
+    ]
+   ],
+   "size": [
+    4.676,
+    8.45,
+    4.603
+   ]
+  },
+  "st1_planter": {
+   "name": "Flower planter",
+   "budget": 130,
+   "uses": 18,
+   "castShadow": true,
+   "objects": {
+    "st1_planter_Base": {
+     "mesh": "st1_planter_Base.mesh",
+     "group": "Base",
+     "tris": 116,
+     "verts": 276,
+     "bbox": [
+      [
+       -1.4,
+       0.0,
+       -1.4
+      ],
+      [
+       1.4,
+       1.796,
+       1.4
+      ]
+     ],
+     "size": [
+      2.8,
+      1.796,
+      2.8
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_bloom_gold",
+      "st_bloom_rose",
+      "st_bloom_violet",
+      "st_leaf",
+      "st_leaf_dark",
+      "st_leaf_top",
+      "st_planter",
+      "st_rim",
+      "st_rim_top"
+     ],
+     "snowColours": [
+      "st_leaf_top",
+      "st_rim_top"
+     ],
+     "color": [
+      255,
+      194,
+      51
+     ]
+    }
+   },
+   "tris": 116,
+   "streetTris": 2088,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.4,
+     0.0,
+     -1.4
+    ],
+    [
+     1.4,
+     1.796,
+     1.4
+    ]
+   ],
+   "size": [
+    2.8,
+    1.796,
+    2.8
+   ]
+  },
+  "st1_planter_nose": {
+   "name": "Nose planter",
+   "budget": 160,
+   "uses": 8,
+   "castShadow": true,
+   "objects": {
+    "st1_planter_nose_Base": {
+     "mesh": "st1_planter_nose_Base.mesh",
+     "group": "Base",
+     "tris": 144,
+     "verts": 348,
+     "bbox": [
+      [
+       -2.62,
+       0.0,
+       -2.62
+      ],
+      [
+       2.62,
+       1.633,
+       1.42
+      ]
+     ],
+     "size": [
+      5.24,
+      1.633,
+      4.04
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_bloom_gold",
+      "st_bloom_rose",
+      "st_bloom_violet",
+      "st_bloom_white",
+      "st_leaf",
+      "st_leaf_dark",
+      "st_leaf_top",
+      "st_planter",
+      "st_rim",
+      "st_rim_top"
+     ],
+     "snowColours": [
+      "st_leaf_top",
+      "st_rim_top"
+     ],
+     "color": [
+      255,
+      194,
+      51
+     ]
+    }
+   },
+   "signPost": {
+    "position": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": "a st1_blade_post may stand here (its foot sinks into the mound; no coplanar faces)"
+   },
+   "tris": 144,
+   "streetTris": 1152,
+   "parts": 1,
+   "bbox": [
+    [
+     -2.62,
+     0.0,
+     -2.62
+    ],
+    [
+     2.62,
+     1.633,
+     1.42
+    ]
+   ],
+   "size": [
+    5.24,
+    1.633,
+    4.04
+   ]
+  },
+  "st1_hedge": {
+   "name": "Hedge 10",
+   "budget": 180,
+   "uses": 18,
+   "castShadow": true,
+   "objects": {
+    "st1_hedge_Base": {
+     "mesh": "st1_hedge_Base.mesh",
+     "group": "Base",
+     "tris": 176,
+     "verts": 462,
+     "bbox": [
+      [
+       -5.0,
+       0.0,
+       -0.937
+      ],
+      [
+       5.0,
+       1.81,
+       0.94
+      ]
+     ],
+     "size": [
+      10.0,
+      1.81,
+      1.877
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_hedge",
+      "st_hedge_dark",
+      "st_hedge_top"
+     ],
+     "snowColours": [
+      "st_hedge_top"
+     ],
+     "color": [
+      59,
+      140,
+      64
+     ]
+    }
+   },
+   "tris": 176,
+   "streetTris": 3168,
+   "parts": 1,
+   "bbox": [
+    [
+     -5.0,
+     0.0,
+     -0.937
+    ],
+    [
+     5.0,
+     1.81,
+     0.94
+    ]
+   ],
+   "size": [
+    10.0,
+    1.81,
+    1.877
+   ]
+  },
+  "st1_shrub": {
+   "name": "Round shrub",
+   "budget": 110,
+   "uses": 3,
+   "castShadow": true,
+   "objects": {
+    "st1_shrub_Base": {
+     "mesh": "st1_shrub_Base.mesh",
+     "group": "Base",
+     "tris": 100,
+     "verts": 300,
+     "bbox": [
+      [
+       -1.145,
+       0.014,
+       -1.076
+      ],
+      [
+       1.145,
+       1.906,
+       1.076
+      ]
+     ],
+     "size": [
+      2.29,
+      1.892,
+      2.152
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_hedge",
+      "st_hedge_dark",
+      "st_hedge_top"
+     ],
+     "snowColours": [
+      "st_hedge_top"
+     ],
+     "color": [
+      59,
+      140,
+      64
+     ]
+    }
+   },
+   "tris": 100,
+   "streetTris": 300,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.145,
+     0.014,
+     -1.076
+    ],
+    [
+     1.145,
+     1.906,
+     1.076
+    ]
+   ],
+   "size": [
+    2.29,
+    1.892,
+    2.152
+   ]
+  },
+  "st1_topiary": {
+   "name": "Topiary ball",
+   "budget": 140,
+   "uses": 3,
+   "castShadow": true,
+   "objects": {
+    "st1_topiary_Base": {
+     "mesh": "st1_topiary_Base.mesh",
+     "group": "Base",
+     "tris": 140,
+     "verts": 276,
+     "bbox": [
+      [
+       -0.761,
+       0.0,
+       -0.761
+      ],
+      [
+       0.761,
+       2.88,
+       0.761
+      ]
+     ],
+     "size": [
+      1.522,
+      2.88,
+      1.522
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_bark",
+      "st_hedge",
+      "st_hedge_dark",
+      "st_hedge_top",
+      "st_iron",
+      "st_planter",
+      "st_rim_top"
+     ],
+     "snowColours": [
+      "st_hedge_top",
+      "st_rim_top"
+     ],
+     "color": [
+      122,
+      82,
+      56
+     ]
+    }
+   },
+   "tris": 140,
+   "streetTris": 420,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.761,
+     0.0,
+     -0.761
+    ],
+    [
+     0.761,
+     2.88,
+     0.761
+    ]
+   ],
+   "size": [
+    1.522,
+    2.88,
+    1.522
+   ]
+  },
+  "st1_post": {
+   "name": "Sign post",
+   "budget": 140,
+   "uses": 4,
+   "castShadow": true,
+   "objects": {
+    "st1_post_Base": {
+     "mesh": "st1_post_Base.mesh",
+     "group": "Base",
+     "tris": 118,
+     "verts": 228,
+     "bbox": [
+      [
+       -0.52,
+       0.0,
+       -0.6
+      ],
+      [
+       0.52,
+       9.78,
+       0.6
+      ]
+     ],
+     "size": [
+      1.039,
+      9.78,
+      1.2
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ],
+     "snowColours": [
+      "st_cap_top"
+     ],
+     "color": [
+      56,
+      84,
+      74
+     ]
+    }
+   },
+   "arms": {
+    "heights": [
+     6.9,
+     5.0
+    ],
+    "boardHeight": 1.7,
+    "boardThick": 0.3,
+    "note": "lower edge of each arm board (Roblox Y); arm board starts at the post axis (its inner end hidden in the shaft, r 0.2)"
+   },
+   "tris": 118,
+   "streetTris": 472,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.52,
+     0.0,
+     -0.6
+    ],
+    [
+     0.52,
+     9.78,
+     0.6
+    ]
+   ],
+   "size": [
+    1.04,
+    9.78,
+    1.2
+   ]
+  },
+  "st1_blade_post": {
+   "name": "Street-name post",
+   "budget": 180,
+   "uses": 2,
+   "castShadow": true,
+   "objects": {
+    "st1_blade_post_Base": {
+     "mesh": "st1_blade_post_Base.mesh",
+     "group": "Base",
+     "tris": 160,
+     "verts": 300,
+     "bbox": [
+      [
+       -1.0,
+       0.0,
+       -0.6
+      ],
+      [
+       1.0,
+       8.72,
+       0.6
+      ]
+     ],
+     "size": [
+      2.0,
+      8.72,
+      1.2
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron"
+     ],
+     "snowColours": [
+      "st_cap_top"
+     ],
+     "color": [
+      56,
+      84,
+      74
+     ]
+    }
+   },
+   "board": {
+    "lowerEdge": 8.5,
+    "height": 2.8,
+    "thick": 0.3,
+    "axis": "X (Roblox X): the board's length runs along the post's X",
+    "centre": [
+     0.0,
+     9.9,
+     0.0
+    ],
+    "note": "board centred on the post; any length"
+   },
+   "tris": 160,
+   "streetTris": 320,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.0,
+     0.0,
+     -0.6
+    ],
+    [
+     1.0,
+     8.72,
+     0.6
+    ]
+   ],
+   "size": [
+    2.0,
+    8.72,
+    1.2
+   ]
+  },
+  "st1_blade_cap": {
+   "name": "Blade end cap",
+   "budget": 110,
+   "uses": 4,
+   "castShadow": true,
+   "objects": {
+    "st1_blade_cap_Base": {
+     "mesh": "st1_blade_cap_Base.mesh",
+     "group": "Base",
+     "tris": 108,
+     "verts": 174,
+     "bbox": [
+      [
+       -0.14,
+       -0.16,
+       -0.2
+      ],
+      [
+       2.646,
+       2.96,
+       0.2
+      ]
+     ],
+     "size": [
+      2.786,
+      3.12,
+      0.4
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_cream",
+      "st_red",
+      "st_red_dark"
+     ],
+     "snowColours": [],
+     "color": [
+      241,
+      226,
+      191
+     ]
+    }
+   },
+   "tris": 108,
+   "streetTris": 432,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.14,
+     -0.16,
+     -0.2
+    ],
+    [
+     2.646,
+     2.96,
+     0.2
+    ]
+   ],
+   "size": [
+    2.786,
+    3.12,
+    0.4
+   ]
+  },
+  "st1_finger_tip": {
+   "name": "Fingerpost arrow tip",
+   "budget": 30,
+   "uses": 8,
+   "castShadow": true,
+   "objects": {
+    "st1_finger_tip_Base": {
+     "mesh": "st1_finger_tip_Base.mesh",
+     "group": "Base",
+     "tris": 16,
+     "verts": 30,
+     "bbox": [
+      [
+       -0.12,
+       -0.06,
+       -0.17
+      ],
+      [
+       1.05,
+       1.76,
+       0.17
+      ]
+     ],
+     "size": [
+      1.17,
+      1.82,
+      0.34
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_sign",
+      "st_sign_dark"
+     ],
+     "snowColours": [],
+     "color": [
+      46,
+      111,
+      85
+     ]
+    }
+   },
+   "tris": 16,
+   "streetTris": 128,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.12,
+     -0.06,
+     -0.17
+    ],
+    [
+     1.05,
+     1.76,
+     0.17
+    ]
+   ],
+   "size": [
+    1.17,
+    1.82,
+    0.34
+   ]
+  },
+  "st1_hanger": {
+   "name": "Shop board bracket",
+   "budget": 80,
+   "uses": 4,
+   "castShadow": true,
+   "objects": {
+    "st1_hanger_Base": {
+     "mesh": "st1_hanger_Base.mesh",
+     "group": "Base",
+     "tris": 76,
+     "verts": 156,
+     "bbox": [
+      [
+       -0.3,
+       -1.4,
+       -2.51
+      ],
+      [
+       0.3,
+       0.3,
+       0.0
+      ]
+     ],
+     "size": [
+      0.6,
+      1.7,
+      2.51
+     ],
+     "pivot": [
+      0,
+      0,
+      0
+     ],
+     "emissive": false,
+     "colours": [
+      "st_gold",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ],
+     "snowColours": [],
+     "color": [
+      224,
+      176,
+      74
+     ]
+    }
+   },
+   "hook": {
+    "position": [
+     0.0,
+     -1.0,
+     -2.0
+    ],
+    "note": "board top edge hangs here; place the bracket at each board end"
+   },
+   "tris": 76,
+   "streetTris": 304,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.3,
+     -1.4,
+     -2.51
+    ],
+    [
+     0.3,
+     0.3,
+     0.0
+    ]
+   ],
+   "size": [
+    0.6,
+    1.7,
+    2.51
+   ]
+  }
+ },
+ "totalTris": 1846,
+ "streetTris": 16246
+}

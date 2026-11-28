@@ -1,0 +1,530 @@
+{
+ "format": "hac-addon-m14/1",
+ "set": "cyberpunk_m14d",
+ "theme": "cyberpunk",
+ "mesh_id_prefix": "rbxasset://HAC/cyberpunk_m14d/",
+ "generator": "art/blender/hac_cyberpunk_m14d.py + art/blender/hac_m14d_ad2_common.py + art/blender/hac_cyberpunk_v1.py (v1 read-only) + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "as v1: Roblox axes, studs, +Y up, building front faces -Z, origin = bottom centre of the footprint; vertices are stored in building space (every Part sits at the v1 parts' identity CFrame); pivot / axis in the same space",
+ "vertex_size": 36,
+ "texture": "none in this set: the recipe gives every textured add-on the template's own Base TextureId (UVs address the columns of the shipped cyberpunk_v1 palette hac_cyberpunk_palette.png; snow swap safe)",
+ "uv_palette": "art/export/cyberpunk_v1/hac_cyberpunk_palette.png",
+ "copy": "art/export/cyberpunk_m14d/rbxmesh/*.mesh into <Studio content>/HAC/cyberpunk_m14d/ (tools/install_content.py)",
+ "groups": "Base / stage1_lights / stage2_extras = extra Parts M14_<piece> in that existing group Model; Motion = one Part <piece> in the NEW child Model Motion (pivot -> PivotOffset)",
+ "clearance": "exact triangle-triangle distance of each Motion part to the v1 Base + stage meshes, this set's static add-ons and the building's other Motion part, at 64 phases of its motion (D5's 16 phases are every 4th); must be >= 0.08",
+ "mark": {
+  "Legendary": {
+   "height": 1.2,
+   "allowance": 48,
+   "shape": "orb on a spindle",
+   "colours": [
+    "cy_yellow",
+    "cy_cyan_dark"
+   ]
+  },
+  "Mythic": {
+   "height": 1.6,
+   "allowance": 80,
+   "shape": "ringed orb",
+   "colours": [
+    "cy_yellow",
+    "cy_cyan_dark"
+   ]
+  },
+  "Celestial": {
+   "height": 2.0,
+   "allowance": 120,
+   "shape": "star crown",
+   "colours": [
+    "cy_yellow",
+    "cy_cyan_dark"
+   ]
+  }
+ },
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks are built at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0), same shapes, proportions and triangle counts; all numbers below are the x2 values",
+  "Legendary": "Orb: UV sphere 6 x 4 (36 tris), radius 0.36 (0.72 wide), centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at the roof (base buried 0.30) to a point in the orb centre, dark metal; 1.20 tall above the roof point; 44 tris (D5 ceiling 48)",
+  "Mythic": "Ringed orb: the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60, so 1.20 wide; 0.088 thick) round the orb centre tilted 20 degrees about X toward the front, dark metal; 1.60 tall; 80 tris",
+  "Celestial": "Star crown (contract 5e ruling 1, AD4's recipe): spindle = open octagonal cone (8 tris), radius 0.12 at the roof, base buried 0.30, apex at 1.66, dark metal; orb UV sphere 6 x 4 (36 tris), radius 0.36, centre 1.00, gold; the Mythic ring (36 tris; radius 0.42 to 0.60, 0.088 thick, 6 segments, tilted 20 degrees about X toward the front) round the orb centre, dark metal; star = five-point bipyramid (12 verts, 20 tris) facing the front, one point up, centre 1.66, points at radius 0.34, inner corners 0.153 (rotated 36 degrees), front and back apexes at +-0.14, gold; 2.00 tall; 100 tris",
+  "colours": "5e ruling 2: orb + star in the theme's gold (Art Deco: the lightest warm yellow of the palette), spindle + ring in the darkest metal / neutral that contrasts with it; per theme in `mark`"
+ },
+ "exceptions": {},
+ "order": [
+  "cy_data_spire",
+  "cy_skybridge_block",
+  "cy_synth_club",
+  "cy_arcology_core"
+ ],
+ "buildings": {
+  "cy_data_spire": {
+   "name": "Data Spire",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2222,
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_support": 0,
+   "tris_total": 2266,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.26,
+     3.6
+    ]
+   ],
+   "objects": {
+    "cy_data_spire_m14_Mark": {
+     "mesh": "cy_data_spire_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -1.432,
+       11.06,
+       -0.33
+      ],
+      [
+       -0.808,
+       12.56,
+       0.39
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      224,
+      74
+     ],
+     "colours": [
+      "cy_cyan_dark",
+      "cy_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -1.12,
+      11.36,
+      0.03
+     ],
+     "top": 12.56,
+     "height": 1.2,
+     "allowance": 48,
+     "shape": "orb on a spindle",
+     "spindle_buried": 0.3
+    }
+   }
+  },
+  "cy_skybridge_block": {
+   "name": "Skybridge Block",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2360,
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_support": 0,
+   "tris_total": 2404,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     13.97,
+     3.6
+    ]
+   ],
+   "objects": {
+    "cy_skybridge_block_m14_Mark": {
+     "mesh": "cy_skybridge_block_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -3.412,
+       12.3,
+       -1.16
+      ],
+      [
+       -2.788,
+       13.8,
+       -0.44
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      224,
+      74
+     ],
+     "colours": [
+      "cy_cyan_dark",
+      "cy_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -3.1,
+      12.6,
+      -0.8
+     ],
+     "top": 13.8,
+     "height": 1.2,
+     "allowance": 48,
+     "shape": "orb on a spindle",
+     "spindle_buried": 0.3
+    }
+   }
+  },
+  "cy_synth_club": {
+   "name": "Synthwave Dance Hall",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 1908,
+   "tris_detail": 294,
+   "tris_detail_ceiling": 304,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_support": 0,
+   "tris_total": 2246,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     12.35,
+     3.6
+    ]
+   ],
+   "objects": {
+    "cy_synth_club_m14_Mark": {
+     "mesh": "cy_synth_club_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -1.512,
+       9.68,
+       0.19
+      ],
+      [
+       -0.888,
+       11.18,
+       0.91
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      224,
+      74
+     ],
+     "colours": [
+      "cy_cyan_dark",
+      "cy_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -1.2,
+      9.98,
+      0.55
+     ],
+     "top": 11.18,
+     "height": 1.2,
+     "allowance": 48,
+     "shape": "orb on a spindle",
+     "spindle_buried": 0.3
+    },
+    "cy_synth_club_m14_Detail": {
+     "mesh": "cy_synth_club_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "kind": "detail",
+     "part": "M14_Detail",
+     "tris": 270,
+     "verts": 516,
+     "bbox": [
+      [
+       -3.1,
+       0.2,
+       1.34
+      ],
+      [
+       2.68,
+       6.64,
+       3.58
+      ]
+     ],
+     "size": [
+      5.78,
+      6.44,
+      2.24
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      54,
+      59,
+      78
+     ],
+     "colours": [
+      "cy_charcoal",
+      "cy_cyan",
+      "cy_cyan_dark",
+      "cy_glass",
+      "cy_indigo",
+      "cy_magenta",
+      "cy_navy",
+      "cy_slate",
+      "cy_steel"
+     ],
+     "starStage": null
+    },
+    "cy_synth_club_m14_DetailLights": {
+     "mesh": "cy_synth_club_m14_DetailLights.mesh",
+     "group": "stage1_lights",
+     "piece": "DetailLights",
+     "kind": "detail",
+     "part": "M14_DetailLights",
+     "tris": 24,
+     "verts": 48,
+     "bbox": [
+      [
+       -2.15,
+       4.78,
+       3.0
+      ],
+      [
+       2.95,
+       4.9,
+       3.07
+      ]
+     ],
+     "size": [
+      5.1,
+      0.12,
+      0.07
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      166,
+      220
+     ],
+     "colours": [
+      "lit_pink"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "cy_arcology_core": {
+   "name": "Arcology Biodome",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 3062,
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 80,
+   "tris_motion": 96,
+   "tris_motion_support": 0,
+   "tris_total": 3238,
+   "collision_box": [
+    [
+     -3.63,
+     0.0,
+     -3.6
+    ],
+    [
+     3.63,
+     18.27,
+     3.63
+    ]
+   ],
+   "objects": {
+    "cy_arcology_core_m14_Mark": {
+     "mesh": "cy_arcology_core_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 80,
+     "verts": 200,
+     "bbox": [
+      [
+       -0.6,
+       14.1,
+       -1.288
+      ],
+      [
+       0.6,
+       16.0,
+       -0.312
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      224,
+      74
+     ],
+     "colours": [
+      "cy_cyan_dark",
+      "cy_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      0.0,
+      14.4,
+      -0.8
+     ],
+     "top": 16.0,
+     "height": 1.6,
+     "allowance": 80,
+     "shape": "ringed orb",
+     "spindle_buried": 0.3
+    },
+    "cy_arcology_core_m14_DroneRing": {
+     "mesh": "cy_arcology_core_m14_DroneRing.mesh",
+     "group": "Motion",
+     "piece": "DroneRing",
+     "kind": "motion",
+     "part": "DroneRing",
+     "tris": 96,
+     "verts": 216,
+     "bbox": [
+      [
+       -1.31,
+       16.188,
+       -0.18
+      ],
+      [
+       1.31,
+       16.412,
+       2.56
+      ]
+     ],
+     "size": [
+      2.62,
+      0.224,
+      2.74
+     ],
+     "pivot": [
+      0.0,
+      16.3,
+      1.25
+     ],
+     "emissive": true,
+     "color": [
+      166,
+      248,
+      255
+     ],
+     "colours": [
+      "lit_cyan"
+     ],
+     "starStage": null,
+     "axis": [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     "motion": {
+      "spin": 1
+     },
+     "period": 23.0,
+     "phaseShift": 0.0,
+     "swept_bbox": [
+      [
+       -1.43,
+       16.188,
+       -0.18
+      ],
+      [
+       1.43,
+       16.412,
+       2.68
+      ]
+     ],
+     "clearance_min": 0.0896,
+     "clearance_phase": 0.828125,
+     "reach": 1.43,
+     "radius_mc2": 1.6,
+     "MotionPart": "DroneRing",
+     "tip_speed": 0.391
+    }
+   }
+  }
+ }
+}

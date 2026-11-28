@@ -1,0 +1,1281 @@
+{
+ "version": 2,
+ "schema": "hatch-motion v2 (art/export/hatch_motion_v2.json), keyed by building id",
+ "source": "art/blender/hac_suburban_high_v1.blend (generator art/blender/hac_suburban_high_v1.py), actions <id>.<variant>.<part>",
+ "fps": 100,
+ "units": "studs",
+ "axes": "Roblox: +X right, +Y up, -Z = the building front (Blender +Y). World turns the cloned model 180 degrees about Y at placement; tracks are in the model's own space, so apply them before that turn.",
+ "space": "relative to the building origin (bottom centre of the footprint); pos = the part pivot (= the Anim part's PivotOffset at rest)",
+ "rotation": "rotDeg = CFrame.Angles(rad(x), rad(y), rad(z)) about the part pivot, each channel interpolated separately",
+ "scale": "multiplier about the part pivot, Roblox axes (X, Y up, Z); 1 = authored size",
+ "fade": "0 = shown as authored, 1 = hidden (LocalTransparencyModifier)",
+ "ease": "easing of the segment that starts at this key",
+ "rest": "every track ends exactly at the rest pose (pos = pivot, rot 0, scale 1, fade 0) = the finished building",
+ "buildings": {
+  "sb_lantern_estate": {
+   "signature": "estate_lights",
+   "markerNames": [
+    "start",
+    "level1",
+    "level2",
+    "level3",
+    "crown",
+    "settle",
+    "end"
+   ],
+   "focus": "CupolaLight",
+   "pieces": {
+    "CupolaLight": {
+     "pivot": [
+      -0.325,
+      12.15,
+      1.75
+     ],
+     "object": "sb_lantern_estate_anim_CupolaLight",
+     "mesh": "sb_lantern_estate_anim_CupolaLight.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Level1": {
+     "pivot": [
+      0.0,
+      0.9,
+      -0.0
+     ],
+     "object": "sb_lantern_estate_anim_Level1",
+     "mesh": "sb_lantern_estate_anim_Level1.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Level2": {
+     "pivot": [
+      0.0,
+      4.3,
+      -0.0
+     ],
+     "object": "sb_lantern_estate_anim_Level2",
+     "mesh": "sb_lantern_estate_anim_Level2.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Level3": {
+     "pivot": [
+      0.0,
+      7.7,
+      -0.0
+     ],
+     "object": "sb_lantern_estate_anim_Level3",
+     "mesh": "sb_lantern_estate_anim_Level3.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "PorchLantern": {
+     "pivot": [
+      -0.9,
+      3.55,
+      -1.6
+     ],
+     "object": "sb_lantern_estate_anim_PorchLantern",
+     "mesh": "sb_lantern_estate_anim_PorchLantern.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Windows1": {
+     "pivot": [
+      0.0,
+      0.9,
+      -0.0
+     ],
+     "object": "sb_lantern_estate_anim_Windows1",
+     "mesh": "sb_lantern_estate_anim_Windows1.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Windows2": {
+     "pivot": [
+      0.0,
+      4.3,
+      -0.0
+     ],
+     "object": "sb_lantern_estate_anim_Windows2",
+     "mesh": "sb_lantern_estate_anim_Windows2.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Windows3": {
+     "pivot": [
+      0.0,
+      7.7,
+      -0.0
+     ],
+     "object": "sb_lantern_estate_anim_Windows3",
+     "mesh": "sb_lantern_estate_anim_Windows3.mesh",
+     "emissive": true,
+     "starStage": 1
+    }
+   },
+   "variants": {
+    "full": {
+     "duration": 3.0,
+     "markers": {
+      "start": 0.0,
+      "level1": 0.1,
+      "level2": 0.8,
+      "level3": 1.5,
+      "crown": 2.3,
+      "settle": 2.75,
+      "end": 3.0
+     },
+     "tracks": {
+      "CupolaLight": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.325,
+         12.15,
+         1.75
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.55,
+         0.55,
+         0.55
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 2.3,
+        "pos": [
+         -0.325,
+         12.15,
+         1.75
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.55,
+         0.55,
+         0.55
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 2.52,
+        "pos": [
+         -0.325,
+         12.15,
+         1.75
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.1,
+         1.1,
+         1.1
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.72,
+        "pos": [
+         -0.325,
+         12.15,
+         1.75
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Level1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         0.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.96,
+         0.62,
+         0.96
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.1,
+        "pos": [
+         0.0,
+         0.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.96,
+         0.62,
+         0.96
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.25,
+        "pos": [
+         0.0,
+         0.625,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.97,
+         0.82,
+         0.97
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.48,
+        "pos": [
+         0.0,
+         1.1,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.02,
+         1.05,
+         1.02
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.62,
+        "pos": [
+         0.0,
+         0.86,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.985,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.72,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Level2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         3.45,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.96,
+         0.62,
+         0.96
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.8,
+        "pos": [
+         0.0,
+         3.45,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.96,
+         0.62,
+         0.96
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.95,
+        "pos": [
+         0.0,
+         3.875,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.97,
+         0.82,
+         0.97
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.18,
+        "pos": [
+         0.0,
+         4.5,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.02,
+         1.05,
+         1.02
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.32,
+        "pos": [
+         0.0,
+         4.26,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.985,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.42,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Level3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         6.85,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.96,
+         0.62,
+         0.96
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.5,
+        "pos": [
+         0.0,
+         6.85,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.96,
+         0.62,
+         0.96
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 1.65,
+        "pos": [
+         0.0,
+         7.275,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.97,
+         0.82,
+         0.97
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.88,
+        "pos": [
+         0.0,
+         7.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.02,
+         1.05,
+         1.02
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.02,
+        "pos": [
+         0.0,
+         7.66,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.985,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.12,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "PorchLantern": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.9,
+         3.55,
+         -1.6
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.62,
+        "pos": [
+         -0.9,
+         3.55,
+         -1.6
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.84,
+        "pos": [
+         -0.9,
+         3.55,
+         -1.6
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.78,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 1.0,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.48,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 1.7,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 2.18,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 2.4,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    },
+    "reduced": {
+     "duration": 0.45,
+     "markers": {
+      "start": 0.0,
+      "level1": 0.0,
+      "level2": 0.0,
+      "level3": 0.0,
+      "crown": 0.2,
+      "settle": 0.42,
+      "end": 0.45
+     },
+     "tracks": {
+      "CupolaLight": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.325,
+         12.15,
+         1.75
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.2,
+        "pos": [
+         -0.325,
+         12.15,
+         1.75
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.42,
+        "pos": [
+         -0.325,
+         12.15,
+         1.75
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Level1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Level2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Level3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "PorchLantern": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.9,
+         3.55,
+         -1.6
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         -0.9,
+         3.55,
+         -1.6
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         -0.9,
+         3.55,
+         -1.6
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         0.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         4.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         7.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    }
+   }
+  }
+ }
+}

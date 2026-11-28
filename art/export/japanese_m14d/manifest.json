@@ -1,0 +1,772 @@
+{
+ "format": "hac-addon-m14/1",
+ "set": "japanese_m14d",
+ "theme": "japanese",
+ "mesh_id_prefix": "rbxasset://HAC/japanese_m14d/",
+ "generator": "art/blender/hac_japanese_m14d.py + art/blender/hac_m14d_addons.py + art/blender/hac_japanese_v1.py (read-only) + art/blender/hac_suburban_kit.py (read-only) (Blender 5.2.2 LTS)",
+ "axes": "as v1 (Roblox axes, front -Z, origin bottom centre); vertices in building space, Part CFrame = the v1 parts' identity CFrame; pivot = PivotOffset position",
+ "texture_note": "no palette here: every part takes the template's own Base TextureId (UVs are the v1 palette columns of japanese_v1/hac_japanese_palette.png)",
+ "copy": "art/export/japanese_m14d/rbxmesh/*.mesh into <Studio content>/HAC/japanese_m14d/ (one flat folder)",
+ "vertex_size": 36,
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks are built at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0), same shapes, proportions and triangle counts; all numbers below are the x2 values. Contract 5e ruling 1: ONE Celestial star crown (this recipe); ruling 2: spindle and ring in the darkest metal / neutral of the theme that contrasts with its gold, orb and star in the theme's gold",
+  "Legendary": "Orb: UV sphere 6 x 4 (36 tris), radius 0.36 (0.72 wide), centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at the roof (base buried 0.30) to a point in the orb centre, dark metal; 1.20 tall above the roof point; 44 tris (D5 ceiling 48)",
+  "Mythic": "Ringed orb: the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60, so 1.20 wide; 0.088 thick) round the orb centre tilted 20 degrees about X toward the front, dark metal; 1.60 tall; 80 tris",
+  "Celestial": "Star crown: spindle = open octagonal cone (8 tris), radius 0.12 at the roof, base buried 0.30, apex at 1.66 (the star centre), dark metal; orb UV sphere 6 x 4 (36 tris), radius 0.36, centre 1.00, gold; the Mythic ring (radius 0.42 to 0.60, 0.088 thick, 6 segments, tilted 20 degrees toward the front, 36 tris) round the orb centre, dark metal; star = five-point bipyramid (12 verts, 20 tris) facing the front, one point straight up, centre 1.66, outer points at radius 0.34, inner corners at 0.153 (rotated 36 degrees), front and back apexes at +-0.14, gold; 100 tris, 2.00 tall",
+  "colours": {
+   "orb": "gold",
+   "star": "gold",
+   "spindle": "metal",
+   "ring": "metal"
+  }
+ },
+ "exceptions": {
+  "jp_blossom_castle/Koinobori": "joint (contract 5e ruling 10): the gold collar round M14_KoiPole; the pole shaft is left out of clearance_min, which is measured against everything else (the knob included)",
+  "jp_lake_pavilion/Boat": "joint (contract 5e ruling 10): the hull is sunk 0.10 into the pond; the pond's water slab (its surface at y 0.12 and its floor face at y 0) is left out of clearance_min, which is measured against everything else (bridge, rocks, lotus pads, deck, posts)",
+  "jp_sky_pagoda/Bell": "joint (contract 5e ruling 10): the bell's loop hangs on the pin of M14_BellHook; the hook (rod, yoke, cheeks, pin) is left out of clearance_min, which is measured against everything else (eave, wall, lanterns)"
+ },
+ "order": [
+  "jp_garden_villa",
+  "jp_three_tier_pagoda",
+  "jp_blossom_castle",
+  "jp_lake_pavilion",
+  "jp_sky_pagoda"
+ ],
+ "buildings": {
+  "jp_garden_villa": {
+   "name": "Garden Villa",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2026,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     12.521,
+     3.616
+    ]
+   ],
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_static": 0,
+   "objects": {
+    "jp_garden_villa_m14_Mark": {
+     "mesh": "jp_garden_villa_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       2.655,
+       4.655,
+       -0.889
+      ],
+      [
+       3.279,
+       6.155,
+       -0.169
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "metal"
+     ],
+     "kind": "mark",
+     "sha256": "f4ecec946d4a2bccfccb92913fed024127e7f5135958a3654a52bcd5c5cb699d",
+     "place": {
+      "roof": [
+       2.966893,
+       4.955295,
+       -0.52922
+      ],
+      "rule": "front-right upturned corner of the lower hall roof (the crowning gable is too close to the top for the doubled mark; its ridge ends carry gold ornaments)"
+     },
+     "rest_clearance": 0.48
+    }
+   }
+  },
+  "jp_three_tier_pagoda": {
+   "name": "Three-Tier Pagoda",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2376,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.376,
+     3.631
+    ]
+   ],
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_static": 0,
+   "objects": {
+    "jp_three_tier_pagoda_m14_Mark": {
+     "mesh": "jp_three_tier_pagoda_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -1.112,
+       9.642,
+       -0.86
+      ],
+      [
+       -0.488,
+       11.142,
+       -0.14
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "metal"
+     ],
+     "kind": "mark",
+     "sha256": "247bccd1e21f5bebb4fe0d8ca98c785fd119f767b857d7eaf6cac6a61f6e7d33",
+     "place": {
+      "roof": [
+       -0.8,
+       9.941516876220703,
+       -0.5
+      ],
+      "rule": "round 2: halfway up the top roof's bare front slope, beside the hip from the front-left corner (round 1 sat on the corner tip and read as one more pagoda ornament; the apex carries the finial)"
+     },
+     "rest_clearance": 0.3013
+    }
+   }
+  },
+  "jp_blossom_castle": {
+   "name": "Blossom Castle",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 2444,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.462,
+     3.602
+    ]
+   ],
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 80,
+   "tris_motion": 100,
+   "tris_static": 20,
+   "objects": {
+    "jp_blossom_castle_m14_KoiPole": {
+     "mesh": "jp_blossom_castle_m14_KoiPole.mesh",
+     "group": "Base",
+     "piece": "KoiPole",
+     "tris": 20,
+     "verts": 48,
+     "bbox": [
+      [
+       3.293,
+       0.18,
+       -1.057
+      ],
+      [
+       3.407,
+       8.42,
+       -0.943
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "wood_deep"
+     ],
+     "kind": "static",
+     "sha256": "bd1bc8e5cabaa124279e255f2b5fe5ee700998ac84927f50ee2dd3e27584fc10"
+    },
+    "jp_blossom_castle_m14_Mark": {
+     "mesh": "jp_blossom_castle_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "tris": 80,
+     "verts": 202,
+     "bbox": [
+      [
+       -0.35,
+       14.872,
+       -0.788
+      ],
+      [
+       0.85,
+       16.772,
+       0.188
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "metal"
+     ],
+     "kind": "mark",
+     "sha256": "fa930b63d41e7dc86ecc2e8783e78fc3507c34dbe9d727d9701a70e7c4e3b0e7",
+     "place": {
+      "roof": [
+       0.25,
+       15.172208786010742,
+       -0.3
+      ],
+      "rule": "round 2: the top roof's camera-facing (front) bare slope, roof point below y 15.86, between and below the two gold ridge horns (round 1 sat in front of a lit window among the eave horns)"
+     },
+     "rest_clearance": 0.1226
+    },
+    "jp_blossom_castle_m14_Koinobori": {
+     "mesh": "jp_blossom_castle_m14_Koinobori.mesh",
+     "group": "Motion",
+     "piece": "Koinobori",
+     "tris": 100,
+     "verts": 192,
+     "bbox": [
+      [
+       2.419,
+       7.26,
+       -1.355
+      ],
+      [
+       3.43,
+       7.994,
+       -0.864
+      ]
+     ],
+     "pivot": [
+      3.35,
+      7.9,
+      -1.0
+     ],
+     "emissive": false,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "gold",
+      "koi",
+      "plaster",
+      "vermilion"
+     ],
+     "kind": "motion",
+     "sha256": "9e45dd2e4cbe2f989fa5e426b5522215f055a5d5288eba2d288f2ec097aa6497",
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "flutter": 22
+     },
+     "period": 7.6,
+     "phase": 0.0,
+     "swept_bbox": [
+      [
+       2.366,
+       7.26,
+       -1.637
+      ],
+      [
+       3.43,
+       7.994,
+       -0.826
+      ]
+     ],
+     "clearance_min": 0.22,
+     "clearance_phases": 16,
+     "tip_speed": 0.442,
+     "reach": 0.984,
+     "clearance_exempt": [
+      {
+       "p": [
+        3.35,
+        7.9,
+        -1.0
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 0.07,
+       "h": [
+        -7.8,
+        0.3
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "jp_lake_pavilion": {
+   "name": "Lake Pavilion",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 2578,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.1,
+     3.68
+    ]
+   ],
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 80,
+   "tris_motion": 44,
+   "tris_static": 0,
+   "objects": {
+    "jp_lake_pavilion_m14_Mark": {
+     "mesh": "jp_lake_pavilion_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "tris": 80,
+     "verts": 186,
+     "bbox": [
+      [
+       -2.988,
+       12.355,
+       -1.752
+      ],
+      [
+       -1.788,
+       14.255,
+       -0.776
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "metal"
+     ],
+     "kind": "mark",
+     "sha256": "c343663d25ced0039c0d9eef750fedb94d5fcc75f2eb8b668dfc440ed6d708c8",
+     "place": {
+      "roof": [
+       -2.388331,
+       12.655295,
+       -1.264125
+      ],
+      "rule": "front-left upturned corner of the top roof (the apex carries the gold crown)"
+     },
+     "rest_clearance": 0.88
+    },
+    "jp_lake_pavilion_m14_Boat": {
+     "mesh": "jp_lake_pavilion_m14_Boat.mesh",
+     "group": "Motion",
+     "piece": "Boat",
+     "tris": 44,
+     "verts": 92,
+     "bbox": [
+      [
+       -1.21,
+       0.02,
+       -2.765
+      ],
+      [
+       -0.69,
+       0.312,
+       -1.335
+      ]
+     ],
+     "pivot": [
+      -0.95,
+      0.12,
+      -2.05
+     ],
+     "emissive": false,
+     "color": [
+      94,
+      65,
+      48
+     ],
+     "colours": [
+      "wood_deep",
+      "wood_natural"
+     ],
+     "kind": "motion",
+     "sha256": "ed70cfdddbc11c8edfc082d16b432ced94cc83c666728dc750eab5fb380a58a3",
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": {
+      "swing": 5,
+      "bob": 0.06
+     },
+     "period": 5.0,
+     "phase": 0.0,
+     "swept_bbox": [
+      [
+       -1.226,
+       0.019,
+       -2.765
+      ],
+      [
+       -0.674,
+       0.394,
+       -1.335
+      ]
+     ],
+     "clearance_min": 0.2019,
+     "clearance_phases": 16,
+     "tip_speed": 0.097,
+     "reach": 0.324,
+     "clearance_exempt": [
+      {
+       "p": [
+        -0.95,
+        0.12,
+        -2.05
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 10.0,
+       "h": [
+        -0.121,
+        0.001
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "jp_sky_pagoda": {
+   "name": "Sky Pagoda",
+   "rarity": "Celestial",
+   "budget": 4200,
+   "tris_v1": 3714,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     25.336,
+     3.699
+    ]
+   ],
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 100,
+   "tris_motion": 130,
+   "tris_static": 60,
+   "objects": {
+    "jp_sky_pagoda_m14_BellHook": {
+     "mesh": "jp_sky_pagoda_m14_BellHook.mesh",
+     "group": "Base",
+     "piece": "BellHook",
+     "tris": 60,
+     "verts": 120,
+     "bbox": [
+      [
+       -1.045,
+       3.429,
+       -2.225
+      ],
+      [
+       -0.855,
+       3.839,
+       -2.175
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      94,
+      65,
+      48
+     ],
+     "colours": [
+      "wood_deep"
+     ],
+     "kind": "static",
+     "sha256": "abb32f776d76e4303d9b5f8363ef375f85ee157f3d144273c90669cb52229535"
+    },
+    "jp_sky_pagoda_m14_Mark": {
+     "mesh": "jp_sky_pagoda_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "tris": 100,
+     "verts": 264,
+     "bbox": [
+      [
+       -2.68,
+       15.945,
+       -2.155
+      ],
+      [
+       -1.48,
+       18.245,
+       -1.178
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "metal"
+     ],
+     "kind": "mark",
+     "sha256": "c9346b530f48a0f141af5d4b6a3699455b257026a373d9b98419d4ff5577c14b",
+     "place": {
+      "roof": [
+       -2.079833,
+       16.245293,
+       -1.666696
+      ],
+      "rule": "front-left upturned corner of the fifth roof (the apex carries the glowing finial)"
+     },
+     "rest_clearance": 0.64
+    },
+    "jp_sky_pagoda_m14_Bell": {
+     "mesh": "jp_sky_pagoda_m14_Bell.mesh",
+     "group": "Motion",
+     "piece": "Bell",
+     "tris": 90,
+     "verts": 180,
+     "bbox": [
+      [
+       -1.12,
+       2.779,
+       -2.347
+      ],
+      [
+       -0.78,
+       3.569,
+       -2.053
+      ]
+     ],
+     "pivot": [
+      -0.95,
+      3.4689,
+      -2.2
+     ],
+     "emissive": false,
+     "color": [
+      192,
+      143,
+      44
+     ],
+     "colours": [
+      "gold_dark",
+      "plaster"
+     ],
+     "kind": "motion",
+     "sha256": "c7a323a56096e814bb069aa7d73d5b34042a8173a7124c88d1db1b0b6b5eeb45",
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": {
+      "swing": 6
+     },
+     "period": 3.2,
+     "phase": 0.0,
+     "swept_bbox": [
+      [
+       -1.12,
+       2.779,
+       -2.39
+      ],
+      [
+       -0.78,
+       3.569,
+       -2.01
+      ]
+     ],
+     "clearance_min": 0.2318,
+     "clearance_phases": 16,
+     "tip_speed": 0.142,
+     "reach": 0.69,
+     "clearance_exempt": [
+      {
+       "p": [
+        -0.95,
+        3.4689,
+        -2.2
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 0.13,
+       "h": [
+        -0.05,
+        0.38
+       ]
+      }
+     ]
+    },
+    "jp_sky_pagoda_m14_Cloud": {
+     "mesh": "jp_sky_pagoda_m14_Cloud.mesh",
+     "group": "Motion",
+     "piece": "Cloud",
+     "tris": 40,
+     "verts": 120,
+     "bbox": [
+      [
+       1.762,
+       8.506,
+       0.743
+      ],
+      [
+       2.842,
+       9.094,
+       1.457
+      ]
+     ],
+     "pivot": [
+      2.25,
+      8.8,
+      1.1
+     ],
+     "emissive": false,
+     "color": [
+      247,
+      241,
+      227
+     ],
+     "colours": [
+      "plaster"
+     ],
+     "kind": "motion",
+     "sha256": "929a4cb2ecfc41faa5752da50ba67ffcd4ccbf851028ec6039875b42b41f32b1",
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": {
+      "slide": 0.6,
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "bob": 0.05
+     },
+     "period": 14.0,
+     "phase": 0.37,
+     "swept_bbox": [
+      [
+       1.762,
+       8.506,
+       0.743
+      ],
+      [
+       3.442,
+       9.144,
+       1.457
+      ]
+     ],
+     "clearance_min": 0.3555,
+     "clearance_phases": 16,
+     "tip_speed": 0.135,
+     "reach": 0.383
+    }
+   }
+  }
+ }
+}

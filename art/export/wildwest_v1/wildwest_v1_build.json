@@ -1,0 +1,1370 @@
+{
+ "format": "hac-wildwest-v1-build/1",
+ "generator": "art/blender/hac_wildwest_v1.py",
+ "blender": "5.2.2 LTS",
+ "palette": {
+  "file": "hac_wildwest_palette.png",
+  "size": [
+   256,
+   256
+  ],
+  "columns": 32,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "adobe",
+    "hex": "#E9AF76",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.015625,
+     0.5
+    ]
+   },
+   {
+    "name": "adobe_lt",
+    "hex": "#F8D9A8",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.046875,
+     0.5
+    ]
+   },
+   {
+    "name": "adobe_rose",
+    "hex": "#E58E6A",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.078125,
+     0.5
+    ]
+   },
+   {
+    "name": "adobe_dk",
+    "hex": "#C47F50",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.109375,
+     0.5
+    ]
+   },
+   {
+    "name": "sand",
+    "hex": "#F3CD8C",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.140625,
+     0.5
+    ]
+   },
+   {
+    "name": "sand_dk",
+    "hex": "#CF9A5E",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.171875,
+     0.5
+    ]
+   },
+   {
+    "name": "tile",
+    "hex": "#DC6239",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.203125,
+     0.5
+    ]
+   },
+   {
+    "name": "tile_dk",
+    "hex": "#A9482C",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.234375,
+     0.5
+    ]
+   },
+   {
+    "name": "timber",
+    "hex": "#8E5A33",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.265625,
+     0.5
+    ]
+   },
+   {
+    "name": "timber_dk",
+    "hex": "#5A3720",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.296875,
+     0.5
+    ]
+   },
+   {
+    "name": "plank",
+    "hex": "#BC844C",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.328125,
+     0.5
+    ]
+   },
+   {
+    "name": "glass",
+    "hex": "#2E4B78",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.359375,
+     0.5
+    ]
+   },
+   {
+    "name": "turq",
+    "hex": "#2BB3A6",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.390625,
+     0.5
+    ]
+   },
+   {
+    "name": "turq_lt",
+    "hex": "#8BE2D4",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.421875,
+     0.5
+    ]
+   },
+   {
+    "name": "sky",
+    "hex": "#4B8EDB",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.453125,
+     0.5
+    ]
+   },
+   {
+    "name": "navy",
+    "hex": "#2C3C82",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.484375,
+     0.5
+    ]
+   },
+   {
+    "name": "canvas",
+    "hex": "#FFF1DA",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.515625,
+     0.5
+    ]
+   },
+   {
+    "name": "red",
+    "hex": "#E14B3B",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.546875,
+     0.5
+    ]
+   },
+   {
+    "name": "gold",
+    "hex": "#FFC234",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.578125,
+     0.5
+    ]
+   },
+   {
+    "name": "brass",
+    "hex": "#C88B2C",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.609375,
+     0.5
+    ]
+   },
+   {
+    "name": "iron",
+    "hex": "#4B4553",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.640625,
+     0.5
+    ]
+   },
+   {
+    "name": "cactus",
+    "hex": "#5EB04B",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.671875,
+     0.5
+    ]
+   },
+   {
+    "name": "cactus_dk",
+    "hex": "#3B7F38",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.703125,
+     0.5
+    ]
+   },
+   {
+    "name": "pink",
+    "hex": "#FF8EB0",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.734375,
+     0.5
+    ]
+   },
+   {
+    "name": "mint",
+    "hex": "#9FE7C4",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.765625,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.796875,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.828125,
+     0.5
+    ]
+   },
+   {
+    "name": "denim",
+    "hex": "#4F7CC9",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.859375,
+     0.5
+    ]
+   },
+   {
+    "name": "glow",
+    "hex": "#FFD35C",
+    "column": 28,
+    "emissive": true,
+    "uv": [
+     0.890625,
+     0.5
+    ]
+   },
+   {
+    "name": "star_glow",
+    "hex": "#FFE97F",
+    "column": 29,
+    "emissive": true,
+    "uv": [
+     0.921875,
+     0.5
+    ]
+   },
+   {
+    "name": "sun_glow",
+    "hex": "#FF9B2E",
+    "column": 30,
+    "emissive": true,
+    "uv": [
+     0.953125,
+     0.5
+    ]
+   },
+   {
+    "name": "white",
+    "hex": "#FFF8EE",
+    "column": 31,
+    "emissive": false,
+    "uv": [
+     0.984375,
+     0.5
+    ]
+   }
+  ]
+ },
+ "buildings": {
+  "ww_adobe_casita": {
+   "name": "Adobe Casita",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "budget": 1600,
+   "heightMax": 11.0,
+   "obj": "obj/ww_adobe_casita.obj",
+   "fbx": "fbx/ww_adobe_casita.fbx",
+   "objects": {
+    "ww_adobe_casita_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "adobe_dk",
+      "adobe",
+      "adobe_lt",
+      "timber",
+      "plank",
+      "sand",
+      "timber_dk",
+      "glass",
+      "turq",
+      "iron",
+      "tile",
+      "tile_dk"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_adobe_casita_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_adobe_casita_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "tile",
+      "cactus",
+      "cactus_dk",
+      "pink",
+      "timber_dk",
+      "red"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_adobe_casita_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "red",
+      "skin",
+      "plank",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ww_general_store": {
+   "name": "Dusty General Store",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "budget": 1600,
+   "heightMax": 11.0,
+   "obj": "obj/ww_general_store.obj",
+   "fbx": "fbx/ww_general_store.fbx",
+   "objects": {
+    "ww_general_store_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber",
+      "sand_dk",
+      "plank",
+      "timber_dk",
+      "tile",
+      "tile_dk",
+      "sand",
+      "red",
+      "canvas",
+      "gold",
+      "turq",
+      "glass",
+      "iron"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_general_store_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_general_store_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "canvas",
+      "timber",
+      "timber_dk",
+      "tile",
+      "cactus",
+      "cactus_dk",
+      "pink"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_general_store_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "turq",
+      "white",
+      "skin",
+      "timber",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ww_pueblo_tower": {
+   "name": "Pueblo Tower",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "budget": 2400,
+   "heightMax": 15.0,
+   "obj": "obj/ww_pueblo_tower.obj",
+   "fbx": "fbx/ww_pueblo_tower.fbx",
+   "objects": {
+    "ww_pueblo_tower_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "adobe_dk",
+      "adobe",
+      "adobe_lt",
+      "adobe_rose",
+      "timber",
+      "turq",
+      "sand",
+      "timber_dk",
+      "glass",
+      "sand_dk",
+      "iron"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_pueblo_tower_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_pueblo_tower_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "red",
+      "tile",
+      "turq",
+      "cactus",
+      "cactus_dk",
+      "pink"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_pueblo_tower_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "turq",
+      "skin",
+      "plank",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ww_soda_parlor": {
+   "name": "Sarsaparilla Parlor",
+   "family": "Shop",
+   "rarity": "Legendary",
+   "signature": null,
+   "budget": 2400,
+   "heightMax": 15.0,
+   "obj": "obj/ww_soda_parlor.obj",
+   "fbx": "fbx/ww_soda_parlor.fbx",
+   "objects": {
+    "ww_soda_parlor_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "sand_dk",
+      "adobe_lt",
+      "sand",
+      "pink",
+      "mint",
+      "glass",
+      "turq",
+      "white",
+      "timber",
+      "iron",
+      "turq_lt",
+      "plank",
+      "red"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_soda_parlor_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_soda_parlor_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "iron",
+      "white",
+      "pink",
+      "tile",
+      "cactus",
+      "gold",
+      "cactus_dk"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_soda_parlor_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "pink",
+      "white",
+      "skin",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ww_goldwind_mill": {
+   "name": "Goldwind Mill",
+   "family": "Green",
+   "rarity": "Mythic",
+   "signature": "mill_unfold",
+   "budget": 3200,
+   "heightMax": 19.0,
+   "obj": "obj/ww_goldwind_mill.obj",
+   "fbx": "fbx/ww_goldwind_mill.fbx",
+   "objects": {
+    "ww_goldwind_mill_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "sand_dk",
+      "cactus",
+      "sand",
+      "adobe",
+      "timber",
+      "tile",
+      "tile_dk",
+      "gold",
+      "plank",
+      "timber_dk",
+      "glass",
+      "turq",
+      "sky",
+      "iron"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_goldwind_mill_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_goldwind_mill_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber",
+      "cactus_dk",
+      "pink",
+      "gold",
+      "red",
+      "cactus",
+      "canvas"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_goldwind_mill_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "denim",
+      "skin",
+      "gold",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_goldwind_mill_anim_Hub": {
+     "role": "anim",
+     "animPart": "Hub",
+     "emissive": false,
+     "colours": [
+      "gold",
+      "brass"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      11.2,
+      -2.5
+     ]
+    },
+    "ww_goldwind_mill_anim_Sail1": {
+     "role": "anim",
+     "animPart": "Sail1",
+     "emissive": false,
+     "colours": [
+      "timber",
+      "canvas",
+      "red",
+      "gold"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      11.2,
+      -2.5
+     ]
+    },
+    "ww_goldwind_mill_anim_Sail2": {
+     "role": "anim",
+     "animPart": "Sail2",
+     "emissive": false,
+     "colours": [
+      "timber",
+      "canvas",
+      "red",
+      "gold"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      11.2,
+      -2.5
+     ]
+    },
+    "ww_goldwind_mill_anim_Sail3": {
+     "role": "anim",
+     "animPart": "Sail3",
+     "emissive": false,
+     "colours": [
+      "timber",
+      "canvas",
+      "red",
+      "gold"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      11.2,
+      -2.5
+     ]
+    },
+    "ww_goldwind_mill_anim_Sail4": {
+     "role": "anim",
+     "animPart": "Sail4",
+     "emissive": false,
+     "colours": [
+      "timber",
+      "canvas",
+      "red",
+      "gold"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      11.2,
+      -2.5
+     ]
+    }
+   }
+  },
+  "ww_sunset_depot": {
+   "name": "Sunset Depot",
+   "family": "Shop",
+   "rarity": "Mythic",
+   "signature": "depot_lanterns",
+   "budget": 3200,
+   "heightMax": 19.0,
+   "obj": "obj/ww_sunset_depot.obj",
+   "fbx": "fbx/ww_sunset_depot.fbx",
+   "objects": {
+    "ww_sunset_depot_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber",
+      "timber_dk",
+      "sand_dk",
+      "adobe_rose",
+      "sand",
+      "tile",
+      "tile_dk",
+      "gold",
+      "canvas",
+      "iron",
+      "glass",
+      "turq",
+      "brass",
+      "plank"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunset_depot_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunset_depot_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "red",
+      "turq",
+      "brass",
+      "canvas",
+      "tile",
+      "cactus",
+      "cactus_dk",
+      "pink"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunset_depot_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "navy",
+      "skin",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunset_depot_anim_HourHand": {
+     "role": "anim",
+     "animPart": "HourHand",
+     "emissive": false,
+     "colours": [
+      "iron"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      8.55,
+      -0.3
+     ]
+    },
+    "ww_sunset_depot_anim_MinuteHand": {
+     "role": "anim",
+     "animPart": "MinuteHand",
+     "emissive": false,
+     "colours": [
+      "timber_dk"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      8.55,
+      -0.35
+     ]
+    },
+    "ww_sunset_depot_anim_Lantern1": {
+     "role": "anim",
+     "animPart": "Lantern1",
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      -2.1,
+      2.67,
+      -2.6
+     ]
+    },
+    "ww_sunset_depot_anim_Lantern2": {
+     "role": "anim",
+     "animPart": "Lantern2",
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      2.67,
+      -2.6
+     ]
+    },
+    "ww_sunset_depot_anim_Lantern3": {
+     "role": "anim",
+     "animPart": "Lantern3",
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      2.1,
+      2.67,
+      -2.6
+     ]
+    },
+    "ww_sunset_depot_anim_SteamCap": {
+     "role": "anim",
+     "animPart": "SteamCap",
+     "emissive": false,
+     "colours": [
+      "brass",
+      "iron"
+     ],
+     "colour": null,
+     "pivot": [
+      2.35,
+      7.22,
+      1.75
+     ]
+    }
+   }
+  },
+  "ww_starfall_lodge": {
+   "name": "Starfall Mesa Lodge",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "lodge_stack",
+   "budget": 4200,
+   "heightMax": 27.0,
+   "obj": "obj/ww_starfall_lodge.obj",
+   "fbx": "fbx/ww_starfall_lodge.fbx",
+   "objects": {
+    "ww_starfall_lodge_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "sand_dk",
+      "sand",
+      "adobe",
+      "adobe_lt",
+      "navy",
+      "timber",
+      "gold",
+      "glass",
+      "turq",
+      "plank",
+      "iron"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_starfall_lodge_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_starfall_lodge_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "cactus",
+      "tile",
+      "cactus_dk",
+      "pink"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_starfall_lodge_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "navy",
+      "skin",
+      "gold",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_starfall_lodge_anim_Tier1": {
+     "role": "anim",
+     "animPart": "Tier1",
+     "emissive": false,
+     "colours": [
+      "adobe_rose",
+      "adobe_lt",
+      "timber",
+      "glass",
+      "turq",
+      "sand",
+      "tile",
+      "tile_dk"
+     ],
+     "colour": null,
+     "pivot": [
+      0.25,
+      5.55,
+      0.65
+     ]
+    },
+    "ww_starfall_lodge_anim_Tier2": {
+     "role": "anim",
+     "animPart": "Tier2",
+     "emissive": false,
+     "colours": [
+      "adobe",
+      "adobe_lt",
+      "timber",
+      "turq",
+      "sand",
+      "timber_dk",
+      "glass",
+      "plank"
+     ],
+     "colour": null,
+     "pivot": [
+      -0.15,
+      9.25,
+      0.95
+     ]
+    },
+    "ww_starfall_lodge_anim_Tier3": {
+     "role": "anim",
+     "animPart": "Tier3",
+     "emissive": false,
+     "colours": [
+      "adobe_rose",
+      "gold",
+      "navy",
+      "adobe_lt",
+      "timber"
+     ],
+     "colour": null,
+     "pivot": [
+      0.05,
+      12.85,
+      1.05
+     ]
+    },
+    "ww_starfall_lodge_anim_StarLantern": {
+     "role": "anim",
+     "animPart": "StarLantern",
+     "emissive": true,
+     "colours": [
+      "star_glow"
+     ],
+     "colour": "FFE97F",
+     "pivot": [
+      0.05,
+      21.1,
+      1.05
+     ]
+    }
+   }
+  },
+  "ww_sunstone_observatory": {
+   "name": "Sunstone Observatory",
+   "family": "Green",
+   "rarity": "Celestial",
+   "signature": "observatory_open",
+   "budget": 4200,
+   "heightMax": 27.0,
+   "obj": "obj/ww_sunstone_observatory.obj",
+   "fbx": "fbx/ww_sunstone_observatory.fbx",
+   "objects": {
+    "ww_sunstone_observatory_Base": {
+     "role": "Base",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "sand_dk",
+      "cactus",
+      "sand",
+      "adobe_lt",
+      "adobe",
+      "navy",
+      "timber",
+      "gold",
+      "glass",
+      "turq",
+      "brass",
+      "iron"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunstone_observatory_stage1_lights": {
+     "role": "stage1_lights",
+     "animPart": null,
+     "emissive": true,
+     "colours": [
+      "glow"
+     ],
+     "colour": "FFD35C",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunstone_observatory_stage2_extras": {
+     "role": "stage2_extras",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "cactus",
+      "pink",
+      "timber",
+      "cactus_dk",
+      "gold",
+      "red",
+      "tile"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunstone_observatory_stage3_resident": {
+     "role": "stage3_resident",
+     "animPart": null,
+     "emissive": false,
+     "colours": [
+      "timber_dk",
+      "navy",
+      "skin",
+      "eye"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ww_sunstone_observatory_anim_Petal1": {
+     "role": "anim",
+     "animPart": "Petal1",
+     "emissive": false,
+     "colours": [
+      "gold",
+      "sky",
+      "turq"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      15.38,
+      -1.9065
+     ]
+    },
+    "ww_sunstone_observatory_anim_Petal2": {
+     "role": "anim",
+     "animPart": "Petal2",
+     "emissive": false,
+     "colours": [
+      "gold",
+      "sky",
+      "turq"
+     ],
+     "colour": null,
+     "pivot": [
+      1.9065,
+      15.38,
+      0.0
+     ]
+    },
+    "ww_sunstone_observatory_anim_Petal3": {
+     "role": "anim",
+     "animPart": "Petal3",
+     "emissive": false,
+     "colours": [
+      "gold",
+      "sky",
+      "turq"
+     ],
+     "colour": null,
+     "pivot": [
+      0.0,
+      15.38,
+      1.9065
+     ]
+    },
+    "ww_sunstone_observatory_anim_Petal4": {
+     "role": "anim",
+     "animPart": "Petal4",
+     "emissive": false,
+     "colours": [
+      "gold",
+      "sky",
+      "turq"
+     ],
+     "colour": null,
+     "pivot": [
+      -1.9065,
+      15.38,
+      0.0
+     ]
+    },
+    "ww_sunstone_observatory_anim_Sunstone": {
+     "role": "anim",
+     "animPart": "Sunstone",
+     "emissive": true,
+     "colours": [
+      "sun_glow"
+     ],
+     "colour": "FF9B2E",
+     "pivot": [
+      0.0,
+      17.75,
+      0.0
+     ]
+    }
+   }
+  }
+ }
+}

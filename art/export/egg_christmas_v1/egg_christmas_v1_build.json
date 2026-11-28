@@ -1,0 +1,260 @@
+{
+ "format": "hac-egg-christmas-v1-build/1",
+ "generator": "art/blender/hac_egg_christmas_v1.py (library: art/blender/hac_eggs_v2.py, read-only)",
+ "blender": "5.2.2 LTS",
+ "voxel": 0.2,
+ "seam_y": 1.9,
+ "lean_deg": 5.0,
+ "palette": {
+  "file": "hac_egg_palette_christmas_v1.png",
+  "size": [
+   256,
+   256
+  ],
+  "columns": 32,
+  "column_px": 8,
+  "bands": 2,
+  "colours": [
+   {
+    "name": "crack_dark",
+    "hex": "#4A2C2A",
+    "column": 0,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.015625,
+     0.5
+    ]
+   },
+   {
+    "name": "crack_glow",
+    "hex": "#FFA62B",
+    "column": 1,
+    "band": 0,
+    "emissive": true,
+    "uv": [
+     0.046875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_red",
+    "hex": "#C8283A",
+    "column": 2,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.078125,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_red_dark",
+    "hex": "#8E1A2A",
+    "column": 3,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.109375,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_snow",
+    "hex": "#F7FAFC",
+    "column": 4,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.140625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_snow_shade",
+    "hex": "#D3E2EE",
+    "column": 5,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.171875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_green",
+    "hex": "#2E9A52",
+    "column": 6,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.203125,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_green_dark",
+    "hex": "#1D6B3A",
+    "column": 7,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.234375,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_gold",
+    "hex": "#F2BE3A",
+    "column": 8,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.265625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_window",
+    "hex": "#FFCF4F",
+    "column": 9,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.296875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_wood",
+    "hex": "#7A4A30",
+    "column": 10,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.328125,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_crack",
+    "hex": "#FFE9C2",
+    "column": 11,
+    "band": 0,
+    "emissive": false,
+    "uv": [
+     0.359375,
+     0.5
+    ]
+   }
+  ]
+ },
+ "eggs": {
+  "christmas": {
+   "family": "christmas",
+   "obj": "obj/christmas.obj",
+   "objects": {
+    "christmas_Snug": {
+     "role": "Snug",
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "blender_quads": 228
+    },
+    "christmas_Crack": {
+     "role": "Crack",
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "blender_quads": 252
+    },
+    "christmas_Peek": {
+     "role": "Peek",
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "blender_quads": 290
+    },
+    "christmas_Ready": {
+     "role": "Ready",
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "blender_quads": 358
+    },
+    "christmas_ShellTop": {
+     "role": "ShellTop",
+     "emissive": false,
+     "pivot": [
+      0.0,
+      1.9,
+      0.0
+     ],
+     "blender_quads": 147
+    },
+    "christmas_ShellBottom": {
+     "role": "ShellBottom",
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "blender_quads": 188
+    },
+    "christmas_Shard1": {
+     "role": "Shard1",
+     "emissive": false,
+     "pivot": [
+      0.8,
+      2.0,
+      -0.7
+     ],
+     "blender_quads": 6
+    },
+    "christmas_Shard2": {
+     "role": "Shard2",
+     "emissive": false,
+     "pivot": [
+      0.2,
+      1.9,
+      1.1
+     ],
+     "blender_quads": 6
+    },
+    "christmas_Shard3": {
+     "role": "Shard3",
+     "emissive": false,
+     "pivot": [
+      -1.1,
+      1.9,
+      -0.4
+     ],
+     "blender_quads": 6
+    },
+    "christmas_CrackGlow": {
+     "role": "CrackGlow",
+     "emissive": true,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "blender_quads": 120
+    }
+   }
+  }
+ }
+}

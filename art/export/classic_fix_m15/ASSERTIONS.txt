@@ -1,0 +1,61 @@
+A1 cozy_cottage: asset bbox [-2.75, 0.0, -3.4] .. [2.75, 6.09, 2.95], size [5.5, 6.09, 6.35], parts 20, roles, Base bbox and every part's material / colour / flags identical; tris 1380 -> 1404
+   window mesh changed: cozy_cottage/trim_white tris 184->280 verts 360->500 bbox [-2.3, 0.4, -2.74]..[2.44, 4.8, 2.6] -> [-2.3, 0.4, -2.74]..[2.44, 4.8, 2.6]
+   window mesh changed: cozy_cottage/window_dark tris 88->16 verts 168->28 bbox [-2.34, 1.5, -2.64]..[2.34, 4.66, 2.64] -> [-2.26, 1.5, -2.56]..[2.26, 4.66, 2.56]
+   window mesh changed: cozy_cottage_stage1_lights/window_lit tris 88->88 verts 168->168 bbox [-2.395, 1.52, -2.695]..[2.395, 4.63, 2.695] -> [-2.33, 1.48, -2.63]..[2.33, 4.68, 2.63]
+   window mesh changed: cozy_cottage_stage1_lights (object) bbox [-2.395, 1.52, -2.695]..[2.395, 4.63, 2.695] -> [-2.33, 1.48, -2.63]..[2.33, 4.68, 2.63]
+A2 cozy_cottage: 6 windows rebuilt; 318 window triangles removed, 342 added (all inside the windows, trim_white / window_dark / window_lit); every other surface identical in position, UV and normal (0 n-gon cap triangles split along other diagonals: same corners, same area)
+A3 cozy_cottage: shipped rbxmesh_split files: 15 byte-identical, 2 geometrically identical, 3 different (window meshes only: Base trim_white / window_dark, stage1 window_lit)
+A4 cozy_cottage: hatch-outline profile identical ('6.09', '3.81', ['-2.45', '0', '-2.45', '4.19', '-1.83', '4.57', '-0.64', '5.71', '-0.25', '5.71', '0.73', '6.09'], ['2.45', '0', '2.45', '4.19', '1.83', '5.71', '0.73', '6.09'])
+A5 cozy_cottage: same-facing overlapping parallel pairs closer than 0.02 inside the windows: shipped 44 e.g. [(0.005, 'cozy_cottage/trim_white', 'cozy_cottage/trim_white', [-1.465, 1.808, -2.74]), (0.005, 'cozy_cottage/trim_white', 'cozy_cottage/trim_white', [-1.465, 1.808, -2.74])]; new 0
+A1 corner_bakery: asset bbox [-3.05, 0.0, -3.349] .. [3.05, 7.6, 3.05], size [6.1, 7.6, 6.399], parts 21, roles, Base bbox and every part's material / colour / flags identical; tris 1452 -> 1480
+   window mesh changed: corner_bakery/trim_white tris 340->438 verts 696->836 bbox [-2.875, 0.35, -2.92]..[2.94, 6.96, 2.475] -> [-2.875, 0.35, -2.92]..[2.94, 6.96, 2.475]
+   window mesh changed: corner_bakery/window_dark tris 84->14 verts 168->28 bbox [-2.84, 1.0, -2.44]..[2.84, 4.95, 2.44] -> [-2.76, 1.0, -2.36]..[2.76, 4.95, 2.36]
+   window mesh changed: corner_bakery_stage1_lights/window_lit tris 84->84 verts 168->168 bbox [-2.895, 1.02, -2.495]..[2.895, 4.93, 2.495] -> [-2.83, 0.98, -2.43]..[2.83, 4.97, 2.43]
+   window mesh changed: corner_bakery_stage1_lights (object) bbox [-2.895, 1.02, -2.495]..[2.895, 4.93, 2.495] -> [-2.83, 0.98, -2.43]..[2.83, 4.97, 2.43]
+A2 corner_bakery: 7 windows rebuilt; 358 window triangles removed, 386 added (all inside the windows, trim_white / window_dark / window_lit); every other surface identical in position, UV and normal (8 n-gon cap triangles split along other diagonals: same corners, same area)
+A3 corner_bakery: shipped rbxmesh_split files: 12 byte-identical, 6 geometrically identical, 3 different (window meshes only: Base trim_white / window_dark, stage1 window_lit)
+A4 corner_bakery: hatch-outline profile identical ('7.6', '5.7', ['-2.9', '0', '-2.9', '6.17', '-1.88', '6.17', '-1.2', '7.12', '1.1', '7.12', '1.45', '7.6'], ['2.9', '0', '2.9', '6.17', '1.88', '6.17', '1.88', '7.12', '1.45', '7.6'])
+A5 corner_bakery: same-facing overlapping parallel pairs closer than 0.02 inside the windows: shipped 60 e.g. [(0.005, 'corner_bakery/trim_white', 'corner_bakery/trim_white', [0.735, 1.467, -2.54]), (0.005, 'corner_bakery/trim_white', 'corner_bakery/trim_white', [0.735, 1.467, -2.54])]; new 0
+  corner_bakery__bakery_peach__m15n.mesh  8d03e5e8a583f706
+  corner_bakery__bakery_upper__m15n.mesh  30e9836e2d145999
+  corner_bakery__bread_tan__m15n.mesh  b7d8f1d60f2b8a8d
+  corner_bakery__flower_yellow__m15n.mesh  45971b629f22855f
+  corner_bakery__roof_choc__m15n.mesh  0b367f4c87dcb4ab
+  corner_bakery__stone__m15n.mesh  962acc829f7ae546
+  corner_bakery__trim_white__m15n.mesh  4be6839cb2399e13
+  corner_bakery__window_dark__m15n.mesh  709e25cab85a4bed
+  corner_bakery__wood_dark__m15n.mesh  3b7c2dc6cf0ef288
+  corner_bakery_stage1_lights__window_lit__m15n.mesh  abe66f218f7a8c99
+  corner_bakery_stage2_flowers__awning_pink__m15n.mesh  e0411c14b1119866
+  corner_bakery_stage2_flowers__flower_pink__m15n.mesh  2cb906b5fd4ee947
+  corner_bakery_stage2_flowers__flower_yellow__m15n.mesh  fa27b74d8b3608d9
+  corner_bakery_stage2_flowers__leaf__m15n.mesh  95aa29474343d37c
+  corner_bakery_stage2_flowers__metal_dark__m15n.mesh  ca3a7b281e5b2d42
+  corner_bakery_stage2_flowers__terracotta__m15n.mesh  e84e2e586583d932
+  corner_bakery_stage2_flowers__trim_white__m15n.mesh  72d2031cd67e8188
+  corner_bakery_stage3_resident__eye_black__m15n.mesh  007afb998d633983
+  corner_bakery_stage3_resident__skin__m15n.mesh  49ac7845933dfeaa
+  corner_bakery_stage3_resident__trim_white__m15n.mesh  908ccad1a53601c4
+  corner_bakery_stage3_resident__wood_dark__m15n.mesh  ad476e929238ab04
+  cozy_cottage__flower_yellow__m15n.mesh  e99e5a83563448a9
+  cozy_cottage__roof_red__m15n.mesh  39afe2dad77d9da9
+  cozy_cottage__stone__m15n.mesh  9674fb62561e6a0a
+  cozy_cottage__trim_white__m15n.mesh  9c8f341770df6f32
+  cozy_cottage__wall_cream__m15n.mesh  e3a59a0ec1448f4f
+  cozy_cottage__window_dark__m15n.mesh  c8a566163fe0544f
+  cozy_cottage__wood__m15n.mesh  843216883cd03eb2
+  cozy_cottage_stage1_lights__window_lit__m15n.mesh  2119dda48a8b682f
+  cozy_cottage_stage2_flowers__awning_blue__m15n.mesh  bc32e3c7577c47ac
+  cozy_cottage_stage2_flowers__flower_pink__m15n.mesh  b2558cee84079939
+  cozy_cottage_stage2_flowers__flower_yellow__m15n.mesh  d7faf266f8b9aa37
+  cozy_cottage_stage2_flowers__leaf__m15n.mesh  87f9e454141233a0
+  cozy_cottage_stage2_flowers__metal_dark__m15n.mesh  de9064b879bae56b
+  cozy_cottage_stage2_flowers__terracotta__m15n.mesh  09995173d4b16693
+  cozy_cottage_stage2_flowers__trim_white__m15n.mesh  28fe23ab1b8e3e6a
+  cozy_cottage_stage3_resident__eye_black__m15n.mesh  25fe058890eb4c0c
+  cozy_cottage_stage3_resident__hair_brown__m15n.mesh  a47a2918d43be8cc
+  cozy_cottage_stage3_resident__shirt_blue__m15n.mesh  c32f3cbd3402b2bd
+  cozy_cottage_stage3_resident__skin__m15n.mesh  4226d4da6d0360d9
+  cozy_cottage_stage3_resident__wood_dark__m15n.mesh  3c10300168dc8f8f
+  manifest.json  c369626e6692389b
+ALL ASSERTIONS PASS

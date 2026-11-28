@@ -1,0 +1,1546 @@
+{
+ "format": "hac-suburban-v1-build/1",
+ "generator": "art/blender/hac_victorian_v1.py",
+ "kit": "art/blender/hac_suburban_kit.py",
+ "kitVersion": "1.2",
+ "blender": "5.2.2 LTS",
+ "foot": 7.4,
+ "scale": 1.0,
+ "palette": {
+  "file": "hac_victorian_palette.png",
+  "size": [
+   512,
+   512
+  ],
+  "columns": 64,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "roof_slate",
+    "hex": "#5D7391",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.0078125,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_slate_dark",
+    "hex": "#455672",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.0234375,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal",
+    "hex": "#51555F",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.0390625,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal_dark",
+    "hex": "#3A3D45",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.0546875,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_cream",
+    "hex": "#F3E4C4",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.0703125,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_sage",
+    "hex": "#AFC49E",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.0859375,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_blue",
+    "hex": "#97B1CC",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.1015625,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_grey",
+    "hex": "#C2B6A6",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.1171875,
+     0.5
+    ]
+   },
+   {
+    "name": "shingle_honey",
+    "hex": "#D2A877",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.1328125,
+     0.5
+    ]
+   },
+   {
+    "name": "trim_white",
+    "hex": "#FBF8F0",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.1484375,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_light",
+    "hex": "#CFC5B4",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.1640625,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_dark",
+    "hex": "#978B7C",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.1796875,
+     0.5
+    ]
+   },
+   {
+    "name": "brick",
+    "hex": "#B9654B",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.1953125,
+     0.5
+    ]
+   },
+   {
+    "name": "porch_wood",
+    "hex": "#BE8758",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.2109375,
+     0.5
+    ]
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#7A5238",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.2265625,
+     0.5
+    ]
+   },
+   {
+    "name": "door_red",
+    "hex": "#C9483E",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.2421875,
+     0.5
+    ]
+   },
+   {
+    "name": "door_teal",
+    "hex": "#3F8F8B",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.2578125,
+     0.5
+    ]
+   },
+   {
+    "name": "door_navy",
+    "hex": "#3A5684",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.2734375,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_green",
+    "hex": "#50805C",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.2890625,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_navy",
+    "hex": "#3E5276",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.3046875,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_dark",
+    "hex": "#3E5876",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.3203125,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_light",
+    "hex": "#A9D3E7",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.3359375,
+     0.5
+    ]
+   },
+   {
+    "name": "lawn",
+    "hex": "#8DC765",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.3515625,
+     0.5
+    ]
+   },
+   {
+    "name": "hedge",
+    "hex": "#56A24A",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.3671875,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3D7D39",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.3828125,
+     0.5
+    ]
+   },
+   {
+    "name": "maple",
+    "hex": "#E9783D",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.3984375,
+     0.5
+    ]
+   },
+   {
+    "name": "maple_dark",
+    "hex": "#C35B2F",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.4140625,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_pink",
+    "hex": "#F592B3",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.4296875,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_yellow",
+    "hex": "#FFD65F",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.4453125,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_lilac",
+    "hex": "#B89DEA",
+    "column": 29,
+    "emissive": false,
+    "uv": [
+     0.4609375,
+     0.5
+    ]
+   },
+   {
+    "name": "path_stone",
+    "hex": "#D8CDBA",
+    "column": 30,
+    "emissive": false,
+    "uv": [
+     0.4765625,
+     0.5
+    ]
+   },
+   {
+    "name": "concrete",
+    "hex": "#C9C3B8",
+    "column": 31,
+    "emissive": false,
+    "uv": [
+     0.4921875,
+     0.5
+    ]
+   },
+   {
+    "name": "metal",
+    "hex": "#4C505B",
+    "column": 32,
+    "emissive": false,
+    "uv": [
+     0.5078125,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 33,
+    "emissive": false,
+    "uv": [
+     0.5234375,
+     0.5
+    ]
+   },
+   {
+    "name": "hair",
+    "hex": "#6E4428",
+    "column": 34,
+    "emissive": false,
+    "uv": [
+     0.5390625,
+     0.5
+    ]
+   },
+   {
+    "name": "shirt",
+    "hex": "#5C90D8",
+    "column": 35,
+    "emissive": false,
+    "uv": [
+     0.5546875,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 36,
+    "emissive": false,
+    "uv": [
+     0.5703125,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFC85E",
+    "column": 37,
+    "emissive": true,
+    "uv": [
+     0.5859375,
+     0.5
+    ]
+   },
+   {
+    "name": "lit_warm",
+    "hex": "#FFAA4A",
+    "column": 38,
+    "emissive": true,
+    "uv": [
+     0.6015625,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_green",
+    "hex": "#47795F",
+    "column": 39,
+    "emissive": false,
+    "uv": [
+     0.6171875,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_green_dark",
+    "hex": "#305446",
+    "column": 40,
+    "emissive": false,
+    "uv": [
+     0.6328125,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_plum",
+    "hex": "#7A4374",
+    "column": 41,
+    "emissive": false,
+    "uv": [
+     0.6484375,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_plum_dark",
+    "hex": "#552D53",
+    "column": 42,
+    "emissive": false,
+    "uv": [
+     0.6640625,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_slate",
+    "hex": "#4C4B63",
+    "column": 43,
+    "emissive": false,
+    "uv": [
+     0.6796875,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_slate_dark",
+    "hex": "#36354A",
+    "column": 44,
+    "emissive": false,
+    "uv": [
+     0.6953125,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_cream",
+    "hex": "#F2E3BF",
+    "column": 45,
+    "emissive": false,
+    "uv": [
+     0.7109375,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_gold",
+    "hex": "#E3AE3C",
+    "column": 46,
+    "emissive": false,
+    "uv": [
+     0.7265625,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_iron",
+    "hex": "#2D2A36",
+    "column": 47,
+    "emissive": false,
+    "uv": [
+     0.7421875,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_brick",
+    "hex": "#93503F",
+    "column": 48,
+    "emissive": false,
+    "uv": [
+     0.7578125,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_deck",
+    "hex": "#8F8A9C",
+    "column": 49,
+    "emissive": false,
+    "uv": [
+     0.7734375,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_stone",
+    "hex": "#A69D90",
+    "column": 50,
+    "emissive": false,
+    "uv": [
+     0.7890625,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_rose",
+    "hex": "#D0668A",
+    "column": 51,
+    "emissive": false,
+    "uv": [
+     0.8046875,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_lace",
+    "hex": "#F1DDB8",
+    "column": 52,
+    "emissive": false,
+    "uv": [
+     0.8203125,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_brass",
+    "hex": "#C9913B",
+    "column": 53,
+    "emissive": false,
+    "uv": [
+     0.8359375,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_brass_dark",
+    "hex": "#93652A",
+    "column": 54,
+    "emissive": false,
+    "uv": [
+     0.8515625,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_mauve",
+    "hex": "#8F6C8C",
+    "column": 55,
+    "emissive": false,
+    "uv": [
+     0.8671875,
+     0.5
+    ]
+   },
+   {
+    "name": "vc_night",
+    "hex": "#56658F",
+    "column": 56,
+    "emissive": false,
+    "uv": [
+     0.8828125,
+     0.5
+    ]
+   }
+  ]
+ },
+ "buildings": {
+  "vc_painted_cottage": {
+   "name": "Painted Lady Cottage",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "obj": "obj/vc_painted_cottage.obj",
+   "fbx": "fbx/vc_painted_cottage.fbx",
+   "objects": {
+    "vc_painted_cottage_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vc_brick",
+      "vc_cream",
+      "vc_deck",
+      "vc_gold",
+      "vc_green",
+      "vc_green_dark",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_painted_cottage_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_painted_cottage_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_painted_cottage_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "vc_green"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_row_house": {
+   "name": "Gaslight Row House",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "obj": "obj/vc_row_house.obj",
+   "fbx": "fbx/vc_row_house.fbx",
+   "objects": {
+    "vc_row_house_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "vc_brick",
+      "vc_cream",
+      "vc_gold",
+      "vc_green",
+      "vc_green_dark",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_row_house_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_row_house_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "leaf_dark",
+      "vc_cream",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose"
+     ],
+     "starStage": null
+    },
+    "vc_row_house_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "vc_gold"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_gabled_manor": {
+   "name": "Gabled Manor",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/vc_gabled_manor.obj",
+   "fbx": "fbx/vc_gabled_manor.fbx",
+   "objects": {
+    "vc_gabled_manor_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vc_brick",
+      "vc_cream",
+      "vc_deck",
+      "vc_gold",
+      "vc_green",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_gabled_manor_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_gabled_manor_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_gabled_manor_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "vc_rose"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_tea_parlor": {
+   "name": "Lace Tea Parlor",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/vc_tea_parlor.obj",
+   "fbx": "fbx/vc_tea_parlor.fbx",
+   "objects": {
+    "vc_tea_parlor_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vc_cream",
+      "vc_gold",
+      "vc_green",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_tea_parlor_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_tea_parlor_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "leaf_dark",
+      "vc_cream",
+      "vc_gold",
+      "vc_iron",
+      "vc_plum",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_tea_parlor_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "vc_cream",
+      "vc_plum"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_widow_walk_house": {
+   "name": "Captain's Walk House",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/vc_widow_walk_house.obj",
+   "fbx": "fbx/vc_widow_walk_house.fbx",
+   "objects": {
+    "vc_widow_walk_house_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vc_brick",
+      "vc_cream",
+      "vc_deck",
+      "vc_gold",
+      "vc_green_dark",
+      "vc_iron",
+      "vc_lace",
+      "vc_mauve",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_widow_walk_house_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_widow_walk_house_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "leaf_dark",
+      "vc_brass",
+      "vc_gold",
+      "vc_iron",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_widow_walk_house_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vc_green",
+      "vc_iron"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_turret_mansion": {
+   "name": "Turret Mansion",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "obj": "obj/vc_turret_mansion.obj",
+   "fbx": "fbx/vc_turret_mansion.fbx",
+   "objects": {
+    "vc_turret_mansion_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vc_brick",
+      "vc_cream",
+      "vc_deck",
+      "vc_gold",
+      "vc_green",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_turret_mansion_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_turret_mansion_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_turret_mansion_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vc_iron",
+      "vc_plum"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_clock_conservatory": {
+   "name": "Clock Conservatory",
+   "family": "Green",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "obj": "obj/vc_clock_conservatory.obj",
+   "fbx": "fbx/vc_clock_conservatory.fbx",
+   "objects": {
+    "vc_clock_conservatory_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "glass_light",
+      "lawn",
+      "path_stone",
+      "vc_brass",
+      "vc_brass_dark",
+      "vc_cream",
+      "vc_gold",
+      "vc_green",
+      "vc_green_dark",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum_dark",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_clock_conservatory_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_clock_conservatory_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose",
+      "vc_stone",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "vc_clock_conservatory_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vc_cream",
+      "vc_green"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_raven_tower_house": {
+   "name": "Raven Tower House",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "victorian_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "obj": "obj/vc_raven_tower_house.obj",
+   "fbx": "fbx/vc_raven_tower_house.fbx",
+   "objects": {
+    "vc_raven_tower_house_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "vc_brick",
+      "vc_cream",
+      "vc_deck",
+      "vc_gold",
+      "vc_green",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_raven_tower_house_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_raven_tower_house_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_raven_tower_house_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "vc_gold"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_moonlit_manor": {
+   "name": "Moonlit Manor",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "victorian_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "obj": "obj/vc_moonlit_manor.obj",
+   "fbx": "fbx/vc_moonlit_manor.fbx",
+   "objects": {
+    "vc_moonlit_manor_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vc_brass",
+      "vc_brick",
+      "vc_cream",
+      "vc_deck",
+      "vc_gold",
+      "vc_green_dark",
+      "vc_iron",
+      "vc_lace",
+      "vc_night",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_moonlit_manor_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_moonlit_manor_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_moonlit_manor_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vc_green",
+      "vc_iron"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "vc_star_observatory": {
+   "name": "Starglass Observatory",
+   "family": "Green",
+   "rarity": "Celestial",
+   "signature": "victorian_celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "obj": "obj/vc_star_observatory.obj",
+   "fbx": "fbx/vc_star_observatory.fbx",
+   "objects": {
+    "vc_star_observatory_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_yellow",
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vc_brass",
+      "vc_brass_dark",
+      "vc_cream",
+      "vc_deck",
+      "vc_gold",
+      "vc_green",
+      "vc_green_dark",
+      "vc_iron",
+      "vc_lace",
+      "vc_plum",
+      "vc_plum_dark",
+      "vc_slate",
+      "vc_slate_dark",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_star_observatory_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "vc_star_observatory_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "flower_yellow",
+      "leaf_dark",
+      "vc_brass",
+      "vc_gold",
+      "vc_iron",
+      "vc_rose",
+      "vc_stone"
+     ],
+     "starStage": null
+    },
+    "vc_star_observatory_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vc_brass",
+      "vc_plum"
+     ],
+     "starStage": null
+    }
+   }
+  }
+ }
+}

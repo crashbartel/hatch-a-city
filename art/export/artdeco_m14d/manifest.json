@@ -1,0 +1,945 @@
+{
+ "format": "hac-addon-m14/1",
+ "set": "artdeco_m14d",
+ "theme": "artdeco",
+ "mesh_id_prefix": "rbxasset://HAC/artdeco_m14d/",
+ "generator": "art/blender/hac_artdeco_m14d.py + art/blender/hac_m14d_ad2_common.py + art/blender/hac_artdeco_v1.py (v1 read-only) + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "as v1: Roblox axes, studs, +Y up, building front faces -Z, origin = bottom centre of the footprint; vertices are stored in building space (every Part sits at the v1 parts' identity CFrame); pivot / axis in the same space",
+ "vertex_size": 36,
+ "texture": "none in this set: the recipe gives every textured add-on the template's own Base TextureId (UVs address the columns of the shipped artdeco_v1 palette hac_artdeco_palette.png; snow swap safe)",
+ "uv_palette": "art/export/artdeco_v1/hac_artdeco_palette.png",
+ "copy": "art/export/artdeco_m14d/rbxmesh/*.mesh into <Studio content>/HAC/artdeco_m14d/ (tools/install_content.py)",
+ "groups": "Base / stage1_lights / stage2_extras = extra Parts M14_<piece> in that existing group Model; Motion = one Part <piece> in the NEW child Model Motion (pivot -> PivotOffset)",
+ "clearance": "exact triangle-triangle distance of each Motion part to the v1 Base + stage meshes, this set's static add-ons and the building's other Motion part, at 64 phases of its motion (D5's 16 phases are every 4th); must be >= 0.08",
+ "mark": {
+  "Legendary": {
+   "height": 1.2,
+   "allowance": 48,
+   "shape": "orb on a spindle",
+   "colours": [
+    "flower_yellow",
+    "deco_black"
+   ]
+  },
+  "Mythic": {
+   "height": 1.6,
+   "allowance": 80,
+   "shape": "ringed orb",
+   "colours": [
+    "flower_yellow",
+    "deco_black"
+   ]
+  },
+  "Celestial": {
+   "height": 2.0,
+   "allowance": 120,
+   "shape": "star crown",
+   "colours": [
+    "flower_yellow",
+    "deco_black"
+   ]
+  }
+ },
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks are built at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0), same shapes, proportions and triangle counts; all numbers below are the x2 values",
+  "Legendary": "Orb: UV sphere 6 x 4 (36 tris), radius 0.36 (0.72 wide), centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at the roof (base buried 0.30) to a point in the orb centre, dark metal; 1.20 tall above the roof point; 44 tris (D5 ceiling 48)",
+  "Mythic": "Ringed orb: the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60, so 1.20 wide; 0.088 thick) round the orb centre tilted 20 degrees about X toward the front, dark metal; 1.60 tall; 80 tris",
+  "Celestial": "Star crown (contract 5e ruling 1, AD4's recipe): spindle = open octagonal cone (8 tris), radius 0.12 at the roof, base buried 0.30, apex at 1.66, dark metal; orb UV sphere 6 x 4 (36 tris), radius 0.36, centre 1.00, gold; the Mythic ring (36 tris; radius 0.42 to 0.60, 0.088 thick, 6 segments, tilted 20 degrees about X toward the front) round the orb centre, dark metal; star = five-point bipyramid (12 verts, 20 tris) facing the front, one point up, centre 1.66, points at radius 0.34, inner corners 0.153 (rotated 36 degrees), front and back apexes at +-0.14, gold; 2.00 tall; 100 tris",
+  "colours": "5e ruling 2: orb + star in the theme's gold (Art Deco: the lightest warm yellow of the palette), spindle + ring in the darkest metal / neutral that contrasts with it; per theme in `mark`"
+ },
+ "exceptions": {
+  "ad_crown_tower/Mark": "5e ruling 5: the star crown stands on the shoulder terrace (second setback, front-right, roof point -1.83, 15.86, -0.78); the spindle is buried 0.10 instead of 0.30 so it starts on the cornice top and never hangs below the cornice lip; the ring grazes the terrace's corner pier (gap 0, accepted by the ruling); the orb clears the pier's cone tip by 0.023"
+ },
+ "order": [
+  "ad_stepped_tower",
+  "ad_grand_hotel",
+  "ad_sunray_spire",
+  "ad_golden_terminal",
+  "ad_crown_tower"
+ ],
+ "buildings": {
+  "ad_stepped_tower": {
+   "name": "Stepped Tower",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2390,
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_support": 0,
+   "tris_total": 2434,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.46,
+     3.6
+    ]
+   ],
+   "objects": {
+    "ad_stepped_tower_m14_Mark": {
+     "mesh": "ad_stepped_tower_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -2.762,
+       7.36,
+       -1.91
+      ],
+      [
+       -2.138,
+       8.86,
+       -1.19
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "deco_black",
+      "flower_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -2.45,
+      7.66,
+      -1.55
+     ],
+     "top": 8.86,
+     "height": 1.2,
+     "allowance": 48,
+     "shape": "orb on a spindle",
+     "spindle_buried": 0.3
+    }
+   }
+  },
+  "ad_grand_hotel": {
+   "name": "Grand Deco Hotel",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2158,
+   "tris_detail": 0,
+   "tris_detail_ceiling": null,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_support": 0,
+   "tris_total": 2202,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.41,
+     3.6
+    ]
+   ],
+   "objects": {
+    "ad_grand_hotel_m14_Mark": {
+     "mesh": "ad_grand_hotel_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -1.612,
+       10.85,
+       -1.36
+      ],
+      [
+       -0.988,
+       12.35,
+       -0.64
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "deco_black",
+      "flower_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -1.3,
+      11.15,
+      -1.0
+     ],
+     "top": 12.35,
+     "height": 1.2,
+     "allowance": 48,
+     "shape": "orb on a spindle",
+     "spindle_buried": 0.3
+    }
+   }
+  },
+  "ad_sunray_spire": {
+   "name": "Sunray Spire",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 1932,
+   "tris_detail": 588,
+   "tris_detail_ceiling": 640,
+   "tris_mark": 80,
+   "tris_motion": 64,
+   "tris_motion_support": 0,
+   "tris_total": 2664,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     18.46,
+     3.6
+    ]
+   ],
+   "objects": {
+    "ad_sunray_spire_m14_Detail": {
+     "mesh": "ad_sunray_spire_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "kind": "detail",
+     "part": "M14_Detail",
+     "tris": 588,
+     "verts": 1138,
+     "bbox": [
+      [
+       -3.25,
+       1.0,
+       -1.26
+      ],
+      [
+       3.25,
+       12.625,
+       2.85
+      ]
+     ],
+     "size": [
+      6.5,
+      11.625,
+      4.11
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      222,
+      139,
+      31
+     ],
+     "colours": [
+      "deco_gold",
+      "deco_sand",
+      "deco_teal",
+      "hedge",
+      "leaf_dark"
+     ],
+     "starStage": null
+    },
+    "ad_sunray_spire_m14_Mark": {
+     "mesh": "ad_sunray_spire_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 80,
+     "verts": 186,
+     "bbox": [
+      [
+       -2.35,
+       12.75,
+       -1.488
+      ],
+      [
+       -1.15,
+       14.65,
+       -0.512
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "deco_black",
+      "flower_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -1.75,
+      13.05,
+      -1.0
+     ],
+     "top": 14.65,
+     "height": 1.6,
+     "allowance": 80,
+     "shape": "ringed orb",
+     "spindle_buried": 0.3
+    },
+    "ad_sunray_spire_m14_RayCollar": {
+     "mesh": "ad_sunray_spire_m14_RayCollar.mesh",
+     "group": "Motion",
+     "piece": "RayCollar",
+     "kind": "motion",
+     "part": "RayCollar",
+     "tris": 64,
+     "verts": 144,
+     "bbox": [
+      [
+       -0.443,
+       16.755,
+       0.057
+      ],
+      [
+       0.443,
+       16.85,
+       0.943
+      ]
+     ],
+     "size": [
+      0.887,
+      0.095,
+      0.887
+     ],
+     "pivot": [
+      0.0,
+      16.8,
+      0.5
+     ],
+     "emissive": false,
+     "color": [
+      222,
+      139,
+      31
+     ],
+     "colours": [
+      "deco_gold"
+     ],
+     "starStage": null,
+     "axis": [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     "motion": {
+      "spin": 1
+     },
+     "period": 30.0,
+     "phaseShift": 0.0,
+     "swept_bbox": [
+      [
+       -0.5778,
+       16.755,
+       -0.0778
+      ],
+      [
+       0.5778,
+       16.85,
+       1.0778
+      ]
+     ],
+     "clearance_min": 0.104,
+     "clearance_phase": 0.453125,
+     "reach": 0.578,
+     "radius_mc2": 0.6,
+     "MotionPart": "RayCollar",
+     "tip_speed": 0.121
+    }
+   }
+  },
+  "ad_golden_terminal": {
+   "name": "Golden Terminal",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 1794,
+   "tris_detail": 496,
+   "tris_detail_ceiling": 720,
+   "tris_mark": 80,
+   "tris_motion": 60,
+   "tris_motion_support": 0,
+   "tris_total": 2430,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.41,
+     3.6
+    ]
+   ],
+   "objects": {
+    "ad_golden_terminal_m14_Detail": {
+     "mesh": "ad_golden_terminal_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "kind": "detail",
+     "part": "M14_Detail",
+     "tris": 496,
+     "verts": 968,
+     "bbox": [
+      [
+       -3.56,
+       0.2,
+       -0.62
+      ],
+      [
+       3.56,
+       8.988,
+       1.8
+      ]
+     ],
+     "size": [
+      7.12,
+      8.788,
+      2.42
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      222,
+      139,
+      31
+     ],
+     "colours": [
+      "deco_black",
+      "deco_cream",
+      "deco_glass",
+      "deco_gold",
+      "deco_sand",
+      "deco_teal",
+      "deco_teal_dark"
+     ],
+     "starStage": null
+    },
+    "ad_golden_terminal_m14_Mark": {
+     "mesh": "ad_golden_terminal_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 80,
+     "verts": 190,
+     "bbox": [
+      [
+       -3.35,
+       10.6,
+       -1.638
+      ],
+      [
+       -2.15,
+       12.5,
+       -0.662
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "deco_black",
+      "flower_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -2.75,
+      10.9,
+      -1.15
+     ],
+     "top": 12.5,
+     "height": 1.6,
+     "allowance": 80,
+     "shape": "ringed orb",
+     "spindle_buried": 0.3
+    },
+    "ad_golden_terminal_m14_Searchlight": {
+     "mesh": "ad_golden_terminal_m14_Searchlight.mesh",
+     "group": "Motion",
+     "piece": "Searchlight",
+     "kind": "motion",
+     "part": "Searchlight",
+     "tris": 60,
+     "verts": 120,
+     "bbox": [
+      [
+       -0.333,
+       16.135,
+       1.78
+      ],
+      [
+       0.333,
+       16.38,
+       2.483
+      ]
+     ],
+     "size": [
+      0.665,
+      0.245,
+      0.703
+     ],
+     "pivot": [
+      0.0,
+      16.3,
+      2.15
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      176,
+      74
+     ],
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null,
+     "axis": [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     "motion": {
+      "spin": 1
+     },
+     "period": 12.0,
+     "phaseShift": 0.0,
+     "swept_bbox": [
+      [
+       -0.3775,
+       16.135,
+       1.7725
+      ],
+      [
+       0.3775,
+       16.38,
+       2.5275
+      ]
+     ],
+     "clearance_min": 0.0941,
+     "clearance_phase": 0.125,
+     "reach": 0.378,
+     "radius_mc2": 0.4,
+     "MotionPart": "Searchlight",
+     "tip_speed": 0.198
+    }
+   }
+  },
+  "ad_crown_tower": {
+   "name": "Crown Tower",
+   "rarity": "Celestial",
+   "budget": 4200,
+   "tris_v1": 3178,
+   "tris_detail": 464,
+   "tris_detail_ceiling": 480,
+   "tris_mark": 100,
+   "tris_motion": 176,
+   "tris_motion_support": 32,
+   "tris_total": 3950,
+   "collision_box": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     25.26,
+     3.6
+    ]
+   ],
+   "objects": {
+    "ad_crown_tower_m14_Detail": {
+     "mesh": "ad_crown_tower_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "kind": "detail",
+     "part": "M14_Detail",
+     "tris": 368,
+     "verts": 712,
+     "bbox": [
+      [
+       -2.356,
+       3.81,
+       0.582
+      ],
+      [
+       2.356,
+       18.1,
+       2.83
+      ]
+     ],
+     "size": [
+      4.713,
+      14.29,
+      2.248
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      222,
+      139,
+      31
+     ],
+     "colours": [
+      "deco_gold",
+      "deco_sand"
+     ],
+     "starStage": null
+    },
+    "ad_crown_tower_m14_DetailLights": {
+     "mesh": "ad_crown_tower_m14_DetailLights.mesh",
+     "group": "stage1_lights",
+     "piece": "DetailLights",
+     "kind": "detail",
+     "part": "M14_DetailLights",
+     "tris": 96,
+     "verts": 288,
+     "bbox": [
+      [
+       -1.095,
+       19.855,
+       -0.345
+      ],
+      [
+       1.095,
+       20.005,
+       1.745
+      ]
+     ],
+     "size": [
+      2.19,
+      0.15,
+      2.09
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      176,
+      74
+     ],
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null
+    },
+    "ad_crown_tower_m14_Mark": {
+     "mesh": "ad_crown_tower_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "part": "M14_Mark",
+     "tris": 100,
+     "verts": 264,
+     "bbox": [
+      [
+       -2.43,
+       15.76,
+       -1.268
+      ],
+      [
+       -1.23,
+       17.86,
+       -0.292
+      ]
+     ],
+     "size": [
+      1.2,
+      2.1,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "deco_black",
+      "flower_yellow"
+     ],
+     "starStage": null,
+     "at": [
+      -1.83,
+      15.86,
+      -0.78
+     ],
+     "top": 17.86,
+     "height": 2.0,
+     "allowance": 120,
+     "shape": "star crown",
+     "spindle_buried": 0.1
+    },
+    "ad_crown_tower_m14_StarRing": {
+     "mesh": "ad_crown_tower_m14_StarRing.mesh",
+     "group": "Motion",
+     "piece": "StarRing",
+     "kind": "motion",
+     "part": "StarRing",
+     "tris": 116,
+     "verts": 320,
+     "bbox": [
+      [
+       -0.646,
+       22.393,
+       0.054
+      ],
+      [
+       0.646,
+       22.99,
+       1.346
+      ]
+     ],
+     "size": [
+      1.292,
+      0.597,
+      1.292
+     ],
+     "pivot": [
+      0.0,
+      22.66,
+      0.7
+     ],
+     "emissive": false,
+     "color": [
+      47,
+      154,
+      147
+     ],
+     "colours": [
+      "deco_teal"
+     ],
+     "starStage": null,
+     "axis": [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     "motion": {
+      "spin": 1
+     },
+     "period": 24.0,
+     "phaseShift": 0.0,
+     "swept_bbox": [
+      [
+       -0.6771,
+       22.393,
+       0.0229
+      ],
+      [
+       0.6771,
+       22.99,
+       1.3771
+      ]
+     ],
+     "clearance_min": 0.0992,
+     "clearance_phase": 0.34375,
+     "reach": 0.677,
+     "radius_mc2": 0.8,
+     "MotionPart": "StarRing",
+     "tip_speed": 0.177
+    },
+    "ad_crown_tower_m14_SearchlightPost": {
+     "mesh": "ad_crown_tower_m14_SearchlightPost.mesh",
+     "group": "Base",
+     "piece": "SearchlightPost",
+     "kind": "support",
+     "part": "M14_SearchlightPost",
+     "tris": 32,
+     "verts": 60,
+     "bbox": [
+      [
+       -0.09,
+       15.86,
+       -0.998
+      ],
+      [
+       0.09,
+       16.35,
+       -0.842
+      ]
+     ],
+     "size": [
+      0.18,
+      0.49,
+      0.156
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      222,
+      139,
+      31
+     ],
+     "colours": [
+      "deco_black",
+      "deco_gold"
+     ],
+     "starStage": null
+    },
+    "ad_crown_tower_m14_Searchlight": {
+     "mesh": "ad_crown_tower_m14_Searchlight.mesh",
+     "group": "Motion",
+     "piece": "Searchlight",
+     "kind": "motion",
+     "part": "Searchlight",
+     "tris": 60,
+     "verts": 120,
+     "bbox": [
+      [
+       -0.19,
+       16.15,
+       -1.22
+      ],
+      [
+       0.19,
+       16.6,
+       -0.735
+      ]
+     ],
+     "size": [
+      0.38,
+      0.45,
+      0.485
+     ],
+     "pivot": [
+      0.0,
+      16.38,
+      -0.92
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      176,
+      74
+     ],
+     "colours": [
+      "deco_lit"
+     ],
+     "starStage": null,
+     "axis": [
+      0.0,
+      1.0,
+      -0.0
+     ],
+     "motion": {
+      "turn": 35
+     },
+     "period": 10.0,
+     "phaseShift": 0.37,
+     "swept_bbox": [
+      [
+       -0.2457,
+       16.15,
+       -1.2332
+      ],
+      [
+       0.2457,
+       16.6,
+       -0.73
+      ]
+     ],
+     "clearance_min": 0.0884,
+     "clearance_phase": 0.8125,
+     "reach": 0.313,
+     "radius_mc2": 0.4,
+     "MotionPart": "Searchlight",
+     "tip_speed": 0.12
+    }
+   }
+  }
+ }
+}

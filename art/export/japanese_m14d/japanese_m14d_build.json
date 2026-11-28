@@ -1,0 +1,413 @@
+{
+ "format": "hac-addon-m14-build/1",
+ "blender": "5.2.2 LTS",
+ "buildings": {
+  "jp_garden_villa": {
+   "objects": {
+    "jp_garden_villa_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       2.966893,
+       4.955295,
+       -0.52922
+      ],
+      "rule": "front-right upturned corner of the lower hall roof (the crowning gable is too close to the top for the doubled mark; its ridge ends carry gold ornaments)"
+     },
+     "rest_clearance": 0.48,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "metal"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  },
+  "jp_three_tier_pagoda": {
+   "objects": {
+    "jp_three_tier_pagoda_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       -0.8,
+       9.941516876220703,
+       -0.5
+      ],
+      "rule": "round 2: halfway up the top roof's bare front slope, beside the hip from the front-left corner (round 1 sat on the corner tip and read as one more pagoda ornament; the apex carries the finial)"
+     },
+     "rest_clearance": 0.3013,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "metal"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  },
+  "jp_blossom_castle": {
+   "objects": {
+    "jp_blossom_castle_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       0.25,
+       15.172208786010742,
+       -0.3
+      ],
+      "rule": "round 2: the top roof's camera-facing (front) bare slope, roof point below y 15.86, between and below the two gold ridge horns (round 1 sat in front of a lit window among the eave horns)"
+     },
+     "rest_clearance": 0.1226,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "metal"
+     ]
+    },
+    "jp_blossom_castle_m14_KoiPole": {
+     "piece": "KoiPole",
+     "group": "Base",
+     "kind": "static",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "gold",
+      "wood_deep"
+     ]
+    },
+    "jp_blossom_castle_m14_Koinobori": {
+     "piece": "Koinobori",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      3.35,
+      7.9,
+      -1.0
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "flutter": 22
+     },
+     "period": 7.6,
+     "phase": 0.0,
+     "clearance_exempt": [
+      {
+       "p": [
+        3.35,
+        7.9,
+        -1.0
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 0.07,
+       "h": [
+        -7.8,
+        0.3
+       ]
+      }
+     ],
+     "exception": "joint (contract 5e ruling 10): the gold collar round M14_KoiPole; the pole shaft is left out of clearance_min, which is measured against everything else (the knob included)",
+     "clearance_min": 0.22,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       2.366,
+       7.26,
+       -1.637
+      ],
+      [
+       3.43,
+       7.994,
+       -0.826
+      ]
+     ],
+     "tip_speed": 0.442,
+     "reach": 0.984,
+     "emissive": false,
+     "colours": [
+      "eye",
+      "gold",
+      "koi",
+      "plaster",
+      "vermilion"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  },
+  "jp_lake_pavilion": {
+   "objects": {
+    "jp_lake_pavilion_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       -2.388331,
+       12.655295,
+       -1.264125
+      ],
+      "rule": "front-left upturned corner of the top roof (the apex carries the gold crown)"
+     },
+     "rest_clearance": 0.88,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "metal"
+     ]
+    },
+    "jp_lake_pavilion_m14_Boat": {
+     "piece": "Boat",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      -0.95,
+      0.12,
+      -2.05
+     ],
+     "axis": [
+      0,
+      0,
+      1
+     ],
+     "motion": {
+      "swing": 5,
+      "bob": 0.06
+     },
+     "period": 5.0,
+     "phase": 0.0,
+     "clearance_exempt": [
+      {
+       "p": [
+        -0.95,
+        0.12,
+        -2.05
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 10.0,
+       "h": [
+        -0.121,
+        0.001
+       ]
+      }
+     ],
+     "exception": "joint (contract 5e ruling 10): the hull is sunk 0.10 into the pond; the pond's water slab (its surface at y 0.12 and its floor face at y 0) is left out of clearance_min, which is measured against everything else (bridge, rocks, lotus pads, deck, posts)",
+     "clearance_min": 0.2019,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       -1.226,
+       0.019,
+       -2.765
+      ],
+      [
+       -0.674,
+       0.394,
+       -1.335
+      ]
+     ],
+     "tip_speed": 0.097,
+     "reach": 0.324,
+     "emissive": false,
+     "colours": [
+      "wood_deep",
+      "wood_natural"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  },
+  "jp_sky_pagoda": {
+   "objects": {
+    "jp_sky_pagoda_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       -2.079833,
+       16.245293,
+       -1.666696
+      ],
+      "rule": "front-left upturned corner of the fifth roof (the apex carries the glowing finial)"
+     },
+     "rest_clearance": 0.64,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "metal"
+     ]
+    },
+    "jp_sky_pagoda_m14_BellHook": {
+     "piece": "BellHook",
+     "group": "Base",
+     "kind": "static",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "wood_deep"
+     ]
+    },
+    "jp_sky_pagoda_m14_Bell": {
+     "piece": "Bell",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      -0.95,
+      3.4689,
+      -2.2
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": {
+      "swing": 6
+     },
+     "period": 3.2,
+     "phase": 0.0,
+     "clearance_exempt": [
+      {
+       "p": [
+        -0.95,
+        3.4689,
+        -2.2
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 0.13,
+       "h": [
+        -0.05,
+        0.38
+       ]
+      }
+     ],
+     "exception": "joint (contract 5e ruling 10): the bell's loop hangs on the pin of M14_BellHook; the hook (rod, yoke, cheeks, pin) is left out of clearance_min, which is measured against everything else (eave, wall, lanterns)",
+     "clearance_min": 0.2318,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       -1.12,
+       2.779,
+       -2.39
+      ],
+      [
+       -0.78,
+       3.569,
+       -2.01
+      ]
+     ],
+     "tip_speed": 0.142,
+     "reach": 0.69,
+     "emissive": false,
+     "colours": [
+      "gold_dark",
+      "plaster"
+     ]
+    },
+    "jp_sky_pagoda_m14_Cloud": {
+     "piece": "Cloud",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      2.25,
+      8.8,
+      1.1
+     ],
+     "axis": [
+      1,
+      0,
+      0
+     ],
+     "motion": {
+      "slide": 0.6,
+      "axis": [
+       1,
+       0,
+       0
+      ],
+      "bob": 0.05
+     },
+     "period": 14.0,
+     "phase": 0.37,
+     "clearance_min": 0.3555,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       1.762,
+       8.506,
+       0.743
+      ],
+      [
+       3.442,
+       9.144,
+       1.457
+      ]
+     ],
+     "tip_speed": 0.135,
+     "reach": 0.383,
+     "emissive": false,
+     "colours": [
+      "plaster"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  }
+ }
+}

@@ -1,0 +1,1094 @@
+{
+ "format": "hac-addon-m14/1",
+ "set": "victorian_m14d",
+ "theme": "victorian",
+ "mesh_id_prefix": "rbxasset://HAC/victorian_m14d/",
+ "generator": "art/blender/hac_victorian_m14d.py + art/blender/hac_m14d_ad3_kit.py (+ art/blender/hac_victorian_v1.py and art/blender/hac_suburban_kit.py read-only; Blender 5.2.2 LTS)",
+ "axes": "as v1 (Roblox axes, studs, front -Z, origin bottom centre; vertices carry the offsets, every Part sits at the template's identity CFrame like the v1 parts)",
+ "texture": "the template's own Base TextureId (the v1 palette rbxasset://HAC/victorian_v1/hac_victorian_palette.png; snow swap works as for the Base)",
+ "copy": "art/export/victorian_m14d/rbxmesh/*.mesh into <Studio content>/HAC/victorian_m14d/ (no palette copy: add-ons use the template's Base texture)",
+ "palette_columns": "v1 palette of victorian_v1 (columns unchanged; no new colour)",
+ "partNames": "group Base / stage1_lights / stage2_extras: Part 'M14_<piece>'; group Motion: Part '<piece>' in the new child Model 'Motion' (PivotOffset = pivot)",
+ "ruling": "contract 5d: detail targets cut by 20 %% and used as ceilings; marks outside the rarity budgets",
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0); orb, spindle and ring exactly as AD1's markShapes (art/export/suburban_m14d/manifest.json)",
+  "Legendary": "orb UV sphere 6 x 4 (36 tris), radius 0.36, centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at its base buried 0.30 below the roof point, apex at the orb centre, dark metal; 1.20 tall; 44 tris",
+  "Mythic": "the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60; 0.088 thick) round the orb centre, tilted 20 degrees about X (rot_xyz(x=20), as AD1), dark metal; 1.60 tall; 80 tris",
+  "Celestial": "star crown, contract 5e ruling 1 (AD4's recipe as built on mv_skyhold_castle): spindle = open octagonal cone (8 tris), radius 0.12, base buried 0.30, apex at 1.66 (the star centre); orb UV sphere 6 x 4 (36 tris), radius 0.36, centre 1.00; the Mythic ring (radius 0.42 to 0.60, 0.088 thick, 6 segments, 36 tris) round the orb, tilted 20 degrees toward the front; star = 20-triangle five-point bipyramid facing the front, one point up, centre 1.66, points at radius 0.34, inner corners 0.153, front and back tips at +-0.14; 2.00 tall; 100 tris",
+  "colours": "contract 5e ruling 2: orb and star in the theme's gold; spindle and ring in the darkest metal of the theme palette that contrasts with that gold (Victorian vc_gold / vc_iron, Industrial mustard / steel_black)"
+ },
+ "exceptions": {
+  "vc_raven_tower_house": {
+   "Pennant": "joint exempt from clearance_min (contract 5e ruling 10): the Pennant's cloth sleeve round its own pole M14_PennantStaff; clearance_min is measured against everything else"
+  },
+  "vc_star_observatory": {
+   "Pennant": "joint exempt from clearance_min (contract 5e ruling 10): the Pennant's cloth sleeve round its own pole M14_PennantPole; clearance_min is measured against everything else"
+  }
+ },
+ "buildings": {
+  "vc_turret_mansion": {
+   "name": "Turret Mansion",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2210,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.38,
+     3.6
+    ]
+   ],
+   "top": 14.38,
+   "objects": {
+    "vc_turret_mansion_m14_Mark": {
+     "mesh": "vc_turret_mansion_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -2.212,
+       9.7,
+       -0.16
+      ],
+      [
+       -1.588,
+       11.2,
+       0.56
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold",
+      "vc_iron"
+     ]
+    }
+   },
+   "tris_detail": 0,
+   "ceiling_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_static": 0,
+   "tris_after": 2210,
+   "mark": {
+    "roofPoint": [
+     -1.9,
+     10.0,
+     0.2
+    ],
+    "roofY": 10.0,
+    "topY": 11.2,
+    "where": "on the front wing's gable ridge (the tower spire and the wing's front gable end carry finials)",
+    "at_bl": [
+     -1.9,
+     -0.2,
+     10.0
+    ],
+    "height": 1.1999999999999993
+   }
+  },
+  "vc_clock_conservatory": {
+   "name": "Clock Conservatory",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2244,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.618,
+     13.94,
+     3.6
+    ]
+   ],
+   "top": 13.94,
+   "objects": {
+    "vc_clock_conservatory_m14_Mark": {
+     "mesh": "vc_clock_conservatory_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       0.938,
+       11.92,
+       -0.61
+      ],
+      [
+       1.562,
+       13.42,
+       0.11
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold",
+      "vc_iron"
+     ]
+    }
+   },
+   "tris_detail": 0,
+   "ceiling_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_static": 0,
+   "tris_after": 2244,
+   "mark": {
+    "roofPoint": [
+     1.25,
+     12.22,
+     -0.25
+    ],
+    "roofY": 12.22,
+    "topY": 13.42,
+    "where": "on the front-left corner of the clock tower's iron belfry deck beside the brass dome (the dome and the rotunda carry finials)",
+    "at_bl": [
+     1.25,
+     0.25,
+     12.220001220703125
+    ],
+    "height": 1.1999999999999993
+   }
+  },
+  "vc_raven_tower_house": {
+   "name": "Raven Tower House",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 2286,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.517,
+     3.6
+    ]
+   ],
+   "top": 17.517,
+   "objects": {
+    "vc_raven_tower_house_m14_Mark": {
+     "mesh": "vc_raven_tower_house_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 80,
+     "verts": 190,
+     "bbox": [
+      [
+       -2.05,
+       8.8,
+       -1.038
+      ],
+      [
+       -0.85,
+       10.7,
+       -0.062
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold",
+      "vc_iron"
+     ]
+    },
+    "vc_raven_tower_house_m14_PennantStaff": {
+     "mesh": "vc_raven_tower_house_m14_PennantStaff.mesh",
+     "group": "Base",
+     "piece": "PennantStaff",
+     "part": "M14_PennantStaff",
+     "kind": "motion_static",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -1.475,
+       8.95,
+       1.775
+      ],
+      [
+       -1.425,
+       10.65,
+       1.825
+      ]
+     ],
+     "size": [
+      0.049,
+      1.7,
+      0.049
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      45,
+      42,
+      54
+     ],
+     "colours": [
+      "vc_iron"
+     ]
+    },
+    "vc_raven_tower_house_m14_Pennant": {
+     "mesh": "vc_raven_tower_house_m14_Pennant.mesh",
+     "group": "Motion",
+     "piece": "Pennant",
+     "part": "Pennant",
+     "kind": "motion",
+     "tris": 34,
+     "verts": 69,
+     "bbox": [
+      [
+       -2.229,
+       10.17,
+       1.35
+      ],
+      [
+       -1.395,
+       10.62,
+       1.848
+      ]
+     ],
+     "size": [
+      0.834,
+      0.45,
+      0.498
+     ],
+     "pivot": [
+      -1.45,
+      10.62,
+      1.8
+     ],
+     "emissive": false,
+     "color": [
+      122,
+      67,
+      116
+     ],
+     "colours": [
+      "vc_plum"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "flutter": 25
+     },
+     "period": 7.6,
+     "phaseShift": 0.0,
+     "tipRadius": 0.9,
+     "clearanceExempt": [
+      "PennantStaff"
+     ],
+     "swept_bbox": [
+      [
+       -2.341,
+       10.17,
+       1.093
+      ],
+      [
+       -1.395,
+       10.62,
+       1.854
+      ]
+     ],
+     "clearance_min": 0.6,
+     "clearance_min_64": 0.6,
+     "reach": 0.9,
+     "tipSpeedMax": 0.46
+    }
+   },
+   "tris_detail": 0,
+   "ceiling_detail": 0,
+   "tris_mark": 80,
+   "tris_motion": 34,
+   "tris_motion_static": 12,
+   "tris_after": 2332,
+   "mark": {
+    "roofPoint": [
+     -1.45,
+     9.1,
+     -0.55
+    ],
+    "roofY": 9.1,
+    "topY": 10.7,
+    "where": "on the house gable ridge, between the front finial and the pennant staff (the tower spire carries the raven vane); round 2: slid 0.85 toward the front finial so it no longer lines up with the chimney behind it",
+    "at_bl": [
+     -1.45,
+     0.55,
+     9.100006103515625
+    ],
+    "height": 1.5999999999999996
+   }
+  },
+  "vc_moonlit_manor": {
+   "name": "Moonlit Manor",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 2870,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.64,
+     17.201,
+     3.6
+    ]
+   ],
+   "top": 17.201,
+   "objects": {
+    "vc_moonlit_manor_m14_Mark": {
+     "mesh": "vc_moonlit_manor_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 80,
+     "verts": 192,
+     "bbox": [
+      [
+       1.45,
+       7.97,
+       0.512
+      ],
+      [
+       2.65,
+       9.87,
+       1.488
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold",
+      "vc_iron"
+     ]
+    },
+    "vc_moonlit_manor_m14_StarOrbitHub": {
+     "mesh": "vc_moonlit_manor_m14_StarOrbitHub.mesh",
+     "group": "Base",
+     "piece": "StarOrbitHub",
+     "part": "M14_StarOrbitHub",
+     "kind": "motion_static",
+     "tris": 20,
+     "verts": 36,
+     "bbox": [
+      [
+       -0.2,
+       15.45,
+       0.277
+      ],
+      [
+       0.2,
+       15.52,
+       0.623
+      ]
+     ],
+     "size": [
+      0.4,
+      0.07,
+      0.346
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold"
+     ]
+    },
+    "vc_moonlit_manor_m14_StarOrbit": {
+     "mesh": "vc_moonlit_manor_m14_StarOrbit.mesh",
+     "group": "Motion",
+     "piece": "StarOrbit",
+     "part": "StarOrbit",
+     "kind": "motion",
+     "tris": 32,
+     "verts": 84,
+     "bbox": [
+      [
+       0.16,
+       15.407,
+       0.35
+      ],
+      [
+       0.965,
+       15.95,
+       0.55
+      ]
+     ],
+     "size": [
+      0.805,
+      0.543,
+      0.2
+     ],
+     "pivot": [
+      0.0,
+      15.65,
+      0.45
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "spin": 1
+     },
+     "period": 16.0,
+     "phaseShift": 0.0,
+     "tipRadius": 0.965,
+     "swept_bbox": [
+      [
+       -0.965,
+       15.407,
+       -0.515
+      ],
+      [
+       0.965,
+       15.95,
+       1.415
+      ]
+     ],
+     "clearance_min": 0.1,
+     "clearance_min_64": 0.1,
+     "reach": 0.965,
+     "tipSpeedMax": 0.379
+    }
+   },
+   "tris_detail": 0,
+   "ceiling_detail": 0,
+   "tris_mark": 80,
+   "tris_motion": 32,
+   "tris_motion_static": 20,
+   "tris_after": 2922,
+   "mark": {
+    "roofPoint": [
+     2.05,
+     8.27,
+     1.0
+    ],
+    "roofY": 8.27,
+    "topY": 9.87,
+    "where": "on the right wing's mansard top behind the cresting (the pavilion carries the crescent and its front corners finials; the belvedere cap has no room for the 1.2-wide ring next to the star orbit)",
+    "at_bl": [
+     2.05,
+     -1.0,
+     8.27001953125
+    ],
+    "height": 1.5999999999999996
+   }
+  },
+  "vc_star_observatory": {
+   "name": "Starglass Observatory",
+   "rarity": "Celestial",
+   "budget": 4200,
+   "tris_v1": 3106,
+   "collisionBox": [
+    [
+     -3.604,
+     0.0,
+     -3.6
+    ],
+    [
+     3.604,
+     23.09,
+     3.6
+    ]
+   ],
+   "top": 23.09,
+   "objects": {
+    "vc_star_observatory_m14_Detail": {
+     "mesh": "vc_star_observatory_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "part": "M14_Detail",
+     "kind": "detail",
+     "tris": 436,
+     "verts": 846,
+     "bbox": [
+      [
+       -2.65,
+       0.2,
+       -1.278
+      ],
+      [
+       2.65,
+       18.174,
+       3.52
+      ]
+     ],
+     "size": [
+      5.3,
+      17.974,
+      4.798
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      169,
+      211,
+      231
+     ],
+     "colours": [
+      "glass_light",
+      "vc_brass_dark",
+      "vc_cream",
+      "vc_gold",
+      "vc_iron",
+      "vc_stone"
+     ]
+    },
+    "vc_star_observatory_m14_Mark": {
+     "mesh": "vc_star_observatory_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 100,
+     "verts": 256,
+     "bbox": [
+      [
+       1.85,
+       7.82,
+       1.512
+      ],
+      [
+       3.05,
+       10.12,
+       2.488
+      ]
+     ],
+     "size": [
+      1.2,
+      2.3,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold",
+      "vc_iron"
+     ]
+    },
+    "vc_star_observatory_m14_MoonOrbitHub": {
+     "mesh": "vc_star_observatory_m14_MoonOrbitHub.mesh",
+     "group": "Base",
+     "piece": "MoonOrbitHub",
+     "part": "M14_MoonOrbitHub",
+     "kind": "motion_static",
+     "tris": 20,
+     "verts": 36,
+     "bbox": [
+      [
+       -0.27,
+       20.28,
+       0.016
+      ],
+      [
+       0.27,
+       20.35,
+       0.484
+      ]
+     ],
+     "size": [
+      0.54,
+      0.07,
+      0.468
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      227,
+      174,
+      60
+     ],
+     "colours": [
+      "vc_gold"
+     ]
+    },
+    "vc_star_observatory_m14_PennantPole": {
+     "mesh": "vc_star_observatory_m14_PennantPole.mesh",
+     "group": "Base",
+     "piece": "PennantPole",
+     "part": "M14_PennantPole",
+     "kind": "motion_static",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -3.075,
+       10.02,
+       -0.175
+      ],
+      [
+       -3.025,
+       10.7,
+       -0.125
+      ]
+     ],
+     "size": [
+      0.049,
+      0.68,
+      0.049
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      45,
+      42,
+      54
+     ],
+     "colours": [
+      "vc_iron"
+     ]
+    },
+    "vc_star_observatory_m14_DetailLights": {
+     "mesh": "vc_star_observatory_m14_DetailLights.mesh",
+     "group": "stage1_lights",
+     "piece": "DetailLights",
+     "part": "M14_DetailLights",
+     "kind": "detail",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -0.31,
+       0.925,
+       3.43
+      ],
+      [
+       0.31,
+       2.175,
+       3.47
+      ]
+     ],
+     "size": [
+      0.62,
+      1.25,
+      0.04
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "vc_star_observatory_m14_MoonOrbit": {
+     "mesh": "vc_star_observatory_m14_MoonOrbit.mesh",
+     "group": "Motion",
+     "piece": "MoonOrbit",
+     "part": "MoonOrbit",
+     "kind": "motion",
+     "tris": 44,
+     "verts": 78,
+     "bbox": [
+      [
+       0.22,
+       20.157,
+       0.19
+      ],
+      [
+       0.97,
+       20.803,
+       0.31
+      ]
+     ],
+     "size": [
+      0.75,
+      0.647,
+      0.12
+     ],
+     "pivot": [
+      0.0,
+      20.48,
+      0.25
+     ],
+     "emissive": false,
+     "color": [
+      242,
+      227,
+      191
+     ],
+     "colours": [
+      "vc_cream",
+      "vc_gold"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "spin": 1
+     },
+     "period": 20.0,
+     "phaseShift": 0.0,
+     "tipRadius": 0.972,
+     "swept_bbox": [
+      [
+       -0.971,
+       20.157,
+       -0.721
+      ],
+      [
+       0.971,
+       20.803,
+       1.221
+      ]
+     ],
+     "clearance_min": 0.093,
+     "clearance_min_64": 0.093,
+     "reach": 0.972,
+     "tipSpeedMax": 0.305
+    },
+    "vc_star_observatory_m14_Pennant": {
+     "mesh": "vc_star_observatory_m14_Pennant.mesh",
+     "group": "Motion",
+     "piece": "Pennant",
+     "part": "Pennant",
+     "kind": "motion",
+     "tris": 34,
+     "verts": 66,
+     "bbox": [
+      [
+       -3.206,
+       10.22,
+       -1.036
+      ],
+      [
+       -2.996,
+       10.67,
+       -0.098
+      ]
+     ],
+     "size": [
+      0.21,
+      0.45,
+      0.938
+     ],
+     "pivot": [
+      -3.05,
+      10.67,
+      -0.15
+     ],
+     "emissive": false,
+     "color": [
+      208,
+      102,
+      138
+     ],
+     "colours": [
+      "vc_rose"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "flutter": 25
+     },
+     "period": 7.4,
+     "phaseShift": 0.37,
+     "tipRadius": 0.9,
+     "clearanceExempt": [
+      "PennantPole"
+     ],
+     "swept_bbox": [
+      [
+       -3.525,
+       10.22,
+       -1.05
+      ],
+      [
+       -2.866,
+       10.67,
+       -0.095
+      ]
+     ],
+     "clearance_min": 0.14,
+     "clearance_min_64": 0.14,
+     "reach": 0.9,
+     "tipSpeedMax": 0.472
+    }
+   },
+   "tris_detail": 448,
+   "ceiling_detail": 560,
+   "tris_mark": 100,
+   "tris_motion": 78,
+   "tris_motion_static": 32,
+   "tris_after": 3664,
+   "mark": {
+    "roofPoint": [
+     2.45,
+     8.12,
+     2.0
+    ],
+    "roofY": 8.12,
+    "topY": 10.12,
+    "where": "on the right wing's mansard top inside the new cresting, the side that faces the line-up camera (the star mast, the turrets and the gallery corners carry finials; the gallery deck is too narrow for the 1.2-wide ring); round 2: moved to the back outer corner of that top, clear of the front turret's finial on screen (the pennant now flies from the other turret)",
+    "at_bl": [
+     2.45,
+     -2.0,
+     8.120010375976562
+    ],
+    "height": 2.0
+   }
+  }
+ },
+ "order": [
+  "vc_turret_mansion",
+  "vc_clock_conservatory",
+  "vc_raven_tower_house",
+  "vc_moonlit_manor",
+  "vc_star_observatory"
+ ],
+ "v1Guard": {
+  "files": 112,
+  "sha256": {
+   "art/blender/hac_suburban_kit.py": "2c8682942a8fab3a9506bd310170200b919e460c93c98abd637c158ab557580f",
+   "art/blender/hac_victorian_v1.blend": "d8288bc85393cbd0e3495e7816611f427f58d898ed40bdda9089036627e696e9",
+   "art/blender/hac_victorian_v1.py": "a7095aa3a92962a509212ed54def936dd01091214e5f69beedf86238d4f7dfe5",
+   "art/blender/hac_victorian_v2.py": "4ae83ea71509c2f77f1f4e1300f2035bd20739be81ac37b667976fcb35be5e59",
+   "art/export/victorian_v1/fbx/vc_clock_conservatory.fbx": "23ab4df4cd28223e44930bb9894e73035b2077480b226272592735e7bae01f61",
+   "art/export/victorian_v1/fbx/vc_gabled_manor.fbx": "4a2a9a3955ed81564d7333df63655726e3d9a2c4f47b43909c6f6b8a687abc9c",
+   "art/export/victorian_v1/fbx/vc_moonlit_manor.fbx": "d2e36a329f93d8fa2a5aaa2ffe4ecb363677a3e216d4485158bea7947f4075db",
+   "art/export/victorian_v1/fbx/vc_painted_cottage.fbx": "297eaa1e67851d902d75bc16fea019316b409a5264cceb4cc922087172601703",
+   "art/export/victorian_v1/fbx/vc_raven_tower_house.fbx": "6175ee306e72f324caeb40c7704af873007f172fc6bab5e9e94c621d5a6cba50",
+   "art/export/victorian_v1/fbx/vc_row_house.fbx": "0f5b0fe8ede787b4e131479a3d36feba4df30e63350a3017e4e6b7ac6ae7630f",
+   "art/export/victorian_v1/fbx/vc_star_observatory.fbx": "72527762e5a19b6fa6316e7cc5e2b6ac5fdd3bc824aa99b1768e92b98a633852",
+   "art/export/victorian_v1/fbx/vc_tea_parlor.fbx": "6c6bef63b622f9e405b8f16afb621e6a68ba17b5a1f76d57db9afb25f901e9e1",
+   "art/export/victorian_v1/fbx/vc_turret_mansion.fbx": "bba2d85b9a4a08283b8f26db2e85a349c2451cdbcc96b312c11fa84df76eea53",
+   "art/export/victorian_v1/fbx/vc_widow_walk_house.fbx": "0dd89faae85ad382b526c220e883046fb21b4e726878a896789055261785301f",
+   "art/export/victorian_v1/hac_victorian_palette.png": "d7f2a9425a125fb3596063c0bdee9f234f2b3fa8fdb6300fa3d22dc0de0f8be5",
+   "art/export/victorian_v1/hac_victorian_palette_snow.png": "36443e08fd2ecea231365f036f0181ed5104cab925ffb6fdd854c34b9de061a5",
+   "art/export/victorian_v1/manifest.json": "11306e2f3ceb3b41c92b2c3b75e1d5ff5b8837eb032d0dfa460aafff96ce3bc2",
+   "art/export/victorian_v1/obj/vc_clock_conservatory.mtl": "ec94227c158ef350e029e3d493f0c96875c0714b90980d6739026e3f2c12ad72",
+   "art/export/victorian_v1/obj/vc_clock_conservatory.obj": "959e6cdc8665e84b8461a440411b7a84716440da3681889b3f34c9a2c6da1d37",
+   "art/export/victorian_v1/obj/vc_gabled_manor.mtl": "7dce027fef392ff4f10f2196218dbac4eab177a86e7dcdf23d8f3e6115d7d01d",
+   "art/export/victorian_v1/obj/vc_gabled_manor.obj": "1a55239dbcd808659fa295d3d6ad42aa288f8f68391c1d59ff80fede43cda5e8",
+   "art/export/victorian_v1/obj/vc_moonlit_manor.mtl": "0ff7a5e36d93c191374adf14d494941c4144a69fa27fe43c49499484832c16f6",
+   "art/export/victorian_v1/obj/vc_moonlit_manor.obj": "42da43d10979b26584cb69369abcbe1bd081e32b4e54f7bad95bc13c2b1be76e",
+   "art/export/victorian_v1/obj/vc_painted_cottage.mtl": "ad174d19e2fe4fc66ba216705bd994a07084c290269aef5fd63d0015871668f0",
+   "art/export/victorian_v1/obj/vc_painted_cottage.obj": "5954caec275f4afa9559f6681e04e6dabaec81b909e6a9479b8530cf06e07dd2",
+   "art/export/victorian_v1/obj/vc_raven_tower_house.mtl": "325061e0afda308cfd2a791d534643e1529d5f4f3b4ad7fd38b83bc6ff179898",
+   "art/export/victorian_v1/obj/vc_raven_tower_house.obj": "d2a798634bee7cc5646df035aa9baf8440f3f1f3f5f57620001581bf6768520c",
+   "art/export/victorian_v1/obj/vc_row_house.mtl": "3c9d25b468236420f18feeeb79a22908e29af37d1552033a0de6aba12f926f74",
+   "art/export/victorian_v1/obj/vc_row_house.obj": "d79b99057d5cf28da80e4800578f50bdc4c4d12d8bb6c89d1b5bb4ea7ec2c00b",
+   "art/export/victorian_v1/obj/vc_star_observatory.mtl": "51cc3452a3d1633dcd835f8005cb7f44df05e6e60a20dbc3a06bd3178b49c4e3",
+   "art/export/victorian_v1/obj/vc_star_observatory.obj": "be36def9f6afb7f774707a5698d82efee3fc16efffc0934af9c8632e1cc55c9b",
+   "art/export/victorian_v1/obj/vc_tea_parlor.mtl": "f4881abcc75e2c9a7d2017d5768c68f54bbaff87dc3b080ec33f273aacd4bcb3",
+   "art/export/victorian_v1/obj/vc_tea_parlor.obj": "62606359f3623fc51deeef4c428434939d2caba892a27eb51f75e6832f13fe22",
+   "art/export/victorian_v1/obj/vc_turret_mansion.mtl": "15f82a72618f83945381a90b5c3aba3979af194ddb9e67196858aeac3e4aa7b6",
+   "art/export/victorian_v1/obj/vc_turret_mansion.obj": "7043f146759a9c47ab0b7543b2387874232d1217f779d287491a5d4560eb66d3",
+   "art/export/victorian_v1/obj/vc_widow_walk_house.mtl": "5fd86bf3bd831e68d1191e2991ed9062c4f17658fe080b5c5130e822d56ceb21",
+   "art/export/victorian_v1/obj/vc_widow_walk_house.obj": "7ea61d51ae185e03f39e47e016c5a4167e1b36ca50f67e983cef759a43adcd6a",
+   "art/export/victorian_v1/rbxmesh/vc_clock_conservatory_Base.mesh": "73ee3e445f89405987b9595e676bdd87c14b90754b5429d64be03edc3df17296",
+   "art/export/victorian_v1/rbxmesh/vc_clock_conservatory_stage1_lights.mesh": "84a042bfd51a46e5db184cf0b6c3b6f1a390085f32bccab3d2c4f91808b10e30",
+   "art/export/victorian_v1/rbxmesh/vc_clock_conservatory_stage2_extras.mesh": "aba83ec129be4c7c3abafea166c03bc08e9586d9b5fb2fa5f01fadf748a00002",
+   "art/export/victorian_v1/rbxmesh/vc_clock_conservatory_stage3_resident.mesh": "157b759b7b37c900f72b72f9afb2ab4d22b732c66731be8dd56322ac60c3326b",
+   "art/export/victorian_v1/rbxmesh/vc_gabled_manor_Base.mesh": "b96b8cbfb868c43561526ff8e6d1f9ceaeef96625c9b1bb165469195a774ce40",
+   "art/export/victorian_v1/rbxmesh/vc_gabled_manor_stage1_lights.mesh": "bebfdc643426ae61065419dc675c04e3925197fb7c8fa1e5a5b9e93e82ca0544",
+   "art/export/victorian_v1/rbxmesh/vc_gabled_manor_stage2_extras.mesh": "9f07d7a3b93b3ba1a4ffd1fa966fd0dea3516c4f14b9b76815e9e8406a07c6e0",
+   "art/export/victorian_v1/rbxmesh/vc_gabled_manor_stage3_resident.mesh": "5ac04f2ef97056d30879c694789263f8a0e6e179f0c096f0bda7fb8b99e00bec",
+   "art/export/victorian_v1/rbxmesh/vc_moonlit_manor_Base.mesh": "29ec06f5175893cd5e23eee5a9a7bfea0d208e30999c741bfe4878ba61712a83",
+   "art/export/victorian_v1/rbxmesh/vc_moonlit_manor_stage1_lights.mesh": "0d7a55a6fc7641aaa89e901ec7a66e641311b17bf945dc4bf3b4fcd92471f4a1",
+   "art/export/victorian_v1/rbxmesh/vc_moonlit_manor_stage2_extras.mesh": "8e3303fe34abfeb6484d4b5cfef50b74c7f9db628d2186b29bfee5e798af78e1",
+   "art/export/victorian_v1/rbxmesh/vc_moonlit_manor_stage3_resident.mesh": "26e8ceccd077f1156abed5ca63e364c76bf11c91c3fa6fc76fe162e2f96f23da",
+   "art/export/victorian_v1/rbxmesh/vc_painted_cottage_Base.mesh": "d2591d999cd53072aecc894778a3799db54ae9ee8808727c479982ff38edf16a",
+   "art/export/victorian_v1/rbxmesh/vc_painted_cottage_stage1_lights.mesh": "1d9dd6a87b795735bb094ad911481743a75babdcc23b024d29272b2a2530d2b1",
+   "art/export/victorian_v1/rbxmesh/vc_painted_cottage_stage2_extras.mesh": "bc321ddfef8bcd90f06fc5d76cb58b5aa368813dbae0ebed53bc41da0315ef84",
+   "art/export/victorian_v1/rbxmesh/vc_painted_cottage_stage3_resident.mesh": "296b1da3ead2fb7a07a4da336103bba876e40b8f64fd105c8e43adbb1c470359",
+   "art/export/victorian_v1/rbxmesh/vc_raven_tower_house_Base.mesh": "a689e2fea441f18503aaa67b718f62fd5b2a3db001b21d3b4f8602fcde4c1eaf",
+   "art/export/victorian_v1/rbxmesh/vc_raven_tower_house_stage1_lights.mesh": "03173e0d0e68e945693fead4cd4359bb37a7811c42d8dd97149c9f1bda52bf31",
+   "art/export/victorian_v1/rbxmesh/vc_raven_tower_house_stage2_extras.mesh": "b4e2c83df98b68667e380dc09ec367d8bef6b65eb3da2fdf8603d123c65e69c7",
+   "art/export/victorian_v1/rbxmesh/vc_raven_tower_house_stage3_resident.mesh": "81d1bba4271f9dcf69b8fca92d3a1d9f9b3f03797e8ef6c7b261a56cfd6930c5",
+   "art/export/victorian_v1/rbxmesh/vc_row_house_Base.mesh": "762e7333ff3587087bcce1e386a83cc05b4c1d16d4f08517abbdbeab67228a8e",
+   "art/export/victorian_v1/rbxmesh/vc_row_house_stage1_lights.mesh": "ef66ce107b587053a1f8e7676fde8a026e6f7fbb1d30e781c0924a3fd099b20c",
+   "art/export/victorian_v1/rbxmesh/vc_row_house_stage2_extras.mesh": "b0ffa9825012203560f0b6826597a1c9842f6dd02bf9f319cd067da939f72386",
+   "art/export/victorian_v1/rbxmesh/vc_row_house_stage3_resident.mesh": "e2f37a1efcf90628c64d450dc2d4d01ef5ccb238032f66c19a017d6282653e13",
+   "art/export/victorian_v1/rbxmesh/vc_star_observatory_Base.mesh": "8b78b902bd6b2ff29b064670085ea9e1f2c61372ad7f833ac6b23754d2378bda",
+   "art/export/victorian_v1/rbxmesh/vc_star_observatory_stage1_lights.mesh": "08567e61138121f995d3342f9a3aec778ad366fa68821f7db0b5a74ace5904cd",
+   "art/export/victorian_v1/rbxmesh/vc_star_observatory_stage2_extras.mesh": "0ad439cffdfd69d4b3b8c7c75675ea81cd19afd8fce9addeeab15248a9a0ac6b",
+   "art/export/victorian_v1/rbxmesh/vc_star_observatory_stage3_resident.mesh": "872e8e9edca68f8f8317e62e23c9f2a15a74bffcde6f9b12a9f1fc1b38f17f00",
+   "art/export/victorian_v1/rbxmesh/vc_tea_parlor_Base.mesh": "1bb7bc867ec736be8e2274faef21627e8ef10f49e9b8aae663e0a0c54a7e15d5",
+   "art/export/victorian_v1/rbxmesh/vc_tea_parlor_stage1_lights.mesh": "d515658baae9505e8f9e6b7b7f374d8d93cf477cf2b0f5a1e729b249aed12ded",
+   "art/export/victorian_v1/rbxmesh/vc_tea_parlor_stage2_extras.mesh": "5efbf8af45fda8545b0e4a0a60424e89bdd400a0de43fbc98830bbb6762a1e0c",
+   "art/export/victorian_v1/rbxmesh/vc_tea_parlor_stage3_resident.mesh": "7b1a42734fe5ed07a7a2150e81916aabac6ace00dd80b83b5443930ccbe2198b",
+   "art/export/victorian_v1/rbxmesh/vc_turret_mansion_Base.mesh": "30429da315630f67581306d7ba9afae8f0fb8f08a3ad28ec20d83d84de488c95",
+   "art/export/victorian_v1/rbxmesh/vc_turret_mansion_stage1_lights.mesh": "6bb3e9f688bc43f5be67d40f73407a57cc9997ddb32ff037eb3e46b5c011cb23",
+   "art/export/victorian_v1/rbxmesh/vc_turret_mansion_stage2_extras.mesh": "d43f0c5ad35ec184b623b876444d8a0d950618c6aab7b10a6f228fcbc3ec04c9",
+   "art/export/victorian_v1/rbxmesh/vc_turret_mansion_stage3_resident.mesh": "d95bc8c25af874c8404caaf72c3a6e2597feb2edd27356165691c2c4488b8892",
+   "art/export/victorian_v1/rbxmesh/vc_widow_walk_house_Base.mesh": "2f351d62b9a11754fb48661135accde10be6ec7ade633e72647ac05401774979",
+   "art/export/victorian_v1/rbxmesh/vc_widow_walk_house_stage1_lights.mesh": "b16c6fcc28c2b017ce0808aed87b333f9ad851e8efa7978813d0ce3552aefa8e",
+   "art/export/victorian_v1/rbxmesh/vc_widow_walk_house_stage2_extras.mesh": "99c2f42a6fb1a33fc3de4265f442d51b9e675736a5905fb3963dd2a63983bb87",
+   "art/export/victorian_v1/rbxmesh/vc_widow_walk_house_stage3_resident.mesh": "bc4dd1e1859d3c3a29271e4d7d300a0304367bf33659bd8f028727830fea54aa",
+   "art/export/victorian_v1/victorian_build.json": "20b640166e134ba1a24fadd1b2593ebe070893b0024535659d4c59a67dacee7d",
+   "art/export/victorian_v2/fbx/vc_bandstand.fbx": "93c3c16b5abd812d9c8199dc541b48db5121e3b9fc8624b081e53f481094eda7",
+   "art/export/victorian_v2/fbx/vc_croquet_lawn.fbx": "8c21ed09335169995878e044f1d0755f14c568465d14efdb8fdaa846dbfc8f6e",
+   "art/export/victorian_v2/fbx/vc_hat_shop.fbx": "8173435a15d98ad4b36b0ff9d797f9d7a28d452994dcb2fad729aaceb51919d4",
+   "art/export/victorian_v2/fbx/vc_sweet_shop.fbx": "ad54597c4d415fe2fe7f1691b63b1d1facec7a250d5cedc5c44110535c2e22a9",
+   "art/export/victorian_v2/hac_victorian_palette.png": "d7f2a9425a125fb3596063c0bdee9f234f2b3fa8fdb6300fa3d22dc0de0f8be5",
+   "art/export/victorian_v2/hac_victorian_palette_snow.png": "36443e08fd2ecea231365f036f0181ed5104cab925ffb6fdd854c34b9de061a5",
+   "art/export/victorian_v2/manifest.json": "9952863cf0e053011be6fa7556b7f5a4523043b0968d4e614eb397592302c9bf",
+   "art/export/victorian_v2/obj/vc_bandstand.mtl": "81ee9832915a1a1186dac35a799240b91377028bb18bc6b5c299408511adda34",
+   "art/export/victorian_v2/obj/vc_bandstand.obj": "69193351723259171fec1d09c8072bd0d047055689beb0ec8f0f9779d756f89b",
+   "art/export/victorian_v2/obj/vc_croquet_lawn.mtl": "db86d7a8a7dd8e71ff7c6dbb134463808dbd645df2f21d4345724c8b4d769e72",
+   "art/export/victorian_v2/obj/vc_croquet_lawn.obj": "76e2a859812b749ddedc3906afaaaf1750bd04594a1ea12d27bebc95dc650da0",
+   "art/export/victorian_v2/obj/vc_hat_shop.mtl": "1ecbb8aebc79685a74c28a8b1c3258c6633660422e0599bb2dc6d0ef5285b0f7",
+   "art/export/victorian_v2/obj/vc_hat_shop.obj": "ea98018e98e2bbed541928748435ae89ce7746fc2cde8253ba0ec06787854337",
+   "art/export/victorian_v2/obj/vc_sweet_shop.mtl": "f637f3194df516354078c978fca6e8a36549a92c370215c46314f86830200e57",
+   "art/export/victorian_v2/obj/vc_sweet_shop.obj": "1e92e769bfc1180e9ad27cd81a374359b151e9bb4a6df466afe4ce696dca2de5",
+   "art/export/victorian_v2/rbxmesh/vc_bandstand_Base.mesh": "872b2ef0449a31d253c61c4bc0d52c298499963607d32f55f4b58ec828a855ec",
+   "art/export/victorian_v2/rbxmesh/vc_bandstand_stage1_lights.mesh": "f4e4caf91c88661fe0f41eaa8ac553a94a9fb1cdf4258ea771a58ea6d9d52074",
+   "art/export/victorian_v2/rbxmesh/vc_bandstand_stage2_extras.mesh": "0fb90f6f5e8492e434d7ad2826857832e55a0a879f0ed27dd19018a99e139996",
+   "art/export/victorian_v2/rbxmesh/vc_bandstand_stage3_resident.mesh": "b7fa0ec9ffd7e5bb752e1838ffd268a068d0feae0a08745efc1f99327c7c7d98",
+   "art/export/victorian_v2/rbxmesh/vc_croquet_lawn_Base.mesh": "430e7e170ea384c155baab81dcfb6616be74b524b5c053b13d55885684028703",
+   "art/export/victorian_v2/rbxmesh/vc_croquet_lawn_stage1_lights.mesh": "6e5144642574be5b78b03ffc2cf939297120f14dc3e9ba99873aadb86ba575f1",
+   "art/export/victorian_v2/rbxmesh/vc_croquet_lawn_stage2_extras.mesh": "f70aaebdbea76ae2d5723ec4f5bf52738661ef5954ccd3e0c7bf56230c87153a",
+   "art/export/victorian_v2/rbxmesh/vc_croquet_lawn_stage3_resident.mesh": "acf2d81a60843c165f361202a250432aa9768a430c867a064da2519cc4101109",
+   "art/export/victorian_v2/rbxmesh/vc_hat_shop_Base.mesh": "bac54b9aca96ee2fb232e52fa338fe9ed5056f9f9461814ba1c5a869657bb383",
+   "art/export/victorian_v2/rbxmesh/vc_hat_shop_stage1_lights.mesh": "f4f2865dd8e9a79a8a9fd1732065af5f043e0ef4989fb8ca5167b19cdd087de8",
+   "art/export/victorian_v2/rbxmesh/vc_hat_shop_stage2_extras.mesh": "2bfae660fd6e726c181cfff41efb5ceb704b09388dee0868d32ccda6950ed390",
+   "art/export/victorian_v2/rbxmesh/vc_hat_shop_stage3_resident.mesh": "a216a25ffe7e9ffc5ea297817a1cda2585e6d6bbfce8a9695e64abce1904b00a",
+   "art/export/victorian_v2/rbxmesh/vc_sweet_shop_Base.mesh": "d75e1a8ac8e53e12496b9f6c5559fcacc72e4152ca4439e63f745ecd539e43dd",
+   "art/export/victorian_v2/rbxmesh/vc_sweet_shop_stage1_lights.mesh": "c5a1da8592982923c75471579c72b801619c1735a7073c6a185302959ed5749a",
+   "art/export/victorian_v2/rbxmesh/vc_sweet_shop_stage2_extras.mesh": "886336d6765c67c2e5dbfbdc536e3037d9beadd56f96c49174dfa44f23d782bd",
+   "art/export/victorian_v2/rbxmesh/vc_sweet_shop_stage3_resident.mesh": "dc1da88e1043278810b8a7a82b9b67c1c3491447f38d121ef36dbbb89648fc5c",
+   "art/export/victorian_v2/victorian_build.json": "1de0d2a4f7729121c78e39149b7b4fe3c27daf5adac045c0ec6eef867c2cd06c",
+   "studio/VictorianManifest.luau": "aecf0b1a3ad1be75c40d72eb40e214bd84534281558ac51b83c236c270acde0b",
+   "studio/VictorianManifestV2.luau": "5eef3c5ee44db94539638ab3b8bdffadf8e023b75c97191b22cd9d253b904b62"
+  }
+ }
+}

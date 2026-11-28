@@ -1,0 +1,1227 @@
+{
+ "format": "hac-industrial-v1/1",
+ "theme": "industrial",
+ "part": "industrial",
+ "generator": "art/blender/hac_industrial_v2.py + art/blender/hac_industrial_v1.py + art/blender/hac_suburban_kit.py (both read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/industrial_v2/",
+ "texture": "rbxasset://HAC/industrial_v2/hac_industrial_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "brick_red",
+   "hex": "#B04E3A",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "brick_deep",
+   "hex": "#8C3A2D",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "brick_light",
+   "hex": "#D07A55",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "steel_black",
+   "hex": "#2F343C",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "steel_grey",
+   "hex": "#727A86",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "mustard",
+   "hex": "#E8B23A",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "teal",
+   "hex": "#2E9C94",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "teal_dark",
+   "hex": "#237A74",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "concrete_raw",
+   "hex": "#C2BBAF",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "concrete_dark",
+   "hex": "#9B9387",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "glass_sky",
+   "hex": "#9CCDE6",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "steam",
+   "hex": "#F4F6F8",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "copper",
+   "hex": "#C9804E",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "plaza",
+   "hex": "#D9D2C3",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "brick_shadow",
+   "hex": "#5C2A23",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "canal_water",
+   "hex": "#3F8FA6",
+   "column": 54,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "in_food_truck_yard": {
+   "name": "Food Truck Yard",
+   "family": "Shop",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "in_food_truck_yard_Base": {
+     "mesh": "in_food_truck_yard_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 832,
+     "verts": 1617,
+     "bbox": [
+      [
+       -3.66,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       5.29,
+       3.6
+      ]
+     ],
+     "size": [
+      7.26,
+      5.29,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      140,
+      58,
+      45
+     ],
+     "colours": [
+      "brick_deep",
+      "brick_light",
+      "brick_red",
+      "glass_dark",
+      "mustard",
+      "plaza",
+      "porch_wood",
+      "steel_black",
+      "steel_grey",
+      "teal",
+      "trim_white"
+     ]
+    },
+    "in_food_truck_yard_stage1_lights": {
+     "mesh": "in_food_truck_yard_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 172,
+     "verts": 336,
+     "bbox": [
+      [
+       -3.214,
+       1.35,
+       -3.37
+      ],
+      [
+       3.214,
+       4.559,
+       2.93
+      ]
+     ],
+     "size": [
+      6.427,
+      3.209,
+      6.3
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "in_food_truck_yard_stage2_extras": {
+     "mesh": "in_food_truck_yard_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 120,
+     "verts": 300,
+     "bbox": [
+      [
+       -3.025,
+       0.2,
+       -3.34
+      ],
+      [
+       3.025,
+       0.909,
+       -2.46
+      ]
+     ],
+     "size": [
+      6.05,
+      0.709,
+      0.88
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "colours": [
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "wood_dark"
+     ]
+    },
+    "in_food_truck_yard_stage3_resident": {
+     "mesh": "in_food_truck_yard_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       0.965,
+       0.65,
+       0.773
+      ],
+      [
+       1.685,
+       1.766,
+       1.277
+      ]
+     ],
+     "size": [
+      0.721,
+      1.116,
+      0.504
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "trim_white"
+     ]
+    }
+   },
+   "tris": 1276,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.66,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     5.29,
+     3.6
+    ]
+   ],
+   "size": [
+    7.26,
+    5.29,
+    7.2
+   ],
+   "subset": "industrial"
+  },
+  "in_canal_towpath": {
+   "name": "Canal Towpath",
+   "family": "Green",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "in_canal_towpath_Base": {
+     "mesh": "in_canal_towpath_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 896,
+     "verts": 2024,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       5.47,
+       3.65
+      ]
+     ],
+     "size": [
+      7.2,
+      5.47,
+      7.25
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      176,
+      78,
+      58
+     ],
+     "colours": [
+      "brick_red",
+      "canal_water",
+      "concrete_raw",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "lawn",
+      "leaf_dark",
+      "plaza",
+      "porch_wood",
+      "steel_black",
+      "steel_grey",
+      "wood_dark"
+     ]
+    },
+    "in_canal_towpath_stage1_lights": {
+     "mesh": "in_canal_towpath_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 24,
+     "verts": 48,
+     "bbox": [
+      [
+       -0.16,
+       2.33,
+       -2.31
+      ],
+      [
+       3.11,
+       2.63,
+       -2.09
+      ]
+     ],
+     "size": [
+      3.27,
+      0.3,
+      0.22
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "in_canal_towpath_stage2_extras": {
+     "mesh": "in_canal_towpath_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 140,
+     "verts": 318,
+     "bbox": [
+      [
+       0.0,
+       0.14,
+       0.25
+      ],
+      [
+       3.45,
+       1.5,
+       1.05
+      ]
+     ],
+     "size": [
+      3.45,
+      1.36,
+      0.8
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "colours": [
+      "flower_pink",
+      "glass_dark",
+      "hedge",
+      "mustard",
+      "siding_cream",
+      "steel_black",
+      "teal",
+      "teal_dark"
+     ]
+    },
+    "in_canal_towpath_stage3_resident": {
+     "mesh": "in_canal_towpath_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       -3.145,
+       0.2,
+       -1.495
+      ],
+      [
+       -2.4,
+       1.297,
+       -1.095
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "mustard",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1176,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     5.47,
+     3.65
+    ]
+   ],
+   "size": [
+    7.2,
+    5.47,
+    7.25
+   ],
+   "subset": "industrial"
+  },
+  "in_container_shops": {
+   "name": "Container Shops",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "in_container_shops_Base": {
+     "mesh": "in_container_shops_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1048,
+     "verts": 2124,
+     "bbox": [
+      [
+       -3.61,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       8.7,
+       3.6
+      ]
+     ],
+     "size": [
+      7.21,
+      8.7,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      194,
+      187,
+      175
+     ],
+     "colours": [
+      "concrete_raw",
+      "flower_pink",
+      "flower_yellow",
+      "glass_sky",
+      "hedge",
+      "leaf_dark",
+      "mustard",
+      "plaza",
+      "roof_charcoal",
+      "steel_black",
+      "steel_grey",
+      "teal",
+      "wood_dark"
+     ]
+    },
+    "in_container_shops_stage1_lights": {
+     "mesh": "in_container_shops_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 60,
+     "verts": 120,
+     "bbox": [
+      [
+       -3.2,
+       0.57,
+       -1.31
+      ],
+      [
+       1.95,
+       5.4,
+       0.34
+      ]
+     ],
+     "size": [
+      5.15,
+      4.83,
+      1.65
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "in_container_shops_stage2_extras": {
+     "mesh": "in_container_shops_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 200,
+     "verts": 468,
+     "bbox": [
+      [
+       -3.497,
+       0.2,
+       -3.325
+      ],
+      [
+       2.443,
+       3.321,
+       -1.241
+      ]
+     ],
+     "size": [
+      5.941,
+      3.121,
+      2.085
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      155,
+      147,
+      135
+     ],
+     "colours": [
+      "concrete_dark",
+      "hedge",
+      "leaf_dark",
+      "teal",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "in_container_shops_stage3_resident": {
+     "mesh": "in_container_shops_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 128,
+     "verts": 264,
+     "bbox": [
+      [
+       -0.62,
+       0.2,
+       -2.495
+      ],
+      [
+       0.15,
+       1.297,
+       -2.095
+      ]
+     ],
+     "size": [
+      0.77,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "flower_pink",
+      "hair",
+      "metal",
+      "porch_wood",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1436,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.61,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     8.7,
+     3.6
+    ]
+   ],
+   "size": [
+    7.21,
+    8.7,
+    7.2
+   ],
+   "subset": "industrial"
+  },
+  "in_rail_trail": {
+   "name": "Rail Trail Park",
+   "family": "Green",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "in_rail_trail_Base": {
+     "mesh": "in_rail_trail_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1066,
+     "verts": 2400,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.34,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.34,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      140,
+      58,
+      45
+     ],
+     "colours": [
+      "brick_deep",
+      "brick_light",
+      "brick_red",
+      "brick_shadow",
+      "concrete_dark",
+      "concrete_raw",
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "lawn",
+      "leaf_dark",
+      "mustard",
+      "plaza",
+      "porch_wood",
+      "steel_black",
+      "steel_grey",
+      "wood_dark"
+     ]
+    },
+    "in_rail_trail_stage1_lights": {
+     "mesh": "in_rail_trail_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 48,
+     "verts": 96,
+     "bbox": [
+      [
+       -2.66,
+       1.83,
+       -2.86
+      ],
+      [
+       2.57,
+       8.37,
+       2.0
+      ]
+     ],
+     "size": [
+      5.23,
+      6.54,
+      4.86
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "in_rail_trail_stage2_extras": {
+     "mesh": "in_rail_trail_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 148,
+     "verts": 300,
+     "bbox": [
+      [
+       0.25,
+       0.527,
+       -1.35
+      ],
+      [
+       1.55,
+       1.638,
+       -0.45
+      ]
+     ],
+     "size": [
+      1.3,
+      1.111,
+      0.9
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "porch_wood",
+      "steel_black",
+      "teal"
+     ]
+    },
+    "in_rail_trail_stage3_resident": {
+     "mesh": "in_rail_trail_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.055,
+       0.2,
+       -2.345
+      ],
+      [
+       0.8,
+       1.297,
+       -1.945
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "teal"
+     ]
+    }
+   },
+   "tris": 1378,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.34,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.34,
+    7.2
+   ],
+   "subset": "industrial"
+  }
+ },
+ "set": "industrial_v2",
+ "copy": "art/export/industrial_v2/rbxmesh/*.mesh + art/export/industrial_v2/hac_industrial_palette.png (+ hac_industrial_palette_snow.png) into <Studio content>/HAC/industrial_v2/ (one flat folder)",
+ "order": [
+  "in_food_truck_yard",
+  "in_canal_towpath",
+  "in_container_shops",
+  "in_rail_trail"
+ ],
+ "heightBands": {
+  "Common": [
+   5.0,
+   8.0
+  ],
+  "Rare": [
+   8.5,
+   10.0
+  ],
+  "Legendary": [
+   12.0,
+   14.5
+  ],
+  "Mythic": [
+   17.0,
+   18.5
+  ],
+  "Celestial": [
+   21.0,
+   26.0
+  ]
+ },
+ "snowPalette": {
+  "file": "hac_industrial_palette_snow.png",
+  "roofColours": {
+   "roof_charcoal": "F0F4F8"
+  }
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "format": "hac-nightsky-v1/1",
+ "generator": "art/blender/hac_nightsky_v1.py",
+ "blender": "5.2.2 LTS",
+ "mesh_id_prefix": "rbxasset://HAC/nightsky_v1/",
+ "texture_revision": "t1",
+ "axes": "Roblox axes, studs at SpecialMesh.Scale 1, +Y up, front -Z unless the piece says otherwise",
+ "copy": "content/HAC/nightsky_v1/ <- art/export/nightsky_v1/rbxmesh/*.mesh + art/export/nightsky_v1/tex/*.png",
+ "textures": {
+  "aurora_a": {
+   "file": "ns_aurora_a_t1.png",
+   "size": [
+    1024,
+    256
+   ],
+   "alpha": true,
+   "info": "1024 x 256 RGBA greyscale, tiles along u (horizontal), alpha; tint it",
+   "alpha_coverage": 0.754,
+   "tiles_u": true,
+   "wrap_ratio_alpha": 0.202
+  },
+  "aurora_b": {
+   "file": "ns_aurora_b_t1.png",
+   "size": [
+    1024,
+    256
+   ],
+   "alpha": true,
+   "info": "1024 x 256 RGBA greyscale, tiles along u, alpha; a second pattern (layer / cross-fade)",
+   "alpha_coverage": 0.768,
+   "tiles_u": true,
+   "wrap_ratio_alpha": 0.047
+  },
+  "aurora_a_color": {
+   "file": "ns_aurora_a_color_t1.png",
+   "size": [
+    1024,
+    256
+   ],
+   "alpha": true,
+   "info": "1024 x 256 RGBA colour baked (mint -> teal -> violet with height), tiles along u, alpha",
+   "alpha_coverage": 0.754,
+   "tiles_u": true,
+   "wrap_ratio_alpha": 0.202
+  },
+  "aurora_b_color": {
+   "file": "ns_aurora_b_color_t1.png",
+   "size": [
+    1024,
+    256
+   ],
+   "alpha": true,
+   "info": "1024 x 256 RGBA colour baked, tiles along u, alpha",
+   "alpha_coverage": 0.768,
+   "tiles_u": true,
+   "wrap_ratio_alpha": 0.047
+  },
+  "moon": {
+   "file": "ns_moon_t1.png",
+   "size": [
+    512,
+    512
+   ],
+   "alpha": true,
+   "info": "512 x 512 RGBA greyscale planar disc (facet shading + stepped craters baked), alpha = disc; no tiling",
+   "alpha_coverage": 0.781
+  },
+  "moon_halo": {
+   "file": "ns_moon_halo_t1.png",
+   "size": [
+    256,
+    128
+   ],
+   "alpha": true,
+   "info": "256 x 128 RGBA, u around (tiles), v radial (top row = outer edge), alpha",
+   "alpha_coverage": 0.813
+  },
+  "star_atlas": {
+   "file": "ns_star_atlas_t1.png",
+   "size": [
+    256,
+    256
+   ],
+   "alpha": true,
+   "info": "256 x 256 RGBA 2 x 2 atlas: [0] soft star, [1] glint star, [2] small star, [3] soft mote; no tiling",
+   "alpha_coverage": 0.363
+  },
+  "shooting_star": {
+   "file": "ns_shooting_star_t1.png",
+   "size": [
+    256,
+    64
+   ],
+   "alpha": true,
+   "info": "256 x 64 RGBA, u along the streak (head at u 0.057), v across, alpha; no tiling",
+   "alpha_coverage": 0.353
+  },
+  "wish_star": {
+   "file": "ns_wish_star_t1.png",
+   "size": [
+    256,
+    256
+   ],
+   "alpha": true,
+   "info": "256 x 256 RGBA planar (+-1.4 studs), star + soft glow, alpha; no tiling",
+   "alpha_coverage": 0.636
+  },
+  "sky_rift": {
+   "file": "ns_sky_rift_t1.png",
+   "size": [
+    512,
+    512
+   ],
+   "alpha": true,
+   "info": "512 x 512 RGBA planar (+-20 studs), ring + radial streaks, alpha; no tiling",
+   "alpha_coverage": 0.511
+  }
+ },
+ "meshes": {
+  "aurora_a": {
+   "mesh": "ns_aurora_a.mesh",
+   "texture": "ns_aurora_a_t1.png",
+   "tris": 288,
+   "verts": 864,
+   "double_sided": true,
+   "bbox": [
+    [
+     -300.0,
+     -6.942,
+     -31.687
+    ],
+    [
+     300.0,
+     132.083,
+     53.687
+    ]
+   ],
+   "size": [
+    600.0,
+    139.024,
+    85.374
+   ],
+   "tint": [
+    150,
+    242,
+    200
+   ],
+   "info": "curtain ribbon 600 long; front -Z (viewer side), top leans +Z; pivot bottom centre of the curve"
+  },
+  "aurora_b": {
+   "mesh": "ns_aurora_b.mesh",
+   "texture": "ns_aurora_b_t1.png",
+   "tris": 288,
+   "verts": 864,
+   "double_sided": true,
+   "bbox": [
+    [
+     -300.0,
+     -7.0,
+     -23.495
+    ],
+    [
+     300.0,
+     119.558,
+     46.519
+    ]
+   ],
+   "size": [
+    600.0,
+    126.558,
+    70.014
+   ],
+   "tint": [
+    120,
+    220,
+    230
+   ],
+   "info": "curtain ribbon, opposite S"
+  },
+  "aurora_c": {
+   "mesh": "ns_aurora_c.mesh",
+   "texture": "ns_aurora_a_t1.png",
+   "tris": 288,
+   "verts": 864,
+   "double_sided": true,
+   "bbox": [
+    [
+     -300.0,
+     -6.945,
+     -21.317
+    ],
+    [
+     300.0,
+     144.74,
+     42.316
+    ]
+   ],
+   "size": [
+    600.0,
+    151.685,
+    63.633
+   ],
+   "tint": [
+    175,
+    160,
+    245
+   ],
+   "info": "curtain ribbon, tallest (135)"
+  },
+  "moon": {
+   "mesh": "ns_moon.mesh",
+   "texture": "ns_moon_t1.png",
+   "tris": 216,
+   "verts": 648,
+   "double_sided": true,
+   "bbox": [
+    [
+     -40.0,
+     -40.0,
+     -18.0
+    ],
+    [
+     40.0,
+     40.0,
+     -0.0
+    ]
+   ],
+   "size": [
+    80.0,
+    80.0,
+    18.0
+   ],
+   "tint": [
+    255,
+    246,
+    222
+   ],
+   "info": "faceted dome, diameter 80, front -Z (bulges toward -Z); pivot disc centre; point LookVector at the viewer"
+  },
+  "moon_halo": {
+   "mesh": "ns_moon_halo.mesh",
+   "texture": "ns_moon_halo_t1.png",
+   "tris": 256,
+   "verts": 768,
+   "double_sided": true,
+   "bbox": [
+    [
+     -120.0,
+     -120.0,
+     1.5
+    ],
+    [
+     120.0,
+     120.0,
+     1.5
+    ]
+   ],
+   "size": [
+    240.0,
+    240.0,
+    0.0
+   ],
+   "tint": [
+    205,
+    220,
+    255
+   ],
+   "info": "annulus r 38..120 at z +1.5 (behind the moon); same pivot and orientation as the moon"
+  },
+  "starfield": {
+   "mesh": "ns_starfield.mesh",
+   "texture": "ns_star_atlas_t1.png",
+   "tris": 600,
+   "verts": 1800,
+   "double_sided": true,
+   "bbox": [
+    [
+     -590.664,
+     88.106,
+     -691.404
+    ],
+    [
+     589.315,
+     600.676,
+     -219.741
+    ]
+   ],
+   "size": [
+    1179.979,
+    512.571,
+    471.663
+   ],
+   "tint": [
+    235,
+    240,
+    255
+   ],
+   "info": "150 star quads, dome radius 700, azimuth -60..60 around -Z, elevation 7..60; pivot = dome centre"
+  },
+  "shooting_star": {
+   "mesh": "ns_shooting_star.mesh",
+   "texture": "ns_shooting_star_t1.png",
+   "tris": 28,
+   "verts": 84,
+   "double_sided": true,
+   "bbox": [
+    [
+     -0.06,
+     -0.06,
+     0.0
+    ],
+    [
+     1.0,
+     0.06,
+     0.0
+    ]
+   ],
+   "size": [
+    1.06,
+    0.12,
+    0.0
+   ],
+   "tint": [
+    230,
+    240,
+    255
+   ],
+   "info": "streak 1.06 long: head at origin, tail +X; flat in XY, front -Z; fly toward -X"
+  },
+  "wish_star": {
+   "mesh": "ns_wish_star.mesh",
+   "texture": "ns_wish_star_t1.png",
+   "tris": 24,
+   "verts": 72,
+   "double_sided": true,
+   "bbox": [
+    [
+     -1.4,
+     -1.4,
+     -0.25
+    ],
+    [
+     1.4,
+     1.4,
+     0.05
+    ]
+   ],
+   "size": [
+    2.8,
+    2.8,
+    0.3
+   ],
+   "tint": [
+    255,
+    236,
+    170
+   ],
+   "info": "5-point star radius 1 + glow card 2.8 square; flat in XY, front -Z (centre raised toward -Z)"
+  },
+  "sky_rift": {
+   "mesh": "ns_sky_rift.mesh",
+   "texture": "ns_sky_rift_t1.png",
+   "tris": 320,
+   "verts": 960,
+   "double_sided": true,
+   "bbox": [
+    [
+     -20.0,
+     0.0,
+     -20.0
+    ],
+    [
+     20.0,
+     0.0,
+     20.0
+    ]
+   ],
+   "size": [
+    40.0,
+    0.0,
+    40.0
+   ],
+   "tint": [
+    235,
+    160,
+    255
+   ],
+   "info": "flat disc radius 20 in XZ at y 0, front -Y (seen from below); pivot centre"
+  },
+  "falling_motes": {
+   "mesh": "ns_falling_motes.mesh",
+   "texture": "ns_star_atlas_t1.png",
+   "tris": 288,
+   "verts": 864,
+   "double_sided": true,
+   "bbox": [
+    [
+     -4.012,
+     0.155,
+     -4.308
+    ],
+    [
+     4.88,
+     29.64,
+     3.537
+    ]
+   ],
+   "size": [
+    8.892,
+    29.484,
+    7.845
+   ],
+   "tint": [
+    255,
+    225,
+    250
+   ],
+   "info": "36 crossed-quad motes, column r <= 4.5, y 0..30; pivot bottom centre"
+  },
+  "cloud_a": {
+   "mesh": "ns_cloud_a.mesh",
+   "texture": null,
+   "tris": 192,
+   "verts": 576,
+   "double_sided": false,
+   "bbox": [
+    [
+     -69.718,
+     0.0,
+     -34.56
+    ],
+    [
+     75.342,
+     33.0,
+     31.075
+    ]
+   ],
+   "size": [
+    145.06,
+    33.0,
+    65.635
+   ],
+   "tint": [
+    255,
+    255,
+    255
+   ],
+   "info": "flat-bottomed cloud, ~170 x 33 x 72, base at y 0; untextured, lit"
+  },
+  "cloud_b": {
+   "mesh": "ns_cloud_b.mesh",
+   "texture": null,
+   "tris": 144,
+   "verts": 432,
+   "double_sided": false,
+   "bbox": [
+    [
+     -56.003,
+     0.0,
+     -30.24
+    ],
+    [
+     65.419,
+     24.0,
+     28.799
+    ]
+   ],
+   "size": [
+    121.422,
+    24.0,
+    59.039
+   ],
+   "tint": [
+    255,
+    255,
+    255
+   ],
+   "info": "flat-bottomed cloud, smaller"
+  },
+  "cloud_c": {
+   "mesh": "ns_cloud_c.mesh",
+   "texture": null,
+   "tris": 192,
+   "verts": 576,
+   "double_sided": false,
+   "bbox": [
+    [
+     -81.575,
+     0.0,
+     -32.4
+    ],
+    [
+     77.419,
+     28.0,
+     27.6
+    ]
+   ],
+   "size": [
+    158.994,
+    28.0,
+    60.0
+   ],
+   "tint": [
+    255,
+    255,
+    255
+   ],
+   "info": "flat-bottomed cloud, long and low"
+  }
+ },
+ "aurora_beams": {
+  "aurora_a": {
+   "P0": [
+    -300,
+    0,
+    0
+   ],
+   "P1": [
+    -100,
+    0,
+    -110
+   ],
+   "P2": [
+    100,
+    0,
+    110
+   ],
+   "P3": [
+    300,
+    0,
+    0
+   ],
+   "height": 120,
+   "Attachment0": {
+    "position": [
+     -300,
+     0,
+     0
+    ],
+    "x_axis": [
+     0.8762159086766471,
+     0.0,
+     -0.4819187497721559
+    ]
+   },
+   "CurveSize0": 228.25,
+   "Attachment1": {
+    "position": [
+     300,
+     0,
+     0
+    ],
+    "x_axis": [
+     0.8762159086766471,
+     0.0,
+     -0.4819187497721559
+    ]
+   },
+   "CurveSize1": 228.25,
+   "note": "Beam ribbon centre runs along this curve; lift both attachments by height/2 (Width0 = Width1 = height)"
+  },
+  "aurora_b": {
+   "P0": [
+    -300,
+    0,
+    0
+   ],
+   "P1": [
+    -110,
+    0,
+    95
+   ],
+   "P2": [
+    110,
+    0,
+    -85
+   ],
+   "P3": [
+    300,
+    0,
+    0
+   ],
+   "height": 105,
+   "Attachment0": {
+    "position": [
+     -300,
+     0,
+     0
+    ],
+    "x_axis": [
+     0.8944271909999159,
+     0.0,
+     0.4472135954999579
+    ]
+   },
+   "CurveSize0": 212.43,
+   "Attachment1": {
+    "position": [
+     300,
+     0,
+     0
+    ],
+    "x_axis": [
+     0.9128182518949205,
+     0.0,
+     0.4083660600582539
+    ]
+   },
+   "CurveSize1": 208.15,
+   "note": "Beam ribbon centre runs along this curve; lift both attachments by height/2 (Width0 = Width1 = height)"
+  },
+  "aurora_c": {
+   "P0": [
+    -300,
+    0,
+    0
+   ],
+   "P1": [
+    -80,
+    0,
+    -70
+   ],
+   "P2": [
+    120,
+    0,
+    60
+   ],
+   "P3": [
+    300,
+    0,
+    0
+   ],
+   "height": 135,
+   "Attachment0": {
+    "position": [
+     -300,
+     0,
+     0
+    ],
+    "x_axis": [
+     0.952925780013262,
+     0.0,
+     -0.303203657276947
+    ]
+   },
+   "CurveSize0": 230.87,
+   "Attachment1": {
+    "position": [
+     300,
+     0,
+     0
+    ],
+    "x_axis": [
+     0.9486832980505139,
+     0.0,
+     -0.31622776601683794
+    ]
+   },
+   "CurveSize1": 189.74,
+   "note": "Beam ribbon centre runs along this curve; lift both attachments by height/2 (Width0 = Width1 = height)"
+  }
+ },
+ "total_tris": 3124
+}

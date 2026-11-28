@@ -1,0 +1,2612 @@
+{
+ "format": "hac-medieval-v1/1",
+ "theme": "medieval",
+ "part": "medieval",
+ "generator": "art/blender/hac_medieval_v1.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/medieval_v1/",
+ "texture": "rbxasset://HAC/medieval_v1/hac_medieval_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "stone_buff",
+   "hex": "#C4B9A6",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "stone_buff_dark",
+   "hex": "#9A8E7C",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "stone_buff_light",
+   "hex": "#E2D9C8",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "plaster",
+   "hex": "#F4E5C8",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "timber",
+   "hex": "#5E3D2B",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "terracotta",
+   "hex": "#CF6B45",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "terracotta_dark",
+   "hex": "#A44F34",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "slate",
+   "hex": "#4E586C",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "slate_dark",
+   "hex": "#393F4E",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "copper",
+   "hex": "#63B49B",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "copper_dark",
+   "hex": "#3F8C77",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "banner_red",
+   "hex": "#C9433F",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "banner_blue",
+   "hex": "#3F63AD",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "gold",
+   "hex": "#F2B83C",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "cobble",
+   "hex": "#C2B8AA",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "cobble_dark",
+   "hex": "#9A9083",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "iron",
+   "hex": "#3D3B3D",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "stone_grey",
+   "hex": "#A2A7AE",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "stone_grey_dark",
+   "hex": "#7B8089",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "produce_green",
+   "hex": "#8CC152",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "rock",
+   "hex": "#9A8D7D",
+   "column": 59,
+   "emissive": false
+  },
+  {
+   "name": "rock_dark",
+   "hex": "#73685C",
+   "column": 60,
+   "emissive": false
+  },
+  {
+   "name": "water",
+   "hex": "#6FBCE0",
+   "column": 61,
+   "emissive": false
+  },
+  {
+   "name": "star_blue",
+   "hex": "#3C50A8",
+   "column": 62,
+   "emissive": false
+  },
+  {
+   "name": "star_blue_dark",
+   "hex": "#2C3B7E",
+   "column": 63,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "mv_timber_cottage": {
+   "name": "Timber Cottage",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "mv_timber_cottage_Base": {
+     "mesh": "mv_timber_cottage_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 782,
+     "verts": 1564,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       6.49,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      6.49,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      194,
+      184,
+      170
+     ],
+     "colours": [
+      "cobble",
+      "door_teal",
+      "flower_pink",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "hedge",
+      "iron",
+      "lawn",
+      "plaster",
+      "porch_wood",
+      "slate",
+      "slate_dark",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "terracotta",
+      "terracotta_dark",
+      "timber",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "mv_timber_cottage_stage1_lights": {
+     "mesh": "mv_timber_cottage_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 80,
+     "verts": 156,
+     "bbox": [
+      [
+       -1.13,
+       0.655,
+       -1.25
+      ],
+      [
+       1.6,
+       3.913,
+       0.745
+      ]
+     ],
+     "size": [
+      2.73,
+      3.258,
+      1.995
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_timber_cottage_stage2_extras": {
+     "mesh": "mv_timber_cottage_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 240,
+     "verts": 534,
+     "bbox": [
+      [
+       -3.3,
+       0.18,
+       -2.981
+      ],
+      [
+       3.416,
+       3.14,
+       3.2
+      ]
+     ],
+     "size": [
+      6.716,
+      2.96,
+      6.181
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "stone_buff_dark",
+      "timber",
+      "wood_dark"
+     ]
+    },
+    "mv_timber_cottage_stage3_resident": {
+     "mesh": "mv_timber_cottage_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       -0.395,
+       0.2,
+       -2.395
+      ],
+      [
+       0.35,
+       1.297,
+       -1.995
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      67,
+      63
+     ],
+     "colours": [
+      "banner_red",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1218,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     6.49,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    6.49,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_cobble_bakery": {
+   "name": "Cobblestone Bakery",
+   "family": "Shop",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "mv_cobble_bakery_Base": {
+     "mesh": "mv_cobble_bakery_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 732,
+     "verts": 1494,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       6.74,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      6.74,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "cobble",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "plaster",
+      "porch_wood",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "terracotta",
+      "terracotta_dark",
+      "timber",
+      "wood_dark"
+     ]
+    },
+    "mv_cobble_bakery_stage1_lights": {
+     "mesh": "mv_cobble_bakery_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 76,
+     "verts": 144,
+     "bbox": [
+      [
+       -1.845,
+       0.55,
+       -1.161
+      ],
+      [
+       2.91,
+       4.046,
+       1.6
+      ]
+     ],
+     "size": [
+      4.755,
+      3.496,
+      2.761
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_cobble_bakery_stage2_extras": {
+     "mesh": "mv_cobble_bakery_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 232,
+     "verts": 618,
+     "bbox": [
+      [
+       -3.26,
+       0.151,
+       -3.3
+      ],
+      [
+       3.471,
+       3.013,
+       3.338
+      ]
+     ],
+     "size": [
+      6.731,
+      2.862,
+      6.638
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "colours": [
+      "flower_pink",
+      "flower_yellow",
+      "gold",
+      "hedge",
+      "leaf_dark",
+      "plaster",
+      "porch_wood",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "wood_dark"
+     ]
+    },
+    "mv_cobble_bakery_stage3_resident": {
+     "mesh": "mv_cobble_bakery_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 128,
+     "verts": 264,
+     "bbox": [
+      [
+       0.105,
+       0.2,
+       -2.195
+      ],
+      [
+       0.85,
+       1.297,
+       -1.795
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "plaster",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1168,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     6.74,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    6.74,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_blacksmith_forge": {
+   "name": "Blacksmith Forge",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "mv_blacksmith_forge_Base": {
+     "mesh": "mv_blacksmith_forge_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 840,
+     "verts": 1622,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.49,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.49,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "cobble",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "plaster",
+      "porch_wood",
+      "slate",
+      "slate_dark",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "terracotta",
+      "terracotta_dark",
+      "timber",
+      "water",
+      "wood_dark"
+     ]
+    },
+    "mv_blacksmith_forge_stage1_lights": {
+     "mesh": "mv_blacksmith_forge_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 80,
+     "verts": 156,
+     "bbox": [
+      [
+       -3.01,
+       0.5,
+       -3.11
+      ],
+      [
+       2.35,
+       3.845,
+       2.35
+      ]
+     ],
+     "size": [
+      5.36,
+      3.345,
+      5.46
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_blacksmith_forge_stage2_extras": {
+     "mesh": "mv_blacksmith_forge_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 284,
+     "verts": 536,
+     "bbox": [
+      [
+       -3.376,
+       0.18,
+       -3.445
+      ],
+      [
+       3.29,
+       2.985,
+       3.305
+      ]
+     ],
+     "size": [
+      6.666,
+      2.805,
+      6.75
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      86,
+      162,
+      74
+     ],
+     "colours": [
+      "hedge",
+      "iron",
+      "leaf_dark",
+      "porch_wood",
+      "wood_dark"
+     ]
+    },
+    "mv_blacksmith_forge_stage3_resident": {
+     "mesh": "mv_blacksmith_forge_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 128,
+     "verts": 264,
+     "bbox": [
+      [
+       0.905,
+       0.2,
+       -0.745
+      ],
+      [
+       1.65,
+       1.297,
+       -0.345
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "iron",
+      "metal",
+      "skin",
+      "wood_dark"
+     ]
+    }
+   },
+   "tris": 1332,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.49,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.49,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_market_hall": {
+   "name": "Old Market Hall",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "mv_market_hall_Base": {
+     "mesh": "mv_market_hall_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 954,
+     "verts": 1868,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.82,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.82,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      194,
+      184,
+      170
+     ],
+     "colours": [
+      "cobble",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "plaster",
+      "slate",
+      "slate_dark",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "terracotta",
+      "terracotta_dark",
+      "timber"
+     ]
+    },
+    "mv_market_hall_stage1_lights": {
+     "mesh": "mv_market_hall_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 120,
+     "verts": 240,
+     "bbox": [
+      [
+       -3.15,
+       1.87,
+       -1.67
+      ],
+      [
+       3.15,
+       7.75,
+       2.65
+      ]
+     ],
+     "size": [
+      6.3,
+      5.88,
+      4.32
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_market_hall_stage2_extras": {
+     "mesh": "mv_market_hall_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 384,
+     "verts": 864,
+     "bbox": [
+      [
+       -3.418,
+       0.18,
+       -2.955
+      ],
+      [
+       3.418,
+       2.206,
+       1.897
+      ]
+     ],
+     "size": [
+      6.837,
+      2.026,
+      4.852
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "banner_red",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "plaster",
+      "porch_wood",
+      "produce_green",
+      "timber",
+      "wood_dark"
+     ]
+    },
+    "mv_market_hall_stage3_resident": {
+     "mesh": "mv_market_hall_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       -1.195,
+       0.2,
+       -2.395
+      ],
+      [
+       -0.45,
+       1.297,
+       -1.995
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "produce_green",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1574,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.82,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.82,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_mill_house": {
+   "name": "Waterwheel Mill",
+   "family": "Green",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "mv_mill_house_Base": {
+     "mesh": "mv_mill_house_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1118,
+     "verts": 2218,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.69,
+       8.84,
+       3.6
+      ]
+     ],
+     "size": [
+      7.29,
+      8.84,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      194,
+      184,
+      170
+     ],
+     "colours": [
+      "cobble",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "plaster",
+      "porch_wood",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "terracotta",
+      "terracotta_dark",
+      "timber",
+      "water",
+      "wood_dark"
+     ]
+    },
+    "mv_mill_house_stage1_lights": {
+     "mesh": "mv_mill_house_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 80,
+     "verts": 156,
+     "bbox": [
+      [
+       -1.49,
+       0.98,
+       -1.111
+      ],
+      [
+       1.4,
+       6.12,
+       1.12
+      ]
+     ],
+     "size": [
+      2.89,
+      5.14,
+      2.231
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_mill_house_stage2_extras": {
+     "mesh": "mv_mill_house_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 212,
+     "verts": 582,
+     "bbox": [
+      [
+       -3.36,
+       0.162,
+       -3.573
+      ],
+      [
+       2.77,
+       3.267,
+       -1.337
+      ]
+     ],
+     "size": [
+      6.13,
+      3.105,
+      2.236
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "plaster",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "mv_mill_house_stage3_resident": {
+     "mesh": "mv_mill_house_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       -0.595,
+       0.2,
+       -2.56
+      ],
+      [
+       0.15,
+       1.353,
+       -2.04
+      ]
+     ],
+     "size": [
+      0.745,
+      1.153,
+      0.521
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "flower_yellow",
+      "metal",
+      "produce_green",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1562,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.69,
+     8.84,
+     3.6
+    ]
+   ],
+   "size": [
+    7.29,
+    8.84,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_guild_tower": {
+   "name": "Guild Tower",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "mv_guild_tower_Base": {
+     "mesh": "mv_guild_tower_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1784,
+     "verts": 3526,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       13.9,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      13.9,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "banner_red",
+      "cobble",
+      "copper",
+      "copper_dark",
+      "flower_pink",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "hedge",
+      "iron",
+      "lawn",
+      "plaster",
+      "slate",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "terracotta",
+      "terracotta_dark",
+      "timber",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "mv_guild_tower_stage1_lights": {
+     "mesh": "mv_guild_tower_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 256,
+     "verts": 492,
+     "bbox": [
+      [
+       -3.3,
+       1.055,
+       -3.21
+      ],
+      [
+       3.35,
+       11.4,
+       3.25
+      ]
+     ],
+     "size": [
+      6.65,
+      10.345,
+      6.46
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_guild_tower_stage2_extras": {
+     "mesh": "mv_guild_tower_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 232,
+     "verts": 486,
+     "bbox": [
+      [
+       -3.533,
+       0.18,
+       -3.448
+      ],
+      [
+       3.49,
+       3.03,
+       0.34
+      ]
+     ],
+     "size": [
+      7.023,
+      2.85,
+      3.787
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      86,
+      162,
+      74
+     ],
+     "colours": [
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "wood_dark"
+     ]
+    },
+    "mv_guild_tower_stage3_resident": {
+     "mesh": "mv_guild_tower_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.155,
+       0.2,
+       -2.345
+      ],
+      [
+       0.9,
+       1.297,
+       -1.945
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2388,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     13.9,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    13.9,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_stone_keep": {
+   "name": "Stone Keep",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "mv_stone_keep_Base": {
+     "mesh": "mv_stone_keep_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1640,
+     "verts": 3220,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       13.91,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      13.91,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "cobble",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "slate",
+      "slate_dark",
+      "stone_buff_light",
+      "stone_grey",
+      "stone_grey_dark",
+      "timber",
+      "wood_dark"
+     ]
+    },
+    "mv_stone_keep_stage1_lights": {
+     "mesh": "mv_stone_keep_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 216,
+     "verts": 408,
+     "bbox": [
+      [
+       -2.75,
+       1.82,
+       -1.643
+      ],
+      [
+       2.75,
+       9.545,
+       3.05
+      ]
+     ],
+     "size": [
+      5.5,
+      7.725,
+      4.693
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_stone_keep_stage2_extras": {
+     "mesh": "mv_stone_keep_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 332,
+     "verts": 684,
+     "bbox": [
+      [
+       -3.15,
+       0.18,
+       -3.35
+      ],
+      [
+       3.6,
+       2.83,
+       3.52
+      ]
+     ],
+     "size": [
+      6.75,
+      2.65,
+      6.87
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "slate",
+      "stone_buff",
+      "stone_buff_light",
+      "stone_grey_dark",
+      "timber",
+      "water",
+      "wood_dark"
+     ]
+    },
+    "mv_stone_keep_stage3_resident": {
+     "mesh": "mv_stone_keep_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.755,
+       0.2,
+       -2.495
+      ],
+      [
+       1.5,
+       1.297,
+       -2.095
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2304,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     13.91,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    13.91,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_wizard_spire": {
+   "name": "Wizard Spire",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "medieval_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "mv_wizard_spire_Base": {
+     "mesh": "mv_wizard_spire_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1538,
+     "verts": 2950,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       18.42,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      18.42,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      194,
+      184,
+      170
+     ],
+     "colours": [
+      "cobble",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "plaster",
+      "porch_wood",
+      "star_blue",
+      "star_blue_dark",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "stone_grey",
+      "stone_grey_dark",
+      "timber"
+     ]
+    },
+    "mv_wizard_spire_stage1_lights": {
+     "mesh": "mv_wizard_spire_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 196,
+     "verts": 390,
+     "bbox": [
+      [
+       -2.545,
+       1.03,
+       -2.81
+      ],
+      [
+       2.308,
+       10.93,
+       2.502
+      ]
+     ],
+     "size": [
+      4.853,
+      9.9,
+      5.312
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_wizard_spire_stage2_extras": {
+     "mesh": "mv_wizard_spire_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 320,
+     "verts": 792,
+     "bbox": [
+      [
+       -3.5,
+       0.18,
+       -2.8
+      ],
+      [
+       3.55,
+       10.684,
+       3.309
+      ]
+     ],
+     "size": [
+      7.05,
+      10.504,
+      6.109
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "gold",
+      "hedge",
+      "iron",
+      "leaf_dark",
+      "porch_wood",
+      "stone_grey_dark",
+      "timber",
+      "wood_dark"
+     ]
+    },
+    "mv_wizard_spire_stage3_resident": {
+     "mesh": "mv_wizard_spire_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       -0.145,
+       0.2,
+       -2.11
+      ],
+      [
+       0.6,
+       1.353,
+       -1.59
+      ]
+     ],
+     "size": [
+      0.745,
+      1.153,
+      0.521
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "star_blue"
+     ]
+    }
+   },
+   "tris": 2206,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     18.42,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    18.42,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_gatehouse_castle": {
+   "name": "Gatehouse Castle",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "medieval_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "mv_gatehouse_castle_Base": {
+     "mesh": "mv_gatehouse_castle_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1420,
+     "verts": 2774,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       17.43,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      17.43,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      67,
+      63
+     ],
+     "colours": [
+      "banner_red",
+      "cobble",
+      "copper",
+      "copper_dark",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "slate",
+      "slate_dark",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "timber",
+      "wood_dark"
+     ]
+    },
+    "mv_gatehouse_castle_stage1_lights": {
+     "mesh": "mv_gatehouse_castle_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 160,
+     "verts": 316,
+     "bbox": [
+      [
+       -3.444,
+       2.02,
+       -0.99
+      ],
+      [
+       3.444,
+       9.77,
+       0.75
+      ]
+     ],
+     "size": [
+      6.887,
+      7.75,
+      1.74
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_gatehouse_castle_stage2_extras": {
+     "mesh": "mv_gatehouse_castle_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 384,
+     "verts": 888,
+     "bbox": [
+      [
+       -3.3,
+       0.18,
+       -3.3
+      ],
+      [
+       3.3,
+       0.932,
+       3.19
+      ]
+     ],
+     "size": [
+      6.6,
+      0.752,
+      6.49
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "stone_buff_dark",
+      "wood_dark"
+     ]
+    },
+    "mv_gatehouse_castle_stage3_resident": {
+     "mesh": "mv_gatehouse_castle_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       0.005,
+       0.2,
+       -2.56
+      ],
+      [
+       0.75,
+       1.353,
+       -2.04
+      ]
+     ],
+     "size": [
+      0.745,
+      1.153,
+      0.521
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      67,
+      63
+     ],
+     "colours": [
+      "banner_red",
+      "eye",
+      "gold",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2116,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.43,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    17.43,
+    7.2
+   ],
+   "subset": "medieval"
+  },
+  "mv_skyhold_castle": {
+   "name": "Skyhold Castle",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "medieval_celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "mv_skyhold_castle_Base": {
+     "mesh": "mv_skyhold_castle_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2680,
+     "verts": 5390,
+     "bbox": [
+      [
+       -3.68,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       24.66,
+       3.68
+      ]
+     ],
+     "size": [
+      7.28,
+      24.66,
+      7.28
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "banner_red",
+      "copper",
+      "copper_dark",
+      "glass_dark",
+      "gold",
+      "iron",
+      "lawn",
+      "plaster",
+      "rock",
+      "rock_dark",
+      "slate",
+      "slate_dark",
+      "star_blue",
+      "star_blue_dark",
+      "stone_buff",
+      "stone_buff_dark",
+      "stone_buff_light",
+      "terracotta",
+      "terracotta_dark",
+      "timber"
+     ]
+    },
+    "mv_skyhold_castle_stage1_lights": {
+     "mesh": "mv_skyhold_castle_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 284,
+     "verts": 558,
+     "bbox": [
+      [
+       -3.475,
+       1.53,
+       -3.01
+      ],
+      [
+       3.41,
+       16.645,
+       2.65
+      ]
+     ],
+     "size": [
+      6.885,
+      15.115,
+      5.66
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_skyhold_castle_stage2_extras": {
+     "mesh": "mv_skyhold_castle_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 240,
+     "verts": 558,
+     "bbox": [
+      [
+       -3.65,
+       0.2,
+       -3.17
+      ],
+      [
+       3.55,
+       5.33,
+       3.533
+      ]
+     ],
+     "size": [
+      7.2,
+      5.13,
+      6.703
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "stone_buff_dark",
+      "wood_dark"
+     ]
+    },
+    "mv_skyhold_castle_stage3_resident": {
+     "mesh": "mv_skyhold_castle_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       1.505,
+       1.288,
+       -3.21
+      ],
+      [
+       2.25,
+       2.441,
+       -2.69
+      ]
+     ],
+     "size": [
+      0.745,
+      1.153,
+      0.521
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      99,
+      173
+     ],
+     "colours": [
+      "banner_blue",
+      "eye",
+      "gold",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 3356,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.68,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     24.66,
+     3.68
+    ]
+   ],
+   "size": [
+    7.28,
+    24.66,
+    7.28
+   ],
+   "subset": "medieval"
+  }
+ },
+ "copy": "art/export/medieval_v1/rbxmesh/*.mesh + art/export/medieval_v1/hac_medieval_palette.png into <Studio content>/HAC/medieval_v1/ (one flat folder)",
+ "order": [
+  "mv_timber_cottage",
+  "mv_cobble_bakery",
+  "mv_blacksmith_forge",
+  "mv_market_hall",
+  "mv_mill_house",
+  "mv_guild_tower",
+  "mv_stone_keep",
+  "mv_wizard_spire",
+  "mv_gatehouse_castle",
+  "mv_skyhold_castle"
+ ],
+ "heightBands": {
+  "Common": [
+   5.0,
+   8.0
+  ],
+  "Rare": [
+   8.5,
+   10.0
+  ],
+  "Legendary": [
+   12.0,
+   14.5
+  ],
+  "Mythic": [
+   17.0,
+   18.5
+  ],
+  "Celestial": [
+   21.0,
+   26.0
+  ]
+ }
+}

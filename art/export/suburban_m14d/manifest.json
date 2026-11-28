@@ -1,0 +1,377 @@
+{
+ "format": "hac-addon-m14/1",
+ "set": "suburban_m14d",
+ "theme": "suburban",
+ "mesh_id_prefix": "rbxasset://HAC/suburban_m14d/",
+ "generator": "art/blender/hac_suburban_m14d.py + art/blender/hac_suburban_kit.py (read-only) (Blender 5.2.2 LTS)",
+ "axes": "as v1 (Roblox axes, studs: +Y up, front -Z = Blender +Y, origin bottom centre of the footprint); vertices are stored in building space, every part sits at the template's identity CFrame; pivot = PivotOffset position",
+ "texture": "the template's own Base SpecialMesh TextureId (v1 palette, snow swap keeps working); no palette file in this set",
+ "copy": "art/export/suburban_m14d/rbxmesh/*.mesh into <Studio content>/HAC/suburban_m14d/ (one flat folder)",
+ "phases": 16,
+ "clearanceMin": 0.08,
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks are built at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0), same shapes, proportions and triangle counts; all numbers below are the x2 values",
+  "Legendary": "Orb: UV sphere 6 x 4 (36 tris), radius 0.36 (0.72 wide), centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at the roof (base buried 0.30) to a point in the orb centre, dark metal; 1.20 tall above the roof point; 44 tris (D5 ceiling 48)",
+  "Mythic": "Ringed orb: the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60, so 1.20 wide; 0.088 thick) round the orb centre tilted 20 degrees about X toward the front, dark metal; 1.60 tall; 80 tris",
+  "exceptions": {}
+ },
+ "exceptions": {
+  "sb_lantern_estate": {
+   "Vane": "joint (5e ruling 10): the vane's sleeve turns round the v1 cupola pole (axis Roblox x -0.325, z 1.75, radius 0.06, y 14.85..15.75); the pole is left out of the clearance measure, clearance_min is measured against everything else"
+  }
+ },
+ "buildings": {
+  "sb_wraparound": {
+   "name": "Wraparound Porch House",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2300,
+   "ceiling_detail": 0,
+   "v1_bbox": [
+    [
+     -3.7,
+     0.0,
+     -3.62
+    ],
+    [
+     3.65,
+     11.46,
+     3.67
+    ]
+   ],
+   "objects": {
+    "sb_wraparound_m14_Mark": {
+     "mesh": "sb_wraparound_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       0.938,
+       8.4,
+       1.365
+      ],
+      [
+       1.562,
+       9.9,
+       2.085
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "place": {
+      "bl": [
+       1.25,
+       -1.725,
+       8.7
+      ],
+      "roofY": 8.7,
+      "rule": "main ridge near the right gable end (attic gable has the finial)",
+      "scale": 2.0
+     }
+    }
+   },
+   "tris_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_total": 2344
+  },
+  "sb_turret_house": {
+   "name": "Turret Corner House",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2386,
+   "ceiling_detail": 0,
+   "v1_bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.62
+    ],
+    [
+     3.65,
+     14.28,
+     3.7
+    ]
+   ],
+   "objects": {
+    "sb_turret_house_m14_Mark": {
+     "mesh": "sb_turret_house_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       0.438,
+       8.8,
+       1.04
+      ],
+      [
+       1.062,
+       10.3,
+       1.76
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "place": {
+      "bl": [
+       0.75,
+       -1.4,
+       9.1
+      ],
+      "roofY": 9.1,
+      "rule": "main ridge between the turret and the front cross gable (turret cone has the finial; the right end crowded the chimney)",
+      "scale": 2.0
+     }
+    }
+   },
+   "tris_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_total": 2430
+  },
+  "sb_stonegate_lodge": {
+   "name": "Stonegate Lodge",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2368,
+   "ceiling_detail": 0,
+   "v1_bbox": [
+    [
+     -3.665,
+     0.0,
+     -3.65
+    ],
+    [
+     3.665,
+     11.42,
+     3.65
+    ]
+   ],
+   "objects": {
+    "sb_stonegate_lodge_m14_Mark": {
+     "mesh": "sb_stonegate_lodge_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -0.312,
+       8.35,
+       1.015
+      ],
+      [
+       0.312,
+       9.85,
+       1.735
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "place": {
+      "bl": [
+       0.0,
+       -1.375,
+       8.65
+      ],
+      "roofY": 8.65,
+      "rule": "main ridge centre (highest bare roof point; chimneys are higher)",
+      "scale": 2.0
+     }
+    }
+   },
+   "tris_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_total": 2412
+  },
+  "sb_lantern_estate": {
+   "name": "Lantern Hill Estate",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 3160,
+   "ceiling_detail": 0,
+   "v1_bbox": [
+    [
+     -3.64,
+     0.0,
+     -3.62
+    ],
+    [
+     3.62,
+     16.08,
+     3.65
+    ]
+   ],
+   "objects": {
+    "sb_lantern_estate_m14_Mark": {
+     "mesh": "sb_lantern_estate_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "kind": "mark",
+     "tris": 80,
+     "verts": 188,
+     "bbox": [
+      [
+       -1.05,
+       11.4,
+       -1.368
+      ],
+      [
+       0.15,
+       13.3,
+       -0.392
+      ]
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "sigTrack": "Level3",
+     "place": {
+      "bl": [
+       -0.45,
+       0.88,
+       11.7
+      ],
+      "roofY": 11.7,
+      "rule": "attic gable ridge, front end (cupola carries the gold ball and the vane)",
+      "scale": 2.0
+     }
+    },
+    "sb_lantern_estate_m14_Vane": {
+     "mesh": "sb_lantern_estate_m14_Vane.mesh",
+     "group": "Motion",
+     "piece": "Vane",
+     "kind": "motion",
+     "tris": 40,
+     "verts": 82,
+     "bbox": [
+      [
+       -0.965,
+       15.25,
+       1.665
+      ],
+      [
+       0.515,
+       15.61,
+       1.835
+      ]
+     ],
+     "pivot": [
+      -0.325,
+      15.4,
+      1.75
+     ],
+     "emissive": false,
+     "color": [
+      255,
+      214,
+      95
+     ],
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "type": "turn",
+      "A": 25.0,
+      "period": 9.0
+     },
+     "swept_bbox": [
+      [
+       -0.966,
+       15.25,
+       1.366
+      ],
+      [
+       0.516,
+       15.61,
+       2.134
+      ]
+     ],
+     "clearance_min": 0.19,
+     "reach": 0.841,
+     "joint": {
+      "axis": [
+       -0.325,
+       1.75
+      ],
+      "radius": 0.065,
+      "y": [
+       14.84,
+       15.76
+      ]
+     },
+     "sigTrack": "Level3"
+    }
+   },
+   "tris_detail": 0,
+   "tris_mark": 80,
+   "tris_motion": 40,
+   "tris_total": 3280
+  }
+ }
+}

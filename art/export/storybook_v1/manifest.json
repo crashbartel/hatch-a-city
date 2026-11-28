@@ -1,0 +1,2143 @@
+{
+ "format": "hac-storybook-v1/1",
+ "theme": "storybook",
+ "part": "storybook",
+ "generator": "art/blender/hac_storybook_v1.py + art/blender/hac_suburban_kit.py (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/storybook_v1/",
+ "texture": "rbxasset://HAC/storybook_v1/hac_storybook_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "plaster",
+   "hex": "#F4E6CC",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "timber",
+   "hex": "#5B3D2A",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "roof_plum",
+   "hex": "#7D4B91",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "roof_plum_dark",
+   "hex": "#5A346B",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "roof_blue",
+   "hex": "#4E6AB3",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "roof_blue_dark",
+   "hex": "#394E8A",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "mush_red",
+   "hex": "#D8443C",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "mush_red_dark",
+   "hex": "#A3302C",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "mush_cream",
+   "hex": "#FFF4E0",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "teapot_blue",
+   "hex": "#74A9DE",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "teapot_dark",
+   "hex": "#4C7FBF",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "gold",
+   "hex": "#F2C24F",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "gold_dark",
+   "hex": "#C99430",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "bean_green",
+   "hex": "#6CC04A",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "bean_dark",
+   "hex": "#3E8E34",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "cloud",
+   "hex": "#F2F5FF",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "book_red",
+   "hex": "#C9514A",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "book_teal",
+   "hex": "#3A9D96",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "book_navy",
+   "hex": "#3F4F92",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "pages",
+   "hex": "#FBF2D8",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "boot_brown",
+   "hex": "#92603C",
+   "column": 59,
+   "emissive": false
+  },
+  {
+   "name": "boot_dark",
+   "hex": "#66412A",
+   "column": 60,
+   "emissive": false
+  },
+  {
+   "name": "water",
+   "hex": "#62B8DC",
+   "column": 61,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "st_toadstool_cottage": {
+   "name": "Toadstool Cottage",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "st_toadstool_cottage_Base": {
+     "mesh": "st_toadstool_cottage_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1050,
+     "verts": 2098,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.37,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.37,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      185,
+      101,
+      75
+     ],
+     "colours": [
+      "brick",
+      "door_red",
+      "glass_dark",
+      "gold",
+      "lawn",
+      "metal",
+      "mush_cream",
+      "mush_red",
+      "path_stone",
+      "plaster",
+      "roof_plum",
+      "stone_dark",
+      "stone_light",
+      "timber"
+     ]
+    },
+    "st_toadstool_cottage_stage1_lights": {
+     "mesh": "st_toadstool_cottage_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 180,
+     "verts": 316,
+     "bbox": [
+      [
+       -1.932,
+       1.38,
+       -3.449
+      ],
+      [
+       1.932,
+       7.097,
+       0.531
+      ]
+     ],
+     "size": [
+      3.863,
+      5.717,
+      3.98
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_toadstool_cottage_stage2_extras": {
+     "mesh": "st_toadstool_cottage_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 204,
+     "verts": 528,
+     "bbox": [
+      [
+       -3.3,
+       0.133,
+       -3.15
+      ],
+      [
+       3.276,
+       0.805,
+       3.057
+      ]
+     ],
+     "size": [
+      6.576,
+      0.672,
+      6.207
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "mush_cream",
+      "mush_red",
+      "stone_dark"
+     ]
+    },
+    "st_toadstool_cottage_stage3_resident": {
+     "mesh": "st_toadstool_cottage_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       0.665,
+       0.2,
+       -2.942
+      ],
+      [
+       1.429,
+       1.303,
+       -2.558
+      ]
+     ],
+     "size": [
+      0.764,
+      1.103,
+      0.384
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "mush_red",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1586,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.37,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.37,
+    7.2
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 11.0
+  },
+  "st_teapot_tearoom": {
+   "name": "Teapot Tea Room",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "st_teapot_tearoom_Base": {
+     "mesh": "st_teapot_tearoom_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1080,
+     "verts": 2116,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       8.91,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      8.91,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      143,
+      139
+     ],
+     "colours": [
+      "door_teal",
+      "flower_pink",
+      "glass_dark",
+      "gold",
+      "lawn",
+      "path_stone",
+      "plaster",
+      "teapot_blue",
+      "teapot_dark",
+      "trim_white"
+     ]
+    },
+    "st_teapot_tearoom_stage1_lights": {
+     "mesh": "st_teapot_tearoom_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 112,
+     "verts": 196,
+     "bbox": [
+      [
+       -2.199,
+       1.619,
+       -2.925
+      ],
+      [
+       1.751,
+       3.676,
+       3.401
+      ]
+     ],
+     "size": [
+      3.949,
+      2.057,
+      6.326
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_teapot_tearoom_stage2_extras": {
+     "mesh": "st_teapot_tearoom_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 152,
+     "verts": 316,
+     "bbox": [
+      [
+       -3.5,
+       0.133,
+       -3.4
+      ],
+      [
+       3.25,
+       2.25,
+       3.257
+      ]
+     ],
+     "size": [
+      6.75,
+      2.117,
+      6.657
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "colours": [
+      "flower_pink",
+      "hedge",
+      "leaf_dark",
+      "metal",
+      "teapot_blue",
+      "trim_white"
+     ]
+    },
+    "st_teapot_tearoom_stage3_resident": {
+     "mesh": "st_teapot_tearoom_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       -1.535,
+       0.2,
+       -3.192
+      ],
+      [
+       -0.771,
+       1.303,
+       -2.808
+      ]
+     ],
+     "size": [
+      0.764,
+      1.103,
+      0.384
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "teapot_dark"
+     ]
+    }
+   },
+   "tris": 1496,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     8.91,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    8.91,
+    7.2
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 11.0
+  },
+  "st_boot_house": {
+   "name": "Button Boot House",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "st_boot_house_Base": {
+     "mesh": "st_boot_house_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1582,
+     "verts": 3238,
+     "bbox": [
+      [
+       -3.625,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       13.57,
+       3.6
+      ]
+     ],
+     "size": [
+      7.225,
+      13.57,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      146,
+      96,
+      60
+     ],
+     "colours": [
+      "boot_brown",
+      "boot_dark",
+      "brick",
+      "door_red",
+      "door_teal",
+      "flower_pink",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "hedge",
+      "lawn",
+      "metal",
+      "path_stone",
+      "plaster",
+      "roof_plum",
+      "shingle_honey",
+      "stone_dark",
+      "stone_light",
+      "timber"
+     ]
+    },
+    "st_boot_house_stage1_lights": {
+     "mesh": "st_boot_house_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 184,
+     "verts": 336,
+     "bbox": [
+      [
+       -3.35,
+       1.906,
+       -2.532
+      ],
+      [
+       2.985,
+       11.027,
+       2.9
+      ]
+     ],
+     "size": [
+      6.335,
+      9.121,
+      5.432
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_boot_house_stage2_extras": {
+     "mesh": "st_boot_house_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 376,
+     "verts": 912,
+     "bbox": [
+      [
+       -3.35,
+       0.136,
+       -3.463
+      ],
+      [
+       3.358,
+       1.7,
+       3.39
+      ]
+     ],
+     "size": [
+      6.708,
+      1.564,
+      6.853
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      79,
+      146
+     ],
+     "colours": [
+      "book_navy",
+      "door_red",
+      "door_teal",
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "roof_plum",
+      "stone_dark",
+      "trim_white"
+     ]
+    },
+    "st_boot_house_stage3_resident": {
+     "mesh": "st_boot_house_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       0.165,
+       0.2,
+       -3.192
+      ],
+      [
+       0.929,
+       1.303,
+       -2.808
+      ]
+     ],
+     "size": [
+      0.764,
+      1.103,
+      0.384
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      58,
+      157,
+      150
+     ],
+     "colours": [
+      "book_teal",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2294,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.625,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     13.57,
+     3.6
+    ]
+   ],
+   "size": [
+    7.225,
+    13.57,
+    7.2
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 15.0
+  },
+  "st_wishing_well": {
+   "name": "Wishing Well Green",
+   "family": "Green",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "st_wishing_well_Base": {
+     "mesh": "st_wishing_well_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1530,
+     "verts": 3404,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.613
+      ],
+      [
+       3.6,
+       13.29,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      13.29,
+      7.213
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      108,
+      192,
+      74
+     ],
+     "colours": [
+      "bean_green",
+      "boot_brown",
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "gold",
+      "hedge",
+      "lawn",
+      "leaf_dark",
+      "metal",
+      "path_stone",
+      "porch_wood",
+      "roof_plum",
+      "stone_dark",
+      "stone_light",
+      "timber",
+      "water"
+     ]
+    },
+    "st_wishing_well_stage1_lights": {
+     "mesh": "st_wishing_well_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 124,
+     "verts": 268,
+     "bbox": [
+      [
+       -1.36,
+       1.28,
+       -3.26
+      ],
+      [
+       1.36,
+       8.588,
+       2.655
+      ]
+     ],
+     "size": [
+      2.72,
+      7.308,
+      5.915
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_wishing_well_stage2_extras": {
+     "mesh": "st_wishing_well_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 328,
+     "verts": 876,
+     "bbox": [
+      [
+       -3.3,
+       0.128,
+       -3.1
+      ],
+      [
+       3.3,
+       0.848,
+       1.623
+      ]
+     ],
+     "size": [
+      6.6,
+      0.72,
+      4.723
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "mush_cream",
+      "mush_red",
+      "stone_dark"
+     ]
+    },
+    "st_wishing_well_stage3_resident": {
+     "mesh": "st_wishing_well_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 326,
+     "bbox": [
+      [
+       1.327,
+       0.2,
+       -2.314
+      ],
+      [
+       1.913,
+       1.211,
+       -1.804
+      ]
+     ],
+     "size": [
+      0.586,
+      1.011,
+      0.509
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "flower_lilac",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2134,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.613
+    ],
+    [
+     3.6,
+     13.29,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    13.29,
+    7.213
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 15.0
+  },
+  "st_cuckoo_clock_shop": {
+   "name": "Cuckoo Clock Shop",
+   "family": "Shop",
+   "rarity": "Mythic",
+   "signature": "mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "st_cuckoo_clock_shop_Base": {
+     "mesh": "st_cuckoo_clock_shop_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2228,
+     "verts": 4722,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       17.55,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      17.55,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      146,
+      96,
+      60
+     ],
+     "colours": [
+      "boot_brown",
+      "boot_dark",
+      "door_teal",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "lawn",
+      "maple",
+      "metal",
+      "mush_cream",
+      "path_stone",
+      "plaster",
+      "porch_wood",
+      "roof_plum",
+      "shutter_green",
+      "stone_dark",
+      "stone_light",
+      "timber"
+     ]
+    },
+    "st_cuckoo_clock_shop_stage1_lights": {
+     "mesh": "st_cuckoo_clock_shop_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 324,
+     "verts": 648,
+     "bbox": [
+      [
+       -2.86,
+       1.43,
+       -3.21
+      ],
+      [
+       2.86,
+       17.65,
+       1.307
+      ]
+     ],
+     "size": [
+      5.72,
+      16.22,
+      4.517
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_cuckoo_clock_shop_stage2_extras": {
+     "mesh": "st_cuckoo_clock_shop_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 360,
+     "verts": 900,
+     "bbox": [
+      [
+       -3.581,
+       0.18,
+       -3.26
+      ],
+      [
+       3.57,
+       4.29,
+       3.682
+      ]
+     ],
+     "size": [
+      7.151,
+      4.11,
+      6.942
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      142,
+      52
+     ],
+     "colours": [
+      "bean_dark",
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "metal",
+      "porch_wood",
+      "stone_dark",
+      "wood_dark"
+     ]
+    },
+    "st_cuckoo_clock_shop_stage3_resident": {
+     "mesh": "st_cuckoo_clock_shop_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       0.715,
+       0.2,
+       -3.092
+      ],
+      [
+       1.479,
+       1.303,
+       -2.708
+      ]
+     ],
+     "size": [
+      0.764,
+      1.103,
+      0.384
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "roof_plum",
+      "skin"
+     ]
+    }
+   },
+   "tris": 3064,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.65,
+     3.682
+    ]
+   ],
+   "size": [
+    7.2,
+    17.65,
+    7.282
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 19.0
+  },
+  "st_hedge_maze": {
+   "name": "Hedge Maze Garden",
+   "family": "Green",
+   "rarity": "Mythic",
+   "signature": "mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "st_hedge_maze_Base": {
+     "mesh": "st_hedge_maze_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1726,
+     "verts": 3940,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       17.14,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      17.14,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      108,
+      192,
+      74
+     ],
+     "colours": [
+      "bean_green",
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "gold",
+      "hedge",
+      "lawn",
+      "leaf_dark",
+      "metal",
+      "path_stone",
+      "stone_dark",
+      "stone_light",
+      "wood_dark"
+     ]
+    },
+    "st_hedge_maze_stage1_lights": {
+     "mesh": "st_hedge_maze_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 148,
+     "verts": 384,
+     "bbox": [
+      [
+       -2.166,
+       0.6,
+       -3.155
+      ],
+      [
+       2.166,
+       16.85,
+       2.161
+      ]
+     ],
+     "size": [
+      4.333,
+      16.25,
+      5.316
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_hedge_maze_stage2_extras": {
+     "mesh": "st_hedge_maze_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 192,
+     "verts": 504,
+     "bbox": [
+      [
+       -2.884,
+       0.17,
+       -2.933
+      ],
+      [
+       3.075,
+       1.28,
+       2.819
+      ]
+     ],
+     "size": [
+      5.959,
+      1.11,
+      5.752
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "colours": [
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "metal",
+      "porch_wood"
+     ]
+    },
+    "st_hedge_maze_stage3_resident": {
+     "mesh": "st_hedge_maze_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       -3.012,
+       0.2,
+       -0.576
+      ],
+      [
+       -2.311,
+       1.211,
+       -0.224
+      ]
+     ],
+     "size": [
+      0.701,
+      1.011,
+      0.352
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      201,
+      81,
+      74
+     ],
+     "colours": [
+      "book_red",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2218,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.14,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    17.14,
+    7.2
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 19.0
+  },
+  "st_beanstalk_house": {
+   "name": "Beanstalk Sky House",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "st_beanstalk_house_Base": {
+     "mesh": "st_beanstalk_house_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2798,
+     "verts": 6744,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       25.78,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      25.78,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      142,
+      52
+     ],
+     "colours": [
+      "bean_dark",
+      "bean_green",
+      "boot_brown",
+      "brick",
+      "cloud",
+      "door_teal",
+      "flower_pink",
+      "flower_yellow",
+      "glass_dark",
+      "glass_light",
+      "gold",
+      "hedge",
+      "lawn",
+      "metal",
+      "mush_red",
+      "path_stone",
+      "plaster",
+      "stone_dark",
+      "stone_light",
+      "timber"
+     ]
+    },
+    "st_beanstalk_house_stage1_lights": {
+     "mesh": "st_beanstalk_house_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 292,
+     "verts": 688,
+     "bbox": [
+      [
+       -1.89,
+       1.33,
+       -2.71
+      ],
+      [
+       2.01,
+       25.85,
+       1.347
+      ]
+     ],
+     "size": [
+      3.9,
+      24.52,
+      4.057
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_beanstalk_house_stage2_extras": {
+     "mesh": "st_beanstalk_house_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 448,
+     "verts": 1008,
+     "bbox": [
+      [
+       -3.4,
+       0.18,
+       -3.54
+      ],
+      [
+       3.4,
+       0.86,
+       2.85
+      ]
+     ],
+     "size": [
+      6.8,
+      0.68,
+      6.39
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      142,
+      52
+     ],
+     "colours": [
+      "bean_dark",
+      "flower_lilac",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "maple",
+      "stone_dark",
+      "teapot_blue",
+      "trim_white"
+     ]
+    },
+    "st_beanstalk_house_stage3_resident": {
+     "mesh": "st_beanstalk_house_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       0.975,
+       0.2,
+       -2.193
+      ],
+      [
+       1.703,
+       1.303,
+       -1.758
+      ]
+     ],
+     "size": [
+      0.728,
+      1.103,
+      0.435
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "mush_red",
+      "skin"
+     ]
+    }
+   },
+   "tris": 3690,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     25.85,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    25.85,
+    7.2
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 27.0
+  },
+  "st_starlight_library": {
+   "name": "Starlight Library",
+   "family": "Shop",
+   "rarity": "Celestial",
+   "signature": "celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "st_starlight_library_Base": {
+     "mesh": "st_starlight_library_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2564,
+     "verts": 5126,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       21.1,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      21.1,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      142,
+      52
+     ],
+     "colours": [
+      "bean_dark",
+      "book_navy",
+      "book_red",
+      "book_teal",
+      "door_navy",
+      "glass_dark",
+      "gold",
+      "gold_dark",
+      "lawn",
+      "metal",
+      "pages",
+      "path_stone",
+      "plaster",
+      "porch_wood",
+      "roof_blue",
+      "roof_plum",
+      "stone_light",
+      "timber",
+      "trim_white"
+     ]
+    },
+    "st_starlight_library_stage1_lights": {
+     "mesh": "st_starlight_library_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 588,
+     "verts": 1180,
+     "bbox": [
+      [
+       -2.882,
+       0.635,
+       -3.26
+      ],
+      [
+       2.854,
+       21.18,
+       2.088
+      ]
+     ],
+     "size": [
+      5.735,
+      20.545,
+      5.348
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "st_starlight_library_stage2_extras": {
+     "mesh": "st_starlight_library_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 244,
+     "verts": 588,
+     "bbox": [
+      [
+       -3.358,
+       0.136,
+       -3.4
+      ],
+      [
+       3.358,
+       1.12,
+       3.34
+      ]
+     ],
+     "size": [
+      6.716,
+      0.984,
+      6.74
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      79,
+      146
+     ],
+     "colours": [
+      "book_navy",
+      "book_red",
+      "flower_lilac",
+      "flower_pink",
+      "gold_dark",
+      "hedge",
+      "leaf_dark",
+      "metal",
+      "porch_wood",
+      "stone_dark"
+     ]
+    },
+    "st_starlight_library_stage3_resident": {
+     "mesh": "st_starlight_library_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 340,
+     "bbox": [
+      [
+       0.965,
+       0.2,
+       -3.242
+      ],
+      [
+       1.729,
+       1.303,
+       -2.858
+      ]
+     ],
+     "size": [
+      0.764,
+      1.103,
+      0.384
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      63,
+      79,
+      146
+     ],
+     "colours": [
+      "book_navy",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 3548,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     21.18,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    21.18,
+    7.2
+   ],
+   "theme": "storybook",
+   "catalogMaxHeight": 27.0
+  }
+ },
+ "copy": "art/export/storybook_v1/rbxmesh/*.mesh + art/export/storybook_v1/hac_storybook_palette.png -> <Studio content>/HAC/storybook_v1/ (one flat folder)",
+ "signatures": "st_cuckoo_clock_shop / st_hedge_maze = generic 'mythic', st_beanstalk_house / st_starlight_library = generic 'celestial': no Anim parts on purpose (Signature.luau plays the whole-model rise only when a model has no Anim parts); no signature_motion.json",
+ "paletteNote": "columns 0-38 = the Suburban kit palette unchanged, 39+ = storybook colours appended by hac_storybook_v1.py",
+ "order": [
+  "st_toadstool_cottage",
+  "st_teapot_tearoom",
+  "st_boot_house",
+  "st_wishing_well",
+  "st_cuckoo_clock_shop",
+  "st_hedge_maze",
+  "st_beanstalk_house",
+  "st_starlight_library"
+ ],
+ "missing": []
+}

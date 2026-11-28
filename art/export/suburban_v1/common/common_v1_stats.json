@@ -1,0 +1,74 @@
+{
+ "sb_porch_bungalow": {
+  "tris": 1226,
+  "budget": 1300,
+  "parts": 4,
+  "height": 4.95,
+  "maxHeight": 8.0,
+  "footprint": [
+   7.2,
+   7.2
+  ],
+  "ok": true,
+  "objects": {
+   "sb_porch_bungalow_Base": 868,
+   "sb_porch_bungalow_stage1_lights": 102,
+   "sb_porch_bungalow_stage2_extras": 140,
+   "sb_porch_bungalow_stage3_resident": 116
+  }
+ },
+ "sb_cape_cottage": {
+  "tris": 1256,
+  "budget": 1300,
+  "parts": 4,
+  "height": 6.09,
+  "maxHeight": 8.0,
+  "footprint": [
+   7.2,
+   7.36
+  ],
+  "ok": true,
+  "objects": {
+   "sb_cape_cottage_Base": 894,
+   "sb_cape_cottage_stage1_lights": 82,
+   "sb_cape_cottage_stage2_extras": 164,
+   "sb_cape_cottage_stage3_resident": 116
+  }
+ },
+ "sb_maple_ranch": {
+  "tris": 1148,
+  "budget": 1300,
+  "parts": 4,
+  "height": 4.29,
+  "maxHeight": 8.0,
+  "footprint": [
+   7.3,
+   7.3
+  ],
+  "ok": true,
+  "objects": {
+   "sb_maple_ranch_Base": 740,
+   "sb_maple_ranch_stage1_lights": 92,
+   "sb_maple_ranch_stage2_extras": 200,
+   "sb_maple_ranch_stage3_resident": 116
+  }
+ },
+ "sb_twin_gable": {
+  "tris": 1278,
+  "budget": 1300,
+  "parts": 4,
+  "height": 5.7,
+  "maxHeight": 8.0,
+  "footprint": [
+   7.2,
+   7.2
+  ],
+  "ok": true,
+  "objects": {
+   "sb_twin_gable_Base": 830,
+   "sb_twin_gable_stage1_lights": 132,
+   "sb_twin_gable_stage2_extras": 200,
+   "sb_twin_gable_stage3_resident": 116
+  }
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "contemporary": {
+  "total": 2668,
+  "shell": 556,
+  "Snug": 348,
+  "Crack": 414,
+  "Peek": 450,
+  "Ready": 604,
+  "ShellTop": 280,
+  "ShellBottom": 276,
+  "Shard1": 20,
+  "Shard2": 12,
+  "Shard3": 12,
+  "CrackGlow": 252,
+  "Snug_size": [
+   2.6,
+   3.4,
+   2.6
+  ],
+  "Ready_size": [
+   2.799,
+   3.544,
+   3.0
+  ]
+ },
+ "cyberpunk": {
+  "total": 2844,
+  "shell": 630,
+  "Snug": 372,
+  "Crack": 442,
+  "Peek": 494,
+  "Ready": 630,
+  "ShellTop": 306,
+  "ShellBottom": 324,
+  "Shard1": 12,
+  "Shard2": 12,
+  "Shard3": 12,
+  "CrackGlow": 240,
+  "Snug_size": [
+   3.0,
+   4.4,
+   2.6
+  ],
+  "Ready_size": [
+   3.128,
+   4.47,
+   2.6
+  ]
+ },
+ "victorian": {
+  "total": 2926,
+  "shell": 646,
+  "Snug": 378,
+  "Crack": 430,
+  "Peek": 508,
+  "Ready": 672,
+  "ShellTop": 356,
+  "ShellBottom": 290,
+  "Shard1": 20,
+  "Shard2": 12,
+  "Shard3": 20,
+  "CrackGlow": 240,
+  "Snug_size": [
+   2.8,
+   4.4,
+   2.6
+  ],
+  "Ready_size": [
+   2.737,
+   4.47,
+   2.6
+  ]
+ },
+ "artdeco": {
+  "total": 3212,
+  "shell": 672,
+  "Snug": 366,
+  "Crack": 462,
+  "Peek": 602,
+  "Ready": 776,
+  "ShellTop": 390,
+  "ShellBottom": 282,
+  "Shard1": 12,
+  "Shard2": 12,
+  "Shard3": 12,
+  "CrackGlow": 298,
+  "Snug_size": [
+   2.6,
+   4.8,
+   2.6
+  ],
+  "Ready_size": [
+   2.869,
+   4.869,
+   2.6
+  ]
+ },
+ "medieval": {
+  "total": 3368,
+  "shell": 704,
+  "Snug": 488,
+  "Crack": 534,
+  "Peek": 624,
+  "Ready": 742,
+  "ShellTop": 316,
+  "ShellBottom": 388,
+  "Shard1": 12,
+  "Shard2": 12,
+  "Shard3": 12,
+  "CrackGlow": 240,
+  "Snug_size": [
+   2.6,
+   5.0,
+   2.6
+  ],
+  "Ready_size": [
+   2.73,
+   5.068,
+   2.6
+  ]
+ },
+ "japanese": {
+  "total": 3908,
+  "shell": 842,
+  "Snug": 512,
+  "Crack": 570,
+  "Peek": 716,
+  "Ready": 888,
+  "ShellTop": 494,
+  "ShellBottom": 348,
+  "Shard1": 20,
+  "Shard2": 20,
+  "Shard3": 26,
+  "CrackGlow": 314,
+  "Snug_size": [
+   2.8,
+   4.4,
+   2.8
+  ],
+  "Ready_size": [
+   3.051,
+   4.47,
+   2.8
+  ]
+ },
+ "industrial": {
+  "total": 3674,
+  "shell": 798,
+  "Snug": 534,
+  "Crack": 580,
+  "Peek": 670,
+  "Ready": 808,
+  "ShellTop": 370,
+  "ShellBottom": 428,
+  "Shard1": 20,
+  "Shard2": 12,
+  "Shard3": 12,
+  "CrackGlow": 240,
+  "Snug_size": [
+   3.0,
+   4.6,
+   2.6
+  ],
+  "Ready_size": [
+   3.111,
+   4.652,
+   2.6
+  ]
+ }
+}

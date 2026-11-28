@@ -1,0 +1,788 @@
+{
+ "fps": 30,
+ "pivot": "egg object origin = bottom centre of the egg (sits at cradle z=0.40)",
+ "axis_note": "Blender rotation about +Y by a == Roblox rotation about +Z by -a (CFrame.Angles(0,0,math.rad(-a))). Blender scale (sx,sy,sz) -> Roblox (sx,sz,sy). Blender loc z -> Roblox Y.",
+ "interpolation": "Bezier, auto-clamped handles (eases in/out at every key; tween each segment with Sine/InOut)",
+ "egg_idle": {
+  "action": "egg_idle",
+  "frames": [
+   1,
+   61
+  ],
+  "duration_s": 2.0,
+  "loop": true,
+  "keys": [
+   {
+    "frame": 1,
+    "time_s": 0.0,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      0.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -0.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "frame": 16,
+    "time_s": 0.5,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      4.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -4.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "frame": 31,
+    "time_s": 1.0,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      0.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -0.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "frame": 46,
+    "time_s": 1.5,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      -4.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      4.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "frame": 61,
+    "time_s": 2.0,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      0.0,
+      0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -0.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   }
+  ]
+ },
+ "egg_hatch": {
+  "action": "egg_hatch",
+  "frames": [
+   1,
+   76
+  ],
+  "duration_s": 2.5,
+  "loop": false,
+  "keys": [
+   {
+    "frame": 1,
+    "time_s": 0.0,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      0.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -0.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 9,
+    "time_s": 0.2667,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      3.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -3.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 17,
+    "time_s": 0.5333,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      -3.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      3.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 24,
+    "time_s": 0.7667,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      5.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -5.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 31,
+    "time_s": 1.0,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      -5.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      5.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 37,
+    "time_s": 1.2,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      8.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -8.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 43,
+    "time_s": 1.4,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      -8.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      8.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 48,
+    "time_s": 1.5667,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      11.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -11.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 53,
+    "time_s": 1.7333,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      -11.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      11.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 57,
+    "time_s": 1.8667,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      14.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -14.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 58,
+    "time_s": 1.9,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      7.0,
+      0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -7.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   {
+    "frame": 61,
+    "time_s": 2.0,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      -14.0,
+      0
+     ],
+     "scale": [
+      1.075,
+      1.075,
+      0.9
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      14.0
+     ],
+     "scale": [
+      1.075,
+      0.9,
+      1.075
+     ]
+    }
+   },
+   {
+    "frame": 64,
+    "time_s": 2.1,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.0
+     ],
+     "rot_deg_xyz": [
+      0,
+      0.0,
+      0
+     ],
+     "scale": [
+      1.15,
+      1.15,
+      0.8
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.0,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      -0.0
+     ],
+     "scale": [
+      1.15,
+      0.8,
+      1.15
+     ]
+    }
+   },
+   {
+    "frame": 70,
+    "time_s": 2.3,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.6
+     ],
+     "rot_deg_xyz": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1.3,
+      1.3,
+      1.35
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.6,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      1.3,
+      1.35,
+      1.3
+     ]
+    }
+   },
+   {
+    "frame": 76,
+    "time_s": 2.5,
+    "blender": {
+     "loc": [
+      0,
+      0,
+      0.9
+     ],
+     "rot_deg_xyz": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "roblox": {
+     "offset_studs": [
+      0,
+      0.9,
+      0
+     ],
+     "angles_deg_xyz": [
+      0,
+      0,
+      0
+     ],
+     "scale": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  ]
+ }
+}

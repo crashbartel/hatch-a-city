@@ -1,0 +1,376 @@
+{
+ "format": "hac-addon-m14-build/1",
+ "generator": "art/blender/hac_contemporary_m14d.py + art/blender/hac_suburban_kit.py (read-only) (Blender 5.2.2 LTS)",
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks are built at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0), same shapes, proportions and triangle counts; all numbers below are the x2 values",
+  "Legendary": "Orb: UV sphere 6 x 4 (36 tris), radius 0.36 (0.72 wide), centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at the roof (base buried 0.30) to a point in the orb centre, dark metal; 1.20 tall above the roof point; 44 tris (D5 ceiling 48)",
+  "Mythic": "Ringed orb: the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60, so 1.20 wide; 0.088 thick) round the orb centre tilted 20 degrees about X toward the front, dark metal; 1.60 tall; 80 tris",
+  "exceptions": {}
+ },
+ "exceptions": {
+  "ct_skygarden_tower": {
+   "Mark": "the Skygarden mark (full Mythic, 1.6) stands on M14_MarkBracket beside the crown, at its back-right silhouette corner, seat 16.85, so it is seen against the sky (director's ruling, contract 5e ruling 3)",
+   "Pennant": "joint (5e ruling 10): the pennant's sleeve turns round the new static pole M14_PennantPole (axis Roblox x -0.2, z 2.535, radius 0.064, y 17.15..18.45); the pole is left out of the clearance measure, clearance_min is measured against everything else"
+  }
+ },
+ "buildings": {
+  "ct_terrace_tower": {
+   "name": "Terrace Tower",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 1954,
+   "ceiling_detail": 280,
+   "v1_bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.38,
+     3.6
+    ]
+   ],
+   "obj": "obj/ct_terrace_tower_m14.obj",
+   "fbx": "fbx/ct_terrace_tower_m14.fbx",
+   "objects": {
+    "ct_terrace_tower_m14_Detail": {
+     "piece": "Detail",
+     "group": "Base",
+     "kind": "detail",
+     "colours": [
+      "bronze",
+      "garden_dark",
+      "roof_garden",
+      "wood_soffit"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_terrace_tower_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "place": {
+      "bl": [
+       2.425,
+       -0.55,
+       12.9
+      ],
+      "roofY": 12.9,
+      "rule": "blade wall top, front end (the core crown is the top and is flat: a mark there would rise above the building's top)",
+      "scale": 2.0
+     },
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ct_infinity_residence": {
+   "name": "Infinity Residence",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 1434,
+   "ceiling_detail": 480,
+   "v1_bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     12.95,
+     3.6
+    ]
+   ],
+   "obj": "obj/ct_infinity_residence_m14.obj",
+   "fbx": "fbx/ct_infinity_residence_m14.fbx",
+   "objects": {
+    "ct_infinity_residence_m14_Detail": {
+     "piece": "Detail",
+     "group": "Base",
+     "kind": "detail",
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "garden_dark",
+      "rail_glass",
+      "roof_garden",
+      "steel",
+      "wood_soffit"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_infinity_residence_m14_LoungeLight": {
+     "piece": "LoungeLight",
+     "group": "stage1_lights",
+     "kind": "detail",
+     "colours": [
+      "lit_amber"
+     ],
+     "emissive": true,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_infinity_residence_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "place": {
+      "bl": [
+       0.5,
+       -0.12,
+       10.93
+      ],
+      "roofY": 10.93,
+      "rule": "top slab, front-right corner (the chimney blade is the top; the sky lounge roof would put the mark above it)",
+      "scale": 2.0
+     },
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ct_atrium_lofts": {
+   "name": "Atrium Gallery Lofts",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 1750,
+   "ceiling_detail": 360,
+   "v1_bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.0,
+     3.6
+    ]
+   ],
+   "obj": "obj/ct_atrium_lofts_m14.obj",
+   "fbx": "fbx/ct_atrium_lofts_m14.fbx",
+   "objects": {
+    "ct_atrium_lofts_m14_Detail": {
+     "piece": "Detail",
+     "group": "Base",
+     "kind": "detail",
+     "colours": [
+      "bronze",
+      "concrete_white",
+      "garden_dark",
+      "glass_deep",
+      "rail_glass",
+      "roof_garden"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_atrium_lofts_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "place": {
+      "bl": [
+       -2.95,
+       0.585,
+       12.25
+      ],
+      "roofY": 12.25,
+      "rule": "front roof parapet, left corner (x2 mark: the lantern slab 13.15 + 1.2 would pass the 14.0 top; the lantern mast is the top)",
+      "scale": 2.0
+     },
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "ct_skygarden_tower": {
+   "name": "Skygarden Tower",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 2208,
+   "ceiling_detail": 520,
+   "v1_bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     18.45,
+     3.6
+    ]
+   ],
+   "obj": "obj/ct_skygarden_tower_m14.obj",
+   "fbx": "fbx/ct_skygarden_tower_m14.fbx",
+   "objects": {
+    "ct_skygarden_tower_m14_Detail": {
+     "piece": "Detail",
+     "group": "Base",
+     "kind": "detail",
+     "colours": [
+      "concrete_white",
+      "garden_dark",
+      "hedge",
+      "roof_garden"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_skygarden_tower_m14_MarkBracket": {
+     "piece": "MarkBracket",
+     "group": "Base",
+     "kind": "mark",
+     "bracket": true,
+     "colours": [
+      "concrete_white"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_skygarden_tower_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "place": {
+      "bl": [
+       1.92,
+       -2.45,
+       16.85
+      ],
+      "roofY": 16.85,
+      "rule": "on M14_MarkBracket beside the crown's back-right corner (camera-left silhouette from the line-up camera), seat 16.85 = top 18.45 - 1.6 (round 2c, director's option e)",
+      "scale": 2.0
+     },
+     "colours": [
+      "flower_yellow",
+      "metal"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_skygarden_tower_m14_PennantPole": {
+     "piece": "PennantPole",
+     "group": "Base",
+     "kind": "detail",
+     "colours": [
+      "steel"
+     ],
+     "emissive": false,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "ct_skygarden_tower_m14_Pennant": {
+     "piece": "Pennant",
+     "group": "Motion",
+     "kind": "motion",
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "type": "flutter",
+      "A": 25.0,
+      "period": 6.2
+     },
+     "joint": {
+      "axis": [
+       -0.2,
+       2.535
+      ],
+      "radius": 0.07,
+      "y": [
+       17.14,
+       18.46
+      ]
+     },
+     "colours": [
+      "door_red",
+      "metal"
+     ],
+     "emissive": false,
+     "pivot": [
+      -0.2,
+      18.215,
+      2.535
+     ],
+     "clearance_min": 0.0942,
+     "swept_bbox": [
+      [
+       -0.553,
+       17.99,
+       2.444
+      ],
+      [
+       0.153,
+       18.44,
+       3.434
+      ]
+     ],
+     "reach": 0.9
+    }
+   }
+  }
+ }
+}

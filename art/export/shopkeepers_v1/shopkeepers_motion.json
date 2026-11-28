@@ -1,0 +1,1925 @@
+{
+ "version": 1,
+ "format": "hac-shopkeepers-motion/1",
+ "source": "art/blender/hac_shopkeepers_v1.blend (generator art/blender/hac_shopkeepers_v1.py)",
+ "fps": 100,
+ "units": "studs",
+ "axes": "Roblox: +X right, +Y up, -Z front; model space of Assets.Shopkeepers.<vendor> (origin = ground between the feet)",
+ "pose": "local = CFrame.new(pivot + pos) * CFrame.Angles(rad(rx), rad(ry), rad(rz)) * CFrame.new(-pivot); world[piece] = (world[parent] or modelCFrame) * local; part.CFrame = world[piece] (parts rest at the model origin)",
+ "rotation": "rotDeg = CFrame.Angles(rad(x), rad(y), rad(z)), each channel interpolated separately",
+ "scale": "always 1 (kept for the hatch-motion key shape)",
+ "ease": "easing of the segment that starts at this key (Signature.luau / HatchSequence names)",
+ "vendors": {
+  "standard": {
+   "order": [
+    "Body",
+    "Head",
+    "ArmR",
+    "ArmL"
+   ],
+   "pieces": {
+    "Body": {
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "parent": null
+    },
+    "Head": {
+     "pivot": [
+      0.0,
+      3.05,
+      0.0
+     ],
+     "parent": "Body"
+    },
+    "ArmR": {
+     "pivot": [
+      0.78,
+      2.9,
+      0.0
+     ],
+     "parent": "Body"
+    },
+    "ArmL": {
+     "pivot": [
+      -0.78,
+      2.9,
+      0.0
+     ],
+     "parent": "Body"
+    }
+   },
+   "clips": {
+    "idle": {
+     "duration": 6.0,
+     "loop": true,
+     "tracks": {
+      "Body": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.5,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0.8,
+         0,
+         1.5
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 4.5,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0.8,
+         0,
+         -1.5
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "Head": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.0,
+        "pos": [
+         0,
+         0.03,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.6,
+        "pos": [
+         0,
+         0.02,
+         0
+        ],
+        "rotDeg": [
+         2,
+         0,
+         -6
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.6,
+        "pos": [
+         0,
+         0.02,
+         0
+        ],
+        "rotDeg": [
+         2,
+         0,
+         -6
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 4.4,
+        "pos": [
+         0,
+         0.03,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmR": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.2,
+        "pos": [
+         0,
+         0.02,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         4
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "quad_out"
+       },
+       {
+        "t": 2.55,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         128
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.8,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         108
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.05,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         130
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.3,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         108
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.55,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         126
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_in"
+       },
+       {
+        "t": 3.9,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -4,
+         0,
+         50
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_out"
+       },
+       {
+        "t": 4.3,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmL": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.5,
+        "pos": [
+         0,
+         0.02,
+         0
+        ],
+        "rotDeg": [
+         2,
+         0,
+         -2
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 4.5,
+        "pos": [
+         0,
+         0.02,
+         0
+        ],
+        "rotDeg": [
+         -2,
+         0,
+         -2
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ]
+     }
+    },
+    "greet": {
+     "duration": 1.2,
+     "loop": false,
+     "tracks": {
+      "Body": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.12,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -3,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0,
+         0.15,
+         0
+        ],
+        "rotDeg": [
+         2,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "quad_in"
+       },
+       {
+        "t": 0.48,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.6,
+        "pos": [
+         0,
+         0.04,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "quad_in"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "Head": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         5,
+         0,
+         -8
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.9,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         3,
+         0,
+         -9
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmR": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.22,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         150
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.38,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         122
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.54,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         152
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         122
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.86,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -10,
+         0,
+         148
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmL": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         4,
+         0,
+         -3
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.9,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         4,
+         0,
+         -3
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "premium": {
+   "order": [
+    "Body",
+    "Head",
+    "ArmR",
+    "ArmL"
+   ],
+   "pieces": {
+    "Body": {
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "parent": null
+    },
+    "Head": {
+     "pivot": [
+      0.0,
+      3.05,
+      0.0
+     ],
+     "parent": "Body"
+    },
+    "ArmR": {
+     "pivot": [
+      0.78,
+      2.9,
+      0.0
+     ],
+     "parent": "Body"
+    },
+    "ArmL": {
+     "pivot": [
+      -0.78,
+      2.9,
+      0.0
+     ],
+     "parent": "Body"
+    }
+   },
+   "clips": {
+    "idle": {
+     "duration": 6.0,
+     "loop": true,
+     "tracks": {
+      "Body": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.5,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0.6,
+         0,
+         1
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 4.5,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0.6,
+         0,
+         -1
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "Head": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0.03,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.3,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.8,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -6,
+         0,
+         3
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.6,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -6,
+         0,
+         3
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 4.2,
+        "pos": [
+         0,
+         0.03,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmR": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.6,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         38,
+         0,
+         16
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         40,
+         0,
+         20
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.5,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         38,
+         0,
+         16
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 4.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmL": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.5,
+        "pos": [
+         0,
+         0.02,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 4.5,
+        "pos": [
+         0,
+         0.02,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 6.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ]
+     }
+    },
+    "greet": {
+     "duration": 1.2,
+     "loop": false,
+     "tracks": {
+      "Body": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -8,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -8,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.05,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "Head": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -8,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.75,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         -8,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.1,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmR": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         52,
+         0,
+         -22
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         52,
+         0,
+         -22
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.05,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ],
+      "ArmL": [
+       {
+        "t": 0.0,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         8,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         8,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.05,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "rotDeg": [
+         0,
+         0,
+         0
+        ],
+        "scale": [
+         1,
+         1,
+         1
+        ],
+        "ease": "sine_inout"
+       }
+      ]
+     }
+    }
+   }
+  }
+ }
+}

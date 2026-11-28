@@ -1,0 +1,548 @@
+{
+ "stats": {
+  "cradle": {
+   "cradle": {
+    "tris": 236,
+    "verts": 132,
+    "min": [
+     -2.067,
+     -2.067,
+     0.0
+    ],
+    "max": [
+     2.067,
+     2.067,
+     1.391
+    ],
+    "size_studs": [
+     4.13,
+     4.13,
+     1.39
+    ],
+    "materials": [
+     "straw_dark",
+     "straw",
+     "straw_light"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 9.207
+   }
+  },
+  "egg": {
+   "egg_Crack": {
+    "tris": 192,
+    "verts": 110,
+    "min": [
+     -1.062,
+     -1.062,
+     0.0
+    ],
+    "max": [
+     1.062,
+     1.095,
+     3.0
+    ],
+    "size_studs": [
+     2.12,
+     2.16,
+     3.0
+    ],
+    "materials": [
+     "egg_shell",
+     "egg_spot",
+     "egg_crack"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 6.368
+   },
+   "egg_Peek": {
+    "tris": 248,
+    "verts": 152,
+    "min": [
+     -1.062,
+     -1.062,
+     0.0
+    ],
+    "max": [
+     1.062,
+     1.102,
+     3.0
+    ],
+    "size_studs": [
+     2.12,
+     2.16,
+     3.0
+    ],
+    "materials": [
+     "egg_shell",
+     "egg_spot",
+     "egg_crack"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 6.411
+   },
+   "egg_Peek_rooftip": {
+    "tris": 50,
+    "verts": 29,
+    "min": [
+     -0.467,
+     -0.467,
+     2.55
+    ],
+    "max": [
+     0.467,
+     0.467,
+     3.6
+    ],
+    "size_studs": [
+     0.93,
+     0.93,
+     1.05
+    ],
+    "materials": [
+     "roof_tip_tint"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.317
+   },
+   "egg_Ready": {
+    "tris": 312,
+    "verts": 200,
+    "min": [
+     -1.38,
+     -1.062,
+     0.0
+    ],
+    "max": [
+     1.013,
+     1.182,
+     2.971
+    ],
+    "size_studs": [
+     2.39,
+     2.24,
+     2.97
+    ],
+    "materials": [
+     "egg_shell",
+     "egg_spot",
+     "egg_crack"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 6.608
+   },
+   "egg_Ready_rooftip": {
+    "tris": 50,
+    "verts": 29,
+    "min": [
+     -0.817,
+     -0.467,
+     2.46
+    ],
+    "max": [
+     0.107,
+     0.467,
+     3.565
+    ],
+    "size_studs": [
+     0.92,
+     0.93,
+     1.1
+    ],
+    "materials": [
+     "roof_tip_tint"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.317
+   },
+   "egg_Snug": {
+    "tris": 144,
+    "verts": 74,
+    "min": [
+     -1.062,
+     -1.062,
+     0.0
+    ],
+    "max": [
+     1.062,
+     1.062,
+     3.0
+    ],
+    "size_studs": [
+     2.12,
+     2.12,
+     3.0
+    ],
+    "materials": [
+     "egg_shell",
+     "egg_spot"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 6.32
+   }
+  },
+  "cozy_cottage": {
+   "cozy_cottage": {
+    "tris": 600,
+    "verts": 358,
+    "min": [
+     -2.75,
+     -2.95,
+     0.0
+    ],
+    "max": [
+     2.75,
+     3.4,
+     6.09
+    ],
+    "size_studs": [
+     5.5,
+     6.35,
+     6.09
+    ],
+    "materials": [
+     "stone",
+     "wall_cream",
+     "roof_red",
+     "trim_white",
+     "wood",
+     "flower_yellow",
+     "window_dark"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 116.904
+   },
+   "cozy_cottage_stage1_lights": {
+    "tris": 88,
+    "verts": 56,
+    "min": [
+     -2.395,
+     -2.695,
+     1.52
+    ],
+    "max": [
+     2.395,
+     2.695,
+     4.63
+    ],
+    "size_studs": [
+     4.79,
+     5.39,
+     3.11
+    ],
+    "materials": [
+     "window_lit"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.192
+   },
+   "cozy_cottage_stage2_flowers": {
+    "tris": 468,
+    "verts": 284,
+    "min": [
+     -1.95,
+     -0.675,
+     1.17
+    ],
+    "max": [
+     2.725,
+     3.36,
+     2.896
+    ],
+    "size_studs": [
+     4.67,
+     4.03,
+     1.73
+    ],
+    "materials": [
+     "terracotta",
+     "leaf",
+     "flower_pink",
+     "flower_yellow",
+     "awning_blue",
+     "trim_white",
+     "metal_dark"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.852
+   },
+   "cozy_cottage_stage3_resident": {
+    "tris": 224,
+    "verts": 132,
+    "min": [
+     1.155,
+     2.697,
+     1.0
+    ],
+    "max": [
+     1.933,
+     3.115,
+     2.119
+    ],
+    "size_studs": [
+     0.78,
+     0.42,
+     1.12
+    ],
+    "materials": [
+     "wood_dark",
+     "shirt_blue",
+     "skin",
+     "hair_brown",
+     "eye_black"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.093
+   }
+  },
+  "oak_tree": {
+   "oak_tree": {
+    "tris": 480,
+    "verts": 258,
+    "min": [
+     -2.734,
+     -2.395,
+     0.0
+    ],
+    "max": [
+     2.634,
+     2.233,
+     6.713
+    ],
+    "size_studs": [
+     5.37,
+     4.63,
+     6.71
+    ],
+    "materials": [
+     "wood",
+     "leaf",
+     "leaf_light",
+     "leaf_dark"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 56.118
+   },
+   "oak_tree_stage1_lights": {
+    "tris": 222,
+    "verts": 133,
+    "min": [
+     -0.803,
+     -0.055,
+     0.0
+    ],
+    "max": [
+     2.578,
+     2.052,
+     5.334
+    ],
+    "size_studs": [
+     3.38,
+     2.11,
+     5.33
+    ],
+    "materials": [
+     "window_lit",
+     "metal_dark"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.187
+   },
+   "oak_tree_stage2_flowers": {
+    "tris": 296,
+    "verts": 184,
+    "min": [
+     -2.093,
+     -2.012,
+     0.0
+    ],
+    "max": [
+     2.093,
+     2.122,
+     0.59
+    ],
+    "size_studs": [
+     4.19,
+     4.13,
+     0.59
+    ],
+    "materials": [
+     "leaf",
+     "flower_pink",
+     "flower_yellow",
+     "trim_white",
+     "leaf_dark"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.378
+   },
+   "oak_tree_stage3_resident": {
+    "tris": 290,
+    "verts": 165,
+    "min": [
+     -0.153,
+     -0.245,
+     6.03
+    ],
+    "max": [
+     1.029,
+     1.43,
+     7.27
+    ],
+    "size_studs": [
+     1.18,
+     1.67,
+     1.24
+    ],
+    "materials": [
+     "bird_blue",
+     "beak_orange",
+     "eye_black"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.414
+   }
+  },
+  "corner_bakery": {
+   "corner_bakery": {
+    "tris": 728,
+    "verts": 442,
+    "min": [
+     -3.05,
+     -3.05,
+     0.0
+    ],
+    "max": [
+     3.05,
+     3.05,
+     7.6
+    ],
+    "size_studs": [
+     6.1,
+     6.1,
+     7.6
+    ],
+    "materials": [
+     "stone",
+     "bakery_peach",
+     "trim_white",
+     "bakery_upper",
+     "roof_choc",
+     "wood_dark",
+     "flower_yellow",
+     "window_dark",
+     "bread_tan"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 162.561
+   },
+   "corner_bakery_stage1_lights": {
+    "tris": 84,
+    "verts": 56,
+    "min": [
+     -2.895,
+     -2.495,
+     1.02
+    ],
+    "max": [
+     2.895,
+     2.495,
+     4.93
+    ],
+    "size_studs": [
+     5.79,
+     4.99,
+     3.91
+    ],
+    "materials": [
+     "window_lit"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.513
+   },
+   "corner_bakery_stage2_flowers": {
+    "tris": 360,
+    "verts": 224,
+    "min": [
+     -2.94,
+     2.28,
+     0.0
+    ],
+    "max": [
+     2.69,
+     3.21,
+     3.096
+    ],
+    "size_studs": [
+     5.63,
+     0.93,
+     3.1
+    ],
+    "materials": [
+     "awning_pink",
+     "trim_white",
+     "metal_dark",
+     "terracotta",
+     "leaf",
+     "flower_pink",
+     "flower_yellow"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.791
+   },
+   "corner_bakery_stage3_resident": {
+    "tris": 280,
+    "verts": 164,
+    "min": [
+     -1.202,
+     2.761,
+     0.0
+    ],
+    "max": [
+     -0.011,
+     3.349,
+     2.099
+    ],
+    "size_studs": [
+     1.19,
+     0.59,
+     2.1
+    ],
+    "materials": [
+     "wood_dark",
+     "trim_white",
+     "skin",
+     "eye_black"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 0.394
+   }
+  },
+  "calibration": {
+   "calib_cube_4stud": {
+    "tris": 12,
+    "verts": 8,
+    "min": [
+     -2.0,
+     -2.0,
+     0.0
+    ],
+    "max": [
+     2.0,
+     2.0,
+     4.0
+    ],
+    "size_studs": [
+     4.0,
+     4.0,
+     4.0
+    ],
+    "materials": [
+     "calib_grey"
+    ],
+    "boundary_edges": 0,
+    "signed_volume": 64.0
+   }
+  }
+ }
+}

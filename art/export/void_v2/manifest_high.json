@@ -1,0 +1,1512 @@
+{
+ "format": "hac-void-v2-high/1",
+ "theme": "void",
+ "part": "void_v2 part 2 (B74): Mythic + Celestial",
+ "generator": "art/blender/hac_void_v2_high.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/void_v2/",
+ "texture": "rbxasset://HAC/void_v2/hac_void_v2_high_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "vd_glow_teal",
+   "hex": "#56E6D2",
+   "column": 39,
+   "emissive": true
+  },
+  {
+   "name": "vd_glow_violet",
+   "hex": "#B77CFF",
+   "column": 40,
+   "emissive": true
+  },
+  {
+   "name": "vd_stone",
+   "hex": "#BDB6CC",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "vd_stone_dark",
+   "hex": "#8A84A6",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "vd_wall",
+   "hex": "#5E58B8",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "vd_wall_dark",
+   "hex": "#433E92",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "vd_violet",
+   "hex": "#7B4BC4",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "vd_violet_dark",
+   "hex": "#553290",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "vd_roof",
+   "hex": "#263372",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "vd_roof_light",
+   "hex": "#3A4C98",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "vd_roof_dark",
+   "hex": "#1B2453",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "vd_gold",
+   "hex": "#F2C14E",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "vd_brass",
+   "hex": "#D69B3A",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "vd_brass_dark",
+   "hex": "#8F6024",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "vd_iron",
+   "hex": "#3B3F55",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "vd_cream",
+   "hex": "#EFE3CF",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "vd_door",
+   "hex": "#B5703F",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "vd_leaf",
+   "hex": "#4C8F6A",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "vd_leaf_night",
+   "hex": "#2F5E57",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "vd_glass",
+   "hex": "#A8C4E6",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "vd_eclipse",
+   "hex": "#151633",
+   "column": 59,
+   "emissive": false
+  },
+  {
+   "name": "vd_star_pale",
+   "hex": "#FFE9A8",
+   "column": 60,
+   "emissive": false
+  },
+  {
+   "name": "vd_plant_teal",
+   "hex": "#3FB7A6",
+   "column": 61,
+   "emissive": false
+  },
+  {
+   "name": "vd_plant_violet",
+   "hex": "#9A5CD6",
+   "column": 62,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "void_orrery_tower": {
+   "name": "Orrery Tower",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "void_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "void_orrery_tower_Base": {
+     "mesh": "void_orrery_tower_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2358,
+     "verts": 4718,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       18.19,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      18.19,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      88,
+      118
+     ],
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vd_brass",
+      "vd_brass_dark",
+      "vd_cream",
+      "vd_door",
+      "vd_gold",
+      "vd_iron",
+      "vd_plant_teal",
+      "vd_roof",
+      "vd_roof_dark",
+      "vd_roof_light",
+      "vd_star_pale",
+      "vd_stone",
+      "vd_stone_dark",
+      "vd_violet",
+      "vd_wall",
+      "vd_wall_dark"
+     ]
+    },
+    "void_orrery_tower_stage1_lights": {
+     "mesh": "void_orrery_tower_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 380,
+     "verts": 810,
+     "bbox": [
+      [
+       -2.71,
+       1.2,
+       -2.21
+      ],
+      [
+       3.375,
+       16.38,
+       1.38
+      ]
+     ],
+     "size": [
+      6.085,
+      15.18,
+      3.59
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "void_orrery_tower_stage1_lights_violet": {
+     "mesh": "void_orrery_tower_stage1_lights_violet.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 20,
+     "verts": 60,
+     "bbox": [
+      [
+       0.413,
+       15.732,
+       -0.928
+      ],
+      [
+       1.057,
+       16.452,
+       -0.316
+      ]
+     ],
+     "size": [
+      0.644,
+      0.72,
+      0.612
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      183,
+      124,
+      255
+     ],
+     "colours": [
+      "vd_glow_violet"
+     ]
+    },
+    "void_orrery_tower_stage2_extras": {
+     "mesh": "void_orrery_tower_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 204,
+     "verts": 542,
+     "bbox": [
+      [
+       -3.3,
+       0.133,
+       -3.311
+      ],
+      [
+       2.891,
+       1.638,
+       -1.0
+      ]
+     ],
+     "size": [
+      6.191,
+      1.505,
+      2.311
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "vd_brass",
+      "vd_gold",
+      "vd_iron",
+      "vd_leaf",
+      "vd_plant_violet",
+      "vd_star_pale",
+      "vd_stone_dark"
+     ]
+    },
+    "void_orrery_tower_stage3_resident": {
+     "mesh": "void_orrery_tower_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       -0.285,
+       0.2,
+       -1.502
+      ],
+      [
+       0.435,
+       1.316,
+       -0.998
+      ]
+     ],
+     "size": [
+      0.721,
+      1.116,
+      0.504
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vd_brass",
+      "vd_violet"
+     ]
+    }
+   },
+   "tris": 3114,
+   "parts": 5,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     18.19,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    18.19,
+    7.2
+   ],
+   "subset": "void_v2_high",
+   "signatureNote": "Ordinary one-template building: Base / stage1_lights / stage2_extras / stage3_resident, NO Anim parts. The Mythic / Celestial reveal (HatchTierMythic / HatchTierCelestial) and the placement moment (Signature.luau) need nothing else from the art: the theme-signature path reads the CollisionBox (crown = its top centre) and sweeps every part under stage1_lights bottom to top. 'void_mythic' / 'void_celestial' follow the <theme>_<rarity> convention but are NOT in SignatureData.themes / tools/signature_to_luau.py THEME_SIGS yet (code work): until then Signature.entryFor falls back to the generic rise + signature_mythic / signature_celestial."
+  },
+  "void_nebula_conservatory": {
+   "name": "Nebula Conservatory",
+   "family": "Green",
+   "rarity": "Mythic",
+   "signature": "void_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "void_nebula_conservatory_Base": {
+     "mesh": "void_nebula_conservatory_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2378,
+     "verts": 4690,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.603
+      ],
+      [
+       3.6,
+       17.3,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      17.3,
+      7.203
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      141,
+      199,
+      101
+     ],
+     "colours": [
+      "lawn",
+      "vd_brass",
+      "vd_brass_dark",
+      "vd_glass",
+      "vd_gold",
+      "vd_leaf_night",
+      "vd_plant_teal",
+      "vd_plant_violet",
+      "vd_stone",
+      "vd_stone_dark",
+      "vd_violet"
+     ]
+    },
+    "void_nebula_conservatory_stage1_lights": {
+     "mesh": "void_nebula_conservatory_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -0.38,
+       0.86,
+       -3.233
+      ],
+      [
+       0.38,
+       2.25,
+       -3.203
+      ]
+     ],
+     "size": [
+      0.76,
+      1.39,
+      0.03
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "void_nebula_conservatory_stage1_lights_teal": {
+     "mesh": "void_nebula_conservatory_stage1_lights_teal.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 148,
+     "verts": 312,
+     "bbox": [
+      [
+       -2.753,
+       0.95,
+       -3.193
+      ],
+      [
+       3.092,
+       11.0,
+       3.103
+      ]
+     ],
+     "size": [
+      5.845,
+      10.05,
+      6.296
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      86,
+      230,
+      210
+     ],
+     "colours": [
+      "vd_glow_teal"
+     ]
+    },
+    "void_nebula_conservatory_stage1_lights_violet": {
+     "mesh": "void_nebula_conservatory_stage1_lights_violet.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 200,
+     "verts": 464,
+     "bbox": [
+      [
+       -3.072,
+       1.28,
+       -2.845
+      ],
+      [
+       2.809,
+       9.98,
+       3.159
+      ]
+     ],
+     "size": [
+      5.881,
+      8.7,
+      6.003
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      183,
+      124,
+      255
+     ],
+     "colours": [
+      "vd_glow_violet"
+     ]
+    },
+    "void_nebula_conservatory_stage2_extras": {
+     "mesh": "void_nebula_conservatory_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 260,
+     "verts": 636,
+     "bbox": [
+      [
+       -3.43,
+       0.18,
+       -3.534
+      ],
+      [
+       3.43,
+       1.9,
+       2.729
+      ]
+     ],
+     "size": [
+      6.86,
+      1.72,
+      6.263
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      61,
+      125,
+      57
+     ],
+     "colours": [
+      "leaf_dark",
+      "vd_brass",
+      "vd_leaf",
+      "vd_plant_teal",
+      "vd_plant_violet",
+      "vd_star_pale",
+      "vd_stone",
+      "vd_stone_dark"
+     ]
+    },
+    "void_nebula_conservatory_stage3_resident": {
+     "mesh": "void_nebula_conservatory_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       -2.485,
+       0.2,
+       -3.552
+      ],
+      [
+       -1.765,
+       1.316,
+       -3.048
+      ]
+     ],
+     "size": [
+      0.721,
+      1.116,
+      0.504
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vd_plant_teal",
+      "vd_violet"
+     ]
+    }
+   },
+   "tris": 3150,
+   "parts": 6,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.603
+    ],
+    [
+     3.6,
+     17.3,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    17.3,
+    7.203
+   ],
+   "subset": "void_v2_high",
+   "signatureNote": "Ordinary one-template building: Base / stage1_lights / stage2_extras / stage3_resident, NO Anim parts. The Mythic / Celestial reveal (HatchTierMythic / HatchTierCelestial) and the placement moment (Signature.luau) need nothing else from the art: the theme-signature path reads the CollisionBox (crown = its top centre) and sweeps every part under stage1_lights bottom to top. 'void_mythic' / 'void_celestial' follow the <theme>_<rarity> convention but are NOT in SignatureData.themes / tools/signature_to_luau.py THEME_SIGS yet (code work): until then Signature.entryFor falls back to the generic rise + signature_mythic / signature_celestial."
+  },
+  "void_eclipse_observatory": {
+   "name": "Eclipse Observatory",
+   "family": "Green",
+   "rarity": "Celestial",
+   "signature": "void_celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "void_eclipse_observatory_Base": {
+     "mesh": "void_eclipse_observatory_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2702,
+     "verts": 5172,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       23.042,
+       3.689
+      ]
+     ],
+     "size": [
+      7.2,
+      23.042,
+      7.289
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      88,
+      118
+     ],
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vd_brass",
+      "vd_brass_dark",
+      "vd_cream",
+      "vd_door",
+      "vd_eclipse",
+      "vd_gold",
+      "vd_iron",
+      "vd_leaf_night",
+      "vd_roof",
+      "vd_roof_dark",
+      "vd_stone",
+      "vd_stone_dark",
+      "vd_violet",
+      "vd_violet_dark",
+      "vd_wall"
+     ]
+    },
+    "void_eclipse_observatory_stage1_lights": {
+     "mesh": "void_eclipse_observatory_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 524,
+     "verts": 968,
+     "bbox": [
+      [
+       -3.0,
+       1.58,
+       -3.41
+      ],
+      [
+       3.0,
+       22.588,
+       1.398
+      ]
+     ],
+     "size": [
+      6.0,
+      21.008,
+      4.808
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "void_eclipse_observatory_stage1_lights_teal": {
+     "mesh": "void_eclipse_observatory_stage1_lights_teal.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 40,
+     "verts": 120,
+     "bbox": [
+      [
+       -1.175,
+       0.61,
+       -3.339
+      ],
+      [
+       1.175,
+       0.89,
+       -3.101
+      ]
+     ],
+     "size": [
+      2.35,
+      0.28,
+      0.238
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      86,
+      230,
+      210
+     ],
+     "colours": [
+      "vd_glow_teal"
+     ]
+    },
+    "void_eclipse_observatory_stage1_lights_violet": {
+     "mesh": "void_eclipse_observatory_stage1_lights_violet.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 40,
+     "verts": 120,
+     "bbox": [
+      [
+       -3.175,
+       0.61,
+       2.831
+      ],
+      [
+       3.175,
+       0.89,
+       3.069
+      ]
+     ],
+     "size": [
+      6.35,
+      0.28,
+      0.238
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      183,
+      124,
+      255
+     ],
+     "colours": [
+      "vd_glow_violet"
+     ]
+    },
+    "void_eclipse_observatory_stage2_extras": {
+     "mesh": "void_eclipse_observatory_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 140,
+     "verts": 360,
+     "bbox": [
+      [
+       -3.45,
+       0.18,
+       -3.5
+      ],
+      [
+       2.55,
+       0.68,
+       -0.75
+      ]
+     ],
+     "size": [
+      6.0,
+      0.5,
+      2.75
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      47,
+      94,
+      87
+     ],
+     "colours": [
+      "vd_leaf_night",
+      "vd_plant_teal",
+      "vd_plant_violet",
+      "vd_star_pale",
+      "vd_stone",
+      "vd_stone_dark"
+     ]
+    },
+    "void_eclipse_observatory_stage3_resident": {
+     "mesh": "void_eclipse_observatory_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       -1.235,
+       0.2,
+       -2.952
+      ],
+      [
+       -0.515,
+       1.316,
+       -2.448
+      ]
+     ],
+     "size": [
+      0.721,
+      1.116,
+      0.504
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vd_gold",
+      "vd_wall"
+     ]
+    }
+   },
+   "tris": 3598,
+   "parts": 6,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     23.042,
+     3.689
+    ]
+   ],
+   "size": [
+    7.2,
+    23.042,
+    7.289
+   ],
+   "subset": "void_v2_high",
+   "signatureNote": "Ordinary one-template building: Base / stage1_lights / stage2_extras / stage3_resident, NO Anim parts. The Mythic / Celestial reveal (HatchTierMythic / HatchTierCelestial) and the placement moment (Signature.luau) need nothing else from the art: the theme-signature path reads the CollisionBox (crown = its top centre) and sweeps every part under stage1_lights bottom to top. 'void_mythic' / 'void_celestial' follow the <theme>_<rarity> convention but are NOT in SignatureData.themes / tools/signature_to_luau.py THEME_SIGS yet (code work): until then Signature.entryFor falls back to the generic rise + signature_mythic / signature_celestial."
+  },
+  "void_constellation_palace": {
+   "name": "Constellation Palace",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "void_celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "void_constellation_palace_Base": {
+     "mesh": "void_constellation_palace_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2710,
+     "verts": 5444,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       25.73,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      25.73,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      88,
+      118
+     ],
+     "colours": [
+      "glass_dark",
+      "lawn",
+      "path_stone",
+      "vd_cream",
+      "vd_door",
+      "vd_gold",
+      "vd_iron",
+      "vd_roof",
+      "vd_roof_dark",
+      "vd_stone",
+      "vd_stone_dark",
+      "vd_violet",
+      "vd_wall"
+     ]
+    },
+    "void_constellation_palace_stage1_lights": {
+     "mesh": "void_constellation_palace_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 788,
+     "verts": 1650,
+     "bbox": [
+      [
+       -3.355,
+       1.3,
+       -3.36
+      ],
+      [
+       3.355,
+       25.2,
+       2.655
+      ]
+     ],
+     "size": [
+      6.71,
+      23.9,
+      6.015
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "void_constellation_palace_stage1_lights_violet": {
+     "mesh": "void_constellation_palace_stage1_lights_violet.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 60,
+     "verts": 180,
+     "bbox": [
+      [
+       -1.647,
+       10.901,
+       -1.584
+      ],
+      [
+       1.563,
+       21.508,
+       1.842
+      ]
+     ],
+     "size": [
+      3.209,
+      10.607,
+      3.426
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      183,
+      124,
+      255
+     ],
+     "colours": [
+      "vd_glow_violet"
+     ]
+    },
+    "void_constellation_palace_stage2_extras": {
+     "mesh": "void_constellation_palace_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 164,
+     "verts": 324,
+     "bbox": [
+      [
+       -3.4,
+       0.2,
+       -3.4
+      ],
+      [
+       3.4,
+       1.6,
+       -1.68
+      ]
+     ],
+     "size": [
+      6.8,
+      1.4,
+      1.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      61,
+      125,
+      57
+     ],
+     "colours": [
+      "leaf_dark",
+      "vd_gold",
+      "vd_leaf",
+      "vd_leaf_night",
+      "vd_stone"
+     ]
+    },
+    "void_constellation_palace_stage3_resident": {
+     "mesh": "void_constellation_palace_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 300,
+     "bbox": [
+      [
+       1.265,
+       0.2,
+       -2.752
+      ],
+      [
+       1.985,
+       1.316,
+       -2.248
+      ]
+     ],
+     "size": [
+      0.721,
+      1.116,
+      0.504
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "skin",
+      "vd_gold",
+      "vd_violet"
+     ]
+    }
+   },
+   "tris": 3874,
+   "parts": 5,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     25.73,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    25.73,
+    7.2
+   ],
+   "subset": "void_v2_high",
+   "signatureNote": "Ordinary one-template building: Base / stage1_lights / stage2_extras / stage3_resident, NO Anim parts. The Mythic / Celestial reveal (HatchTierMythic / HatchTierCelestial) and the placement moment (Signature.luau) need nothing else from the art: the theme-signature path reads the CollisionBox (crown = its top centre) and sweeps every part under stage1_lights bottom to top. 'void_mythic' / 'void_celestial' follow the <theme>_<rarity> convention but are NOT in SignatureData.themes / tools/signature_to_luau.py THEME_SIGS yet (code work): until then Signature.entryFor falls back to the generic rise + signature_mythic / signature_celestial."
+  }
+ },
+ "set": "void_v2",
+ "copy": "art/export/void_v2/rbxmesh/void_{orrery_tower,nebula_conservatory,eclipse_observatory,constellation_palace}_*.mesh + art/export/void_v2/hac_void_v2_high_palette.png into <Studio content>/HAC/void_v2/ (one flat folder, shared with B73's files)",
+ "order": [
+  "void_orrery_tower",
+  "void_nebula_conservatory",
+  "void_eclipse_observatory",
+  "void_constellation_palace"
+ ],
+ "heightBands": {
+  "Mythic": [
+   17.0,
+   18.5
+  ],
+  "Celestial": [
+   21.0,
+   26.0
+  ]
+ }
+}

@@ -1,0 +1,2121 @@
+{
+ "format": "hac-seaside-v1/1",
+ "theme": "seaside",
+ "part": "seaside",
+ "generator": "art/blender/hac_seaside_v1.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/seaside_v1/",
+ "texture": "rbxasset://HAC/seaside_v1/hac_seaside_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "sand",
+   "hex": "#F3DFAE",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "sand_dark",
+   "hex": "#DDC48E",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "sea",
+   "hex": "#5CC6CF",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "sea_deep",
+   "hex": "#3A9DB5",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "aqua",
+   "hex": "#7ED8D0",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "coral",
+   "hex": "#F4755E",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "coral_dark",
+   "hex": "#D9574A",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "plank",
+   "hex": "#CDA57A",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "plank_grey",
+   "hex": "#B3A592",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "navy",
+   "hex": "#2F4C7E",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "sky_blue",
+   "hex": "#79B9E8",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "sunny",
+   "hex": "#FFD447",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "shell_pink",
+   "hex": "#F6BDB8",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "shell_cream",
+   "hex": "#FCEBD6",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "rock",
+   "hex": "#9496A3",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "rock_dark",
+   "hex": "#707384",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "dune_grass",
+   "hex": "#9CC45C",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "kite_red",
+   "hex": "#E9505E",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "kite_purple",
+   "hex": "#9C7CE3",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "rope",
+   "hex": "#DDBE8E",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "gold",
+   "hex": "#F2B43A",
+   "column": 59,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "ss_beach_hut": {
+   "name": "Striped Beach Hut",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "ss_beach_hut_Base": {
+     "mesh": "ss_beach_hut_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1166,
+     "verts": 2302,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.7,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.7,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "coral_dark",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "metal",
+      "navy",
+      "plank",
+      "plank_grey",
+      "sand",
+      "sunny",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_beach_hut_stage1_lights": {
+     "mesh": "ss_beach_hut_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 64,
+     "verts": 120,
+     "bbox": [
+      [
+       -0.423,
+       2.88,
+       -0.49
+      ],
+      [
+       1.65,
+       6.264,
+       1.795
+      ]
+     ],
+     "size": [
+      2.073,
+      3.384,
+      2.285
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_beach_hut_stage2_extras": {
+     "mesh": "ss_beach_hut_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 186,
+     "verts": 440,
+     "bbox": [
+      [
+       -3.39,
+       0.189,
+       -3.287
+      ],
+      [
+       3.55,
+       2.36,
+       2.978
+      ]
+     ],
+     "size": [
+      6.94,
+      2.171,
+      6.265
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "dune_grass",
+      "hedge",
+      "kite_red",
+      "sand_dark",
+      "sunny",
+      "trim_white"
+     ]
+    },
+    "ss_beach_hut_stage3_resident": {
+     "mesh": "ss_beach_hut_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       0.105,
+       1.6,
+       -1.498
+      ],
+      [
+       0.895,
+       2.74,
+       -1.102
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      244,
+      117,
+      94
+     ],
+     "colours": [
+      "coral",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1568,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.7,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.7,
+    7.2
+   ],
+   "subset": "seaside"
+  },
+  "ss_shell_shop": {
+   "name": "Seashell Shop",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "ss_shell_shop_Base": {
+     "mesh": "ss_shell_shop_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1124,
+     "verts": 2154,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.53,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.53,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "glass_dark",
+      "metal",
+      "plank",
+      "sand",
+      "shell_cream",
+      "shell_pink",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_shell_shop_stage1_lights": {
+     "mesh": "ss_shell_shop_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 80,
+     "verts": 144,
+     "bbox": [
+      [
+       -0.972,
+       1.7,
+       -3.03
+      ],
+      [
+       0.972,
+       4.772,
+       -0.608
+      ]
+     ],
+     "size": [
+      1.943,
+      3.072,
+      2.422
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_shell_shop_stage2_extras": {
+     "mesh": "ss_shell_shop_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 200,
+     "verts": 552,
+     "bbox": [
+      [
+       -3.34,
+       0.2,
+       -3.25
+      ],
+      [
+       3.398,
+       0.84,
+       3.178
+      ]
+     ],
+     "size": [
+      6.738,
+      0.64,
+      6.428
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "dune_grass",
+      "hedge",
+      "plank",
+      "shell_cream",
+      "shell_pink"
+     ]
+    },
+    "ss_shell_shop_stage3_resident": {
+     "mesh": "ss_shell_shop_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 164,
+     "verts": 348,
+     "bbox": [
+      [
+       0.015,
+       0.2,
+       -2.142
+      ],
+      [
+       0.779,
+       1.303,
+       -1.758
+      ]
+     ],
+     "size": [
+      0.764,
+      1.103,
+      0.384
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "trim_white"
+     ]
+    }
+   },
+   "tris": 1568,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.53,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.53,
+    7.2
+   ],
+   "subset": "seaside"
+  },
+  "ss_boathouse": {
+   "name": "Blue Boathouse",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "ss_boathouse_Base": {
+     "mesh": "ss_boathouse_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1826,
+     "verts": 3586,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       13.6,
+       3.63
+      ]
+     ],
+     "size": [
+      7.2,
+      13.6,
+      7.23
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      244,
+      117,
+      94
+     ],
+     "colours": [
+      "coral",
+      "coral_dark",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "metal",
+      "navy",
+      "plank",
+      "plank_grey",
+      "rope",
+      "sand",
+      "sea",
+      "sea_deep",
+      "sky_blue",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_boathouse_stage1_lights": {
+     "mesh": "ss_boathouse_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 96,
+     "verts": 192,
+     "bbox": [
+      [
+       -2.9,
+       1.955,
+       -0.79
+      ],
+      [
+       3.02,
+       8.72,
+       2.145
+      ]
+     ],
+     "size": [
+      5.92,
+      6.765,
+      2.935
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_boathouse_stage2_extras": {
+     "mesh": "ss_boathouse_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 236,
+     "verts": 540,
+     "bbox": [
+      [
+       -3.084,
+       0.01,
+       -3.253
+      ],
+      [
+       3.41,
+       2.75,
+       -0.522
+      ]
+     ],
+     "size": [
+      6.494,
+      2.74,
+      2.731
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      244,
+      117,
+      94
+     ],
+     "colours": [
+      "coral",
+      "plank",
+      "porch_wood",
+      "rope",
+      "sunny",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_boathouse_stage3_resident": {
+     "mesh": "ss_boathouse_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 176,
+     "verts": 348,
+     "bbox": [
+      [
+       0.555,
+       0.95,
+       -1.81
+      ],
+      [
+       1.345,
+       2.103,
+       -1.29
+      ]
+     ],
+     "size": [
+      0.79,
+      1.153,
+      0.521
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "navy",
+      "skin",
+      "sunny"
+     ]
+    }
+   },
+   "tris": 2334,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     13.6,
+     3.63
+    ]
+   ],
+   "size": [
+    7.2,
+    13.6,
+    7.23
+   ],
+   "subset": "seaside"
+  },
+  "ss_tide_pool_park": {
+   "name": "Tide Pool Park",
+   "family": "Green",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "ss_tide_pool_park_Base": {
+     "mesh": "ss_tide_pool_park_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1768,
+     "verts": 3946,
+     "bbox": [
+      [
+       -3.657,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       12.6,
+       3.6
+      ]
+     ],
+     "size": [
+      7.257,
+      12.6,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "dune_grass",
+      "glass_dark",
+      "gold",
+      "hedge",
+      "leaf_dark",
+      "metal",
+      "plank",
+      "plank_grey",
+      "porch_wood",
+      "rock",
+      "rock_dark",
+      "sand",
+      "sand_dark",
+      "sea",
+      "sea_deep",
+      "sunny",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_tide_pool_park_stage1_lights": {
+     "mesh": "ss_tide_pool_park_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 36,
+     "verts": 72,
+     "bbox": [
+      [
+       0.35,
+       8.28,
+       0.95
+      ],
+      [
+       2.61,
+       9.145,
+       2.71
+      ]
+     ],
+     "size": [
+      2.26,
+      0.865,
+      1.76
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_tide_pool_park_stage2_extras": {
+     "mesh": "ss_tide_pool_park_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 250,
+     "verts": 522,
+     "bbox": [
+      [
+       -1.409,
+       0.2,
+       -3.146
+      ],
+      [
+       3.22,
+       2.56,
+       1.15
+      ]
+     ],
+     "size": [
+      4.629,
+      2.36,
+      4.296
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "eye",
+      "kite_red",
+      "sunny",
+      "trim_white"
+     ]
+    },
+    "ss_tide_pool_park_stage3_resident": {
+     "mesh": "ss_tide_pool_park_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 176,
+     "verts": 354,
+     "bbox": [
+      [
+       0.865,
+       7.5,
+       0.448
+      ],
+      [
+       1.629,
+       8.616,
+       0.952
+      ]
+     ],
+     "size": [
+      0.764,
+      1.116,
+      0.504
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      244,
+      117,
+      94
+     ],
+     "colours": [
+      "coral",
+      "eye",
+      "metal",
+      "skin",
+      "trim_white"
+     ]
+    }
+   },
+   "tris": 2230,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.657,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     12.6,
+     3.6
+    ]
+   ],
+   "size": [
+    7.257,
+    12.6,
+    7.2
+   ],
+   "subset": "seaside"
+  },
+  "ss_carousel_pier": {
+   "name": "Carousel Pier",
+   "family": "Shop",
+   "rarity": "Mythic",
+   "signature": "mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "ss_carousel_pier_Base": {
+     "mesh": "ss_carousel_pier_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2238,
+     "verts": 4404,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       17.23,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      17.23,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "gold",
+      "kite_purple",
+      "metal",
+      "plank",
+      "plank_grey",
+      "sea",
+      "shell_cream",
+      "sunny",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_carousel_pier_stage1_lights": {
+     "mesh": "ss_carousel_pier_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 356,
+     "verts": 708,
+     "bbox": [
+      [
+       -3.135,
+       2.53,
+       -2.885
+      ],
+      [
+       3.135,
+       13.88,
+       3.385
+      ]
+     ],
+     "size": [
+      6.27,
+      11.35,
+      6.27
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_carousel_pier_stage2_extras": {
+     "mesh": "ss_carousel_pier_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 180,
+     "verts": 420,
+     "bbox": [
+      [
+       -3.45,
+       0.9,
+       -3.1
+      ],
+      [
+       3.25,
+       4.214,
+       2.6
+      ]
+     ],
+     "size": [
+      6.7,
+      3.314,
+      5.7
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "kite_red",
+      "plank",
+      "rock",
+      "sunny",
+      "trim_white"
+     ]
+    },
+    "ss_carousel_pier_stage3_resident": {
+     "mesh": "ss_carousel_pier_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 326,
+     "bbox": [
+      [
+       0.705,
+       0.9,
+       -2.198
+      ],
+      [
+       1.495,
+       2.04,
+       -1.802
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "kite_purple",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2926,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.23,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    17.23,
+    7.2
+   ],
+   "subset": "seaside",
+   "signatureNote": "generic signature: NO Anim parts on purpose. src/client/Signature.luau plays the generic whole-model rise only for a model without Anim parts (an Anim part with no data track stays at rest)."
+  },
+  "ss_kite_dunes": {
+   "name": "Kite Hill Dunes",
+   "family": "Green",
+   "rarity": "Mythic",
+   "signature": "mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "ss_kite_dunes_Base": {
+     "mesh": "ss_kite_dunes_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1762,
+     "verts": 3655,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       17.6,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      17.6,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "dune_grass",
+      "gold",
+      "hedge",
+      "kite_purple",
+      "kite_red",
+      "plank",
+      "plank_grey",
+      "rope",
+      "sand",
+      "sand_dark",
+      "sunny",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_kite_dunes_stage1_lights": {
+     "mesh": "ss_kite_dunes_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 28,
+     "verts": 48,
+     "bbox": [
+      [
+       -1.76,
+       15.02,
+       1.04
+      ],
+      [
+       -0.96,
+       15.87,
+       1.84
+      ]
+     ],
+     "size": [
+      0.8,
+      0.85,
+      0.8
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_kite_dunes_stage2_extras": {
+     "mesh": "ss_kite_dunes_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 92,
+     "verts": 180,
+     "bbox": [
+      [
+       -2.75,
+       0.2,
+       -3.082
+      ],
+      [
+       2.21,
+       0.55,
+       -1.7
+      ]
+     ],
+     "size": [
+      4.96,
+      0.35,
+      1.382
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "kite_purple",
+      "kite_red",
+      "plank",
+      "trim_white"
+     ]
+    },
+    "ss_kite_dunes_stage3_resident": {
+     "mesh": "ss_kite_dunes_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 328,
+     "bbox": [
+      [
+       0.255,
+       0.2,
+       -2.248
+      ],
+      [
+       1.045,
+       1.34,
+       -1.852
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "sunny"
+     ]
+    }
+   },
+   "tris": 2034,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.6,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    17.6,
+    7.2
+   ],
+   "subset": "seaside",
+   "signatureNote": "generic signature: NO Anim parts on purpose. src/client/Signature.luau plays the generic whole-model rise only for a model without Anim parts (an Anim part with no data track stays at rest)."
+  },
+  "ss_ferris_wheel": {
+   "name": "Sunset Ferris Wheel",
+   "family": "Shop",
+   "rarity": "Celestial",
+   "signature": "celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "ss_ferris_wheel_Base": {
+     "mesh": "ss_ferris_wheel_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2792,
+     "verts": 5556,
+     "bbox": [
+      [
+       -3.67,
+       0.0,
+       -3.6
+      ],
+      [
+       3.67,
+       20.35,
+       3.6
+      ]
+     ],
+     "size": [
+      7.34,
+      20.35,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "coral_dark",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "kite_purple",
+      "metal",
+      "plank",
+      "plank_grey",
+      "sand",
+      "shell_cream",
+      "sunny",
+      "trim_white",
+      "wood_dark"
+     ]
+    },
+    "ss_ferris_wheel_stage1_lights": {
+     "mesh": "ss_ferris_wheel_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 368,
+     "verts": 720,
+     "bbox": [
+      [
+       -3.282,
+       0.6,
+       -1.41
+      ],
+      [
+       3.282,
+       18.282,
+       1.32
+      ]
+     ],
+     "size": [
+      6.564,
+      17.682,
+      2.73
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_ferris_wheel_stage2_extras": {
+     "mesh": "ss_ferris_wheel_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 204,
+     "verts": 528,
+     "bbox": [
+      [
+       -3.295,
+       0.267,
+       -3.281
+      ],
+      [
+       3.295,
+       3.914,
+       -1.6
+      ]
+     ],
+     "size": [
+      6.59,
+      3.647,
+      1.681
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "hedge",
+      "kite_purple",
+      "kite_red",
+      "leaf_dark",
+      "plank",
+      "sunny",
+      "trim_white"
+     ]
+    },
+    "ss_ferris_wheel_stage3_resident": {
+     "mesh": "ss_ferris_wheel_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 152,
+     "verts": 324,
+     "bbox": [
+      [
+       -1.195,
+       0.32,
+       -2.298
+      ],
+      [
+       -0.405,
+       1.46,
+       -1.902
+      ]
+     ],
+     "size": [
+      0.79,
+      1.14,
+      0.397
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 3516,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.67,
+     0.0,
+     -3.6
+    ],
+    [
+     3.67,
+     20.35,
+     3.6
+    ]
+   ],
+   "size": [
+    7.34,
+    20.35,
+    7.2
+   ],
+   "subset": "seaside",
+   "signatureNote": "generic signature: NO Anim parts on purpose. src/client/Signature.luau plays the generic whole-model rise only for a model without Anim parts (an Anim part with no data track stays at rest)."
+  },
+  "ss_coral_lighthouse": {
+   "name": "Coral Star Lighthouse",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "ss_coral_lighthouse_Base": {
+     "mesh": "ss_coral_lighthouse_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1836,
+     "verts": 3689,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       24.7,
+       3.67
+      ]
+     ],
+     "size": [
+      7.2,
+      24.7,
+      7.27
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      126,
+      216,
+      208
+     ],
+     "colours": [
+      "aqua",
+      "coral",
+      "coral_dark",
+      "flower_yellow",
+      "glass_dark",
+      "gold",
+      "metal",
+      "navy",
+      "path_stone",
+      "rock",
+      "rock_dark",
+      "sand",
+      "shell_pink",
+      "stone_dark",
+      "stone_light",
+      "sunny",
+      "trim_white"
+     ]
+    },
+    "ss_coral_lighthouse_stage1_lights": {
+     "mesh": "ss_coral_lighthouse_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 124,
+     "verts": 240,
+     "bbox": [
+      [
+       -2.195,
+       1.08,
+       -2.81
+      ],
+      [
+       1.91,
+       20.5,
+       1.72
+      ]
+     ],
+     "size": [
+      4.105,
+      19.42,
+      4.53
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "ss_coral_lighthouse_stage2_extras": {
+     "mesh": "ss_coral_lighthouse_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 240,
+     "verts": 576,
+     "bbox": [
+      [
+       -3.309,
+       0.18,
+       -3.291
+      ],
+      [
+       3.42,
+       1.25,
+       0.486
+      ]
+     ],
+     "size": [
+      6.729,
+      1.07,
+      3.776
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      244,
+      117,
+      94
+     ],
+     "colours": [
+      "coral",
+      "dune_grass",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "metal",
+      "shell_pink",
+      "stone_dark",
+      "trim_white"
+     ]
+    },
+    "ss_coral_lighthouse_stage3_resident": {
+     "mesh": "ss_coral_lighthouse_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 176,
+     "verts": 348,
+     "bbox": [
+      [
+       -0.695,
+       0.2,
+       -1.76
+      ],
+      [
+       0.095,
+       1.353,
+       -1.24
+      ]
+     ],
+     "size": [
+      0.79,
+      1.153,
+      0.521
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "metal",
+      "navy",
+      "skin",
+      "trim_white"
+     ]
+    }
+   },
+   "tris": 2376,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     24.7,
+     3.67
+    ]
+   ],
+   "size": [
+    7.2,
+    24.7,
+    7.27
+   ],
+   "subset": "seaside",
+   "signatureNote": "generic signature: NO Anim parts on purpose. src/client/Signature.luau plays the generic whole-model rise only for a model without Anim parts (an Anim part with no data track stays at rest)."
+  }
+ },
+ "copy": "art/export/seaside_v1/rbxmesh/*.mesh + art/export/seaside_v1/hac_seaside_palette.png into <Studio content>/HAC/seaside_v1/ (one flat folder)",
+ "order": [
+  "ss_beach_hut",
+  "ss_shell_shop",
+  "ss_boathouse",
+  "ss_tide_pool_park",
+  "ss_carousel_pier",
+  "ss_kite_dunes",
+  "ss_ferris_wheel",
+  "ss_coral_lighthouse"
+ ],
+ "heightBands": {
+  "Rare": [
+   8.5,
+   10.0
+  ],
+  "Legendary": [
+   12.0,
+   14.5
+  ],
+  "Mythic": [
+   17.0,
+   18.5
+  ],
+  "Celestial": [
+   19.0,
+   26.0
+  ]
+ }
+}

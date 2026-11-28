@@ -1,0 +1,4120 @@
+{
+ "version": 2,
+ "schema": "hatch-motion v2 (art/export/hatch_motion_v2.json), keyed by building id",
+ "source": "art/blender/hac_modern_v1.blend (generator art/blender/hac_modern_v1.py), actions <id>.<variant>.<part>",
+ "fps": 100,
+ "units": "studs",
+ "axes": "Roblox: +X right, +Y up, -Z = the building front (Blender +Y). World turns the cloned model 180 degrees about Y at placement; tracks are in the model's own space, so apply them before that turn.",
+ "space": "relative to the building origin (bottom centre of the footprint); pos = the part pivot (= the Anim part's PivotOffset at rest)",
+ "rotation": "rotDeg = CFrame.Angles(rad(x), rad(y), rad(z)) about the part pivot, each channel interpolated separately",
+ "scale": "multiplier about the part pivot, Roblox axes (X, Y up, Z); 1 = authored size",
+ "fade": "0 = shown as authored, 1 = hidden (LocalTransparencyModifier)",
+ "ease": "easing of the segment that starts at this key",
+ "rest": "every track ends exactly at the rest pose (pos = pivot, rot 0, scale 1, fade 0) = the finished building",
+ "buildings": {
+  "md_lantern_lofts": {
+   "signature": "lofts_lightup",
+   "markerNames": [
+    "start",
+    "floor1",
+    "floor2",
+    "floor3",
+    "settle",
+    "end"
+   ],
+   "pieces": {
+    "Floor1": {
+     "pivot": [
+      0.3,
+      3.65,
+      -0.2
+     ],
+     "object": "md_lantern_lofts_anim_Floor1",
+     "mesh": "md_lantern_lofts_anim_Floor1.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Floor2": {
+     "pivot": [
+      -0.3,
+      6.8,
+      0.15
+     ],
+     "object": "md_lantern_lofts_anim_Floor2",
+     "mesh": "md_lantern_lofts_anim_Floor2.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Floor3": {
+     "pivot": [
+      0.2,
+      9.95,
+      -0.25
+     ],
+     "object": "md_lantern_lofts_anim_Floor3",
+     "mesh": "md_lantern_lofts_anim_Floor3.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Windows1": {
+     "pivot": [
+      0.3,
+      3.65,
+      -0.2
+     ],
+     "object": "md_lantern_lofts_anim_Windows1",
+     "mesh": "md_lantern_lofts_anim_Windows1.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Windows2": {
+     "pivot": [
+      -0.3,
+      6.8,
+      0.15
+     ],
+     "object": "md_lantern_lofts_anim_Windows2",
+     "mesh": "md_lantern_lofts_anim_Windows2.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Windows3": {
+     "pivot": [
+      0.2,
+      9.95,
+      -0.25
+     ],
+     "object": "md_lantern_lofts_anim_Windows3",
+     "mesh": "md_lantern_lofts_anim_Windows3.mesh",
+     "emissive": true,
+     "starStage": 1
+    }
+   },
+   "variants": {
+    "full": {
+     "duration": 2.6,
+     "markers": {
+      "start": 0.0,
+      "floor1": 0.15,
+      "floor2": 0.75,
+      "floor3": 1.35,
+      "settle": 2.4,
+      "end": 2.6
+     },
+     "tracks": {
+      "Floor1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.9,
+         0.08,
+         0.9
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.9,
+         0.08,
+         0.9
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.39,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.05,
+         1.12,
+         1.05
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.55,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.98,
+         0.95,
+         0.98
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.67,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Floor2": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.9,
+         0.08,
+         0.9
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.75,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.9,
+         0.08,
+         0.9
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.99,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.05,
+         1.12,
+         1.05
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.15,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.98,
+         0.95,
+         0.98
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.27,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Floor3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.9,
+         0.08,
+         0.9
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.35,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.9,
+         0.08,
+         0.9
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.59,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.05,
+         1.12,
+         1.05
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.75,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.98,
+         0.95,
+         0.98
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.87,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.1,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.02,
+         1.04,
+         1.02
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.4,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.94,
+         0.94,
+         0.94
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.82,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.03,
+         1.03,
+         1.03
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.95,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows2": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.3,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.94,
+         0.94,
+         0.94
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 1.42,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.03,
+         1.03,
+         1.03
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.55,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.9,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.94,
+         0.94,
+         0.94
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 2.02,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.03,
+         1.03,
+         1.03
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.15,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    },
+    "reduced": {
+     "duration": 0.45,
+     "markers": {
+      "start": 0.0,
+      "floor1": 0.0,
+      "floor2": 0.0,
+      "floor3": 0.0,
+      "settle": 0.35,
+      "end": 0.45
+     },
+     "tracks": {
+      "Floor1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Floor2": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Floor3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.3,
+         3.65,
+         -0.2
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows2": [
+       {
+        "t": 0.0,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         -0.3,
+         6.8,
+         0.15
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.2,
+         9.95,
+         -0.25
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "md_skylight_market": {
+   "signature": "market_unfold",
+   "markerNames": [
+    "start",
+    "panel1",
+    "panel2",
+    "panel3",
+    "panel4",
+    "awnings",
+    "settle",
+    "end"
+   ],
+   "pieces": {
+    "Awning1": {
+     "pivot": [
+      -1.65,
+      2.95,
+      -2.0
+     ],
+     "object": "md_skylight_market_anim_Awning1",
+     "mesh": "md_skylight_market_anim_Awning1.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Awning2": {
+     "pivot": [
+      1.65,
+      2.95,
+      -2.0
+     ],
+     "object": "md_skylight_market_anim_Awning2",
+     "mesh": "md_skylight_market_anim_Awning2.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "RoofPanel1": {
+     "pivot": [
+      3.2,
+      4.7,
+      0.3
+     ],
+     "object": "md_skylight_market_anim_RoofPanel1",
+     "mesh": "md_skylight_market_anim_RoofPanel1.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "RoofPanel2": {
+     "pivot": [
+      0.0,
+      4.7,
+      0.3
+     ],
+     "object": "md_skylight_market_anim_RoofPanel2",
+     "mesh": "md_skylight_market_anim_RoofPanel2.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "RoofPanel3": {
+     "pivot": [
+      0.0,
+      4.7,
+      0.3
+     ],
+     "object": "md_skylight_market_anim_RoofPanel3",
+     "mesh": "md_skylight_market_anim_RoofPanel3.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "RoofPanel4": {
+     "pivot": [
+      -3.2,
+      4.7,
+      0.3
+     ],
+     "object": "md_skylight_market_anim_RoofPanel4",
+     "mesh": "md_skylight_market_anim_RoofPanel4.mesh",
+     "emissive": false,
+     "starStage": null
+    }
+   },
+   "variants": {
+    "full": {
+     "duration": 2.7,
+     "markers": {
+      "start": 0.0,
+      "panel1": 0.2,
+      "panel2": 0.5,
+      "panel3": 0.8,
+      "panel4": 1.1,
+      "awnings": 1.75,
+      "settle": 2.45,
+      "end": 2.7
+     },
+     "tracks": {
+      "Awning1": [
+       {
+        "t": 0.0,
+        "pos": [
+         -1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         0.04
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.75,
+        "pos": [
+         -1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         0.04
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 2.07,
+        "pos": [
+         -1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.1
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.23,
+        "pos": [
+         -1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Awning2": [
+       {
+        "t": 0.0,
+        "pos": [
+         1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         0.04
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.97,
+        "pos": [
+         1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         0.04
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 2.29,
+        "pos": [
+         1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.1
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.45,
+        "pos": [
+         1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel1": [
+       {
+        "t": 0.0,
+        "pos": [
+         3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.2,
+        "pos": [
+         3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.58,
+        "pos": [
+         3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         -7.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.76,
+        "pos": [
+         3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         -48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.5,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         -48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.88,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         7.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.06,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.8,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.18,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         -7.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.36,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel4": [
+       {
+        "t": 0.0,
+        "pos": [
+         -3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         -48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.1,
+        "pos": [
+         -3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         -48.0
+        ],
+        "scale": [
+         0.9,
+         0.9,
+         0.9
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.48,
+        "pos": [
+         -3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         7.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.66,
+        "pos": [
+         -3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    },
+    "reduced": {
+     "duration": 0.45,
+     "markers": {
+      "start": 0.0,
+      "panel1": 0.0,
+      "panel2": 0.0,
+      "panel3": 0.0,
+      "panel4": 0.0,
+      "awnings": 0.0,
+      "settle": 0.4,
+      "end": 0.45
+     },
+     "tracks": {
+      "Awning1": [
+       {
+        "t": 0.0,
+        "pos": [
+         -1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.92,
+         0.92,
+         0.92
+        ],
+        "fade": 0.5,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.4,
+        "pos": [
+         -1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Awning2": [
+       {
+        "t": 0.0,
+        "pos": [
+         1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         1.65,
+         2.95,
+         -2.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel1": [
+       {
+        "t": 0.0,
+        "pos": [
+         3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "RoofPanel4": [
+       {
+        "t": 0.0,
+        "pos": [
+         -3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         -3.2,
+         4.7,
+         0.3
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "md_aurora_tower": {
+   "signature": "tower_rise",
+   "markerNames": [
+    "start",
+    "floor1",
+    "floor2",
+    "floor3",
+    "crown",
+    "settle",
+    "end"
+   ],
+   "pieces": {
+    "Aurora": {
+     "pivot": [
+      0.0,
+      22.7,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Aurora",
+     "mesh": "md_aurora_tower_anim_Aurora.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Crown": {
+     "pivot": [
+      0.0,
+      20.35,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Crown",
+     "mesh": "md_aurora_tower_anim_Crown.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Section1": {
+     "pivot": [
+      0.0,
+      4.15,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Section1",
+     "mesh": "md_aurora_tower_anim_Section1.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Section2": {
+     "pivot": [
+      0.0,
+      9.55,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Section2",
+     "mesh": "md_aurora_tower_anim_Section2.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Section3": {
+     "pivot": [
+      0.0,
+      14.95,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Section3",
+     "mesh": "md_aurora_tower_anim_Section3.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Windows1": {
+     "pivot": [
+      0.0,
+      4.15,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Windows1",
+     "mesh": "md_aurora_tower_anim_Windows1.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Windows2": {
+     "pivot": [
+      0.0,
+      9.55,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Windows2",
+     "mesh": "md_aurora_tower_anim_Windows2.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Windows3": {
+     "pivot": [
+      0.0,
+      14.95,
+      -0.0
+     ],
+     "object": "md_aurora_tower_anim_Windows3",
+     "mesh": "md_aurora_tower_anim_Windows3.mesh",
+     "emissive": true,
+     "starStage": 1
+    }
+   },
+   "variants": {
+    "full": {
+     "duration": 3.3,
+     "markers": {
+      "start": 0.0,
+      "floor1": 0.1,
+      "floor2": 0.65,
+      "floor3": 1.2,
+      "crown": 1.85,
+      "settle": 3.05,
+      "end": 3.3
+     },
+     "tracks": {
+      "Aurora": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         22.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -120.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 2.3,
+        "pos": [
+         0.0,
+         22.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -120.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 0.0,
+        "ease": "back_out"
+       },
+       {
+        "t": 2.75,
+        "pos": [
+         0.0,
+         22.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -10.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 3.05,
+        "pos": [
+         0.0,
+         22.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Crown": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         20.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -90.0,
+         0.0
+        ],
+        "scale": [
+         0.15,
+         0.15,
+         0.15
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.85,
+        "pos": [
+         0.0,
+         20.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -90.0,
+         0.0
+        ],
+        "scale": [
+         0.15,
+         0.15,
+         0.15
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 2.3,
+        "pos": [
+         0.0,
+         20.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         10.0,
+         0.0
+        ],
+        "scale": [
+         1.08,
+         1.08,
+         1.08
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.5,
+        "pos": [
+         0.0,
+         20.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Section1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         -1.25,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.1,
+        "pos": [
+         0.0,
+         -1.25,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.52,
+        "pos": [
+         0.0,
+         4.45,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.98,
+         1.03,
+         0.98
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Section2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.65,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.07,
+        "pos": [
+         0.0,
+         9.85,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.98,
+         1.03,
+         0.98
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.25,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Section3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.2,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.62,
+        "pos": [
+         0.0,
+         15.25,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.98,
+         1.03,
+         0.98
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.8,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.7,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.95,
+         0.95,
+         0.95
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.82,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.02,
+         1.02,
+         1.02
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.95,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.25,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.95,
+         0.95,
+         0.95
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 1.37,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.02,
+         1.02,
+         1.02
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.5,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.8,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.95,
+         0.95,
+         0.95
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 1.92,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.02,
+         1.02,
+         1.02
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.05,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    },
+    "reduced": {
+     "duration": 0.45,
+     "markers": {
+      "start": 0.0,
+      "floor1": 0.0,
+      "floor2": 0.0,
+      "floor3": 0.0,
+      "crown": 0.0,
+      "settle": 0.4,
+      "end": 0.45
+     },
+     "tracks": {
+      "Aurora": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         22.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.92,
+         0.92,
+         0.92
+        ],
+        "fade": 0.5,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.4,
+        "pos": [
+         0.0,
+         22.7,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Crown": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         20.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         20.35,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Section1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Section2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Section3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         4.15,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         9.55,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Windows3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         14.95,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "md_garden_spire": {
+   "signature": "spire_bloom",
+   "markerNames": [
+    "start",
+    "terrace1",
+    "terrace2",
+    "terrace3",
+    "terrace4",
+    "ribbon",
+    "settle",
+    "end"
+   ],
+   "pieces": {
+    "Ribbon1": {
+     "pivot": [
+      0.0,
+      1.2,
+      -0.0
+     ],
+     "object": "md_garden_spire_anim_Ribbon1",
+     "mesh": "md_garden_spire_anim_Ribbon1.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Ribbon2": {
+     "pivot": [
+      0.0,
+      8.4,
+      -0.0
+     ],
+     "object": "md_garden_spire_anim_Ribbon2",
+     "mesh": "md_garden_spire_anim_Ribbon2.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Ribbon3": {
+     "pivot": [
+      0.0,
+      15.6,
+      -0.0
+     ],
+     "object": "md_garden_spire_anim_Ribbon3",
+     "mesh": "md_garden_spire_anim_Ribbon3.mesh",
+     "emissive": true,
+     "starStage": 1
+    },
+    "Terrace1": {
+     "pivot": [
+      0.0,
+      5.0,
+      -0.0
+     ],
+     "object": "md_garden_spire_anim_Terrace1",
+     "mesh": "md_garden_spire_anim_Terrace1.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Terrace2": {
+     "pivot": [
+      0.0,
+      9.3,
+      -0.0
+     ],
+     "object": "md_garden_spire_anim_Terrace2",
+     "mesh": "md_garden_spire_anim_Terrace2.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Terrace3": {
+     "pivot": [
+      0.0,
+      13.6,
+      -0.0
+     ],
+     "object": "md_garden_spire_anim_Terrace3",
+     "mesh": "md_garden_spire_anim_Terrace3.mesh",
+     "emissive": false,
+     "starStage": null
+    },
+    "Terrace4": {
+     "pivot": [
+      0.0,
+      17.9,
+      -0.0
+     ],
+     "object": "md_garden_spire_anim_Terrace4",
+     "mesh": "md_garden_spire_anim_Terrace4.mesh",
+     "emissive": false,
+     "starStage": null
+    }
+   },
+   "variants": {
+    "full": {
+     "duration": 3.1,
+     "markers": {
+      "start": 0.0,
+      "terrace1": 0.15,
+      "terrace2": 0.55,
+      "terrace3": 0.95,
+      "terrace4": 1.35,
+      "ribbon": 1.55,
+      "settle": 2.85,
+      "end": 3.1
+     },
+     "tracks": {
+      "Ribbon1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         1.2,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.04,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.55,
+        "pos": [
+         0.0,
+         1.2,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.04,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.97,
+        "pos": [
+         0.0,
+         1.2,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.03,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.07,
+        "pos": [
+         0.0,
+         1.2,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Ribbon2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         8.4,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.04,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.93,
+        "pos": [
+         0.0,
+         8.4,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.04,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 2.35,
+        "pos": [
+         0.0,
+         8.4,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.03,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.45,
+        "pos": [
+         0.0,
+         8.4,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Ribbon3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         15.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.04,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 2.31,
+        "pos": [
+         0.0,
+         15.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         0.04,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 2.73,
+        "pos": [
+         0.0,
+         15.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.03,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.83,
+        "pos": [
+         0.0,
+         15.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         5.0,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         5.0,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 0.65,
+        "pos": [
+         0.0,
+         5.0,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         6.0,
+         0.0
+        ],
+        "scale": [
+         1.07,
+         1.07,
+         1.07
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 0.85,
+        "pos": [
+         0.0,
+         5.0,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         9.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -85.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.55,
+        "pos": [
+         0.0,
+         9.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -85.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.05,
+        "pos": [
+         0.0,
+         9.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         6.0,
+         0.0
+        ],
+        "scale": [
+         1.07,
+         1.07,
+         1.07
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.25,
+        "pos": [
+         0.0,
+         9.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         13.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -170.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.95,
+        "pos": [
+         0.0,
+         13.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -170.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.45,
+        "pos": [
+         0.0,
+         13.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         6.0,
+         0.0
+        ],
+        "scale": [
+         1.07,
+         1.07,
+         1.07
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 1.65,
+        "pos": [
+         0.0,
+         13.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace4": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         17.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -255.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 1.35,
+        "pos": [
+         0.0,
+         17.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         -255.0,
+         0.0
+        ],
+        "scale": [
+         0.3,
+         0.3,
+         0.3
+        ],
+        "fade": 0.0,
+        "ease": "quad_out"
+       },
+       {
+        "t": 1.85,
+        "pos": [
+         0.0,
+         17.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         6.0,
+         0.0
+        ],
+        "scale": [
+         1.07,
+         1.07,
+         1.07
+        ],
+        "fade": 0.0,
+        "ease": "sine_inout"
+       },
+       {
+        "t": 2.05,
+        "pos": [
+         0.0,
+         17.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    },
+    "reduced": {
+     "duration": 0.45,
+     "markers": {
+      "start": 0.0,
+      "terrace1": 0.0,
+      "terrace2": 0.0,
+      "terrace3": 0.0,
+      "terrace4": 0.0,
+      "ribbon": 0.0,
+      "settle": 0.35,
+      "end": 0.45
+     },
+     "tracks": {
+      "Ribbon1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         1.2,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         1.2,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         1.2,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Ribbon2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         8.4,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         8.4,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         8.4,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Ribbon3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         15.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "constant"
+       },
+       {
+        "t": 0.15,
+        "pos": [
+         0.0,
+         15.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 1.0,
+        "ease": "linear"
+       },
+       {
+        "t": 0.35,
+        "pos": [
+         0.0,
+         15.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace1": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         5.0,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         5.0,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace2": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         9.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         9.3,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace3": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         13.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         13.6,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ],
+      "Terrace4": [
+       {
+        "t": 0.0,
+        "pos": [
+         0.0,
+         17.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.6,
+        "ease": "linear"
+       },
+       {
+        "t": 0.3,
+        "pos": [
+         0.0,
+         17.9,
+         0.0
+        ],
+        "rotDeg": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "scale": [
+         1.0,
+         1.0,
+         1.0
+        ],
+        "fade": 0.0,
+        "ease": "constant"
+       }
+      ]
+     }
+    }
+   }
+  }
+ }
+}

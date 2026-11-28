@@ -1,0 +1,741 @@
+{
+ "format": "hac-street-v1-build/1",
+ "generator": "art/blender/hac_street_v1.py",
+ "kit": "art/blender/hac_suburban_kit.py",
+ "kitVersion": "1.2",
+ "blender": "5.2.2 LTS",
+ "palette": {
+  "file": "hac_street_palette.png",
+  "snow": "hac_street_palette_snow.png",
+  "size": [
+   512,
+   512
+  ],
+  "columns": 64,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "st_iron_dark",
+    "hex": "#1F302B",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.0078125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_iron",
+    "hex": "#2E463E",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.0234375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_cap_top",
+    "hex": "#38544A",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.0390625,
+     0.5
+    ]
+   },
+   {
+    "name": "st_sign_dark",
+    "hex": "#245A45",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.0546875,
+     0.5
+    ]
+   },
+   {
+    "name": "st_sign",
+    "hex": "#2E6F55",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.0703125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_pine_dark",
+    "hex": "#22513C",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.0859375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_pine",
+    "hex": "#2F6E50",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.1015625,
+     0.5
+    ]
+   },
+   {
+    "name": "st_pine_top",
+    "hex": "#3B7F5C",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.1171875,
+     0.5
+    ]
+   },
+   {
+    "name": "st_hedge_dark",
+    "hex": "#275C31",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.1328125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_hedge",
+    "hex": "#3B8C40",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.1484375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_hedge_top",
+    "hex": "#5AA84A",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.1640625,
+     0.5
+    ]
+   },
+   {
+    "name": "st_leaf_dark",
+    "hex": "#2E6E35",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.1796875,
+     0.5
+    ]
+   },
+   {
+    "name": "st_leaf",
+    "hex": "#4F9A45",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.1953125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_leaf_top",
+    "hex": "#6BB650",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.2109375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_bark",
+    "hex": "#7A5238",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.2265625,
+     0.5
+    ]
+   },
+   {
+    "name": "st_bark_dark",
+    "hex": "#5C3D2A",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.2421875,
+     0.5
+    ]
+   },
+   {
+    "name": "st_planter_dark",
+    "hex": "#B9A27C",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.2578125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_planter",
+    "hex": "#D9C59B",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.2734375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_rim",
+    "hex": "#EADBB8",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.2890625,
+     0.5
+    ]
+   },
+   {
+    "name": "st_rim_top",
+    "hex": "#F1E5C8",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.3046875,
+     0.5
+    ]
+   },
+   {
+    "name": "st_cream",
+    "hex": "#F1E2BF",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.3203125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_stone",
+    "hex": "#C9BFAF",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.3359375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_stone_dark",
+    "hex": "#978B7C",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.3515625,
+     0.5
+    ]
+   },
+   {
+    "name": "st_red_dark",
+    "hex": "#962F2E",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.3671875,
+     0.5
+    ]
+   },
+   {
+    "name": "st_red",
+    "hex": "#C8433F",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.3828125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_bloom_rose",
+    "hex": "#EE5A87",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.3984375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_bloom_gold",
+    "hex": "#FFC233",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.4140625,
+     0.5
+    ]
+   },
+   {
+    "name": "st_bloom_violet",
+    "hex": "#9063DC",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.4296875,
+     0.5
+    ]
+   },
+   {
+    "name": "st_bloom_white",
+    "hex": "#FFF1D6",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.4453125,
+     0.5
+    ]
+   },
+   {
+    "name": "st_gold",
+    "hex": "#E0B04A",
+    "column": 29,
+    "emissive": false,
+    "uv": [
+     0.4609375,
+     0.5
+    ]
+   },
+   {
+    "name": "st_spare",
+    "hex": "#808080",
+    "column": 30,
+    "emissive": false,
+    "uv": [
+     0.4765625,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFC85E",
+    "column": 31,
+    "emissive": true,
+    "uv": [
+     0.4921875,
+     0.5
+    ]
+   }
+  ]
+ },
+ "pieces": {
+  "st1_lamp": {
+   "name": "Street lamp",
+   "budget": 160,
+   "uses": 28,
+   "castShadow": true,
+   "obj": "obj/st1_lamp.obj",
+   "fbx": "fbx/st1_lamp.fbx",
+   "objects": {
+    "st1_lamp_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ]
+    },
+    "st1_lamp_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "emissive": true,
+     "colours": [
+      "lit"
+     ]
+    }
+   },
+   "extra": {
+    "light": {
+     "position": [
+      0.0,
+      8.0,
+      0.0
+     ],
+     "note": "PointLight here (lantern centre)"
+    }
+   }
+  },
+  "st1_bollard": {
+   "name": "Bollard / low lantern",
+   "budget": 100,
+   "uses": 11,
+   "castShadow": true,
+   "obj": "obj/st1_bollard.obj",
+   "fbx": "fbx/st1_bollard.fbx",
+   "objects": {
+    "st1_bollard_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ]
+    },
+    "st1_bollard_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "emissive": true,
+     "colours": [
+      "lit"
+     ]
+    }
+   },
+   "extra": {
+    "light": {
+     "position": [
+      0.0,
+      1.82,
+      0.0
+     ],
+     "note": "PointLight here (head centre)"
+    }
+   }
+  },
+  "st1_tree_a": {
+   "name": "Median tree (round)",
+   "budget": 260,
+   "uses": 5,
+   "castShadow": true,
+   "obj": "obj/st1_tree_a.obj",
+   "fbx": "fbx/st1_tree_a.fbx",
+   "objects": {
+    "st1_tree_a_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_bark",
+      "st_iron",
+      "st_iron_dark",
+      "st_leaf",
+      "st_leaf_dark",
+      "st_leaf_top",
+      "st_stone"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_tree_b": {
+   "name": "Median tree (pine)",
+   "budget": 260,
+   "uses": 4,
+   "castShadow": true,
+   "obj": "obj/st1_tree_b.obj",
+   "fbx": "fbx/st1_tree_b.fbx",
+   "objects": {
+    "st1_tree_b_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_bark",
+      "st_iron",
+      "st_iron_dark",
+      "st_pine",
+      "st_pine_dark",
+      "st_pine_top",
+      "st_stone"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_planter": {
+   "name": "Flower planter",
+   "budget": 130,
+   "uses": 18,
+   "castShadow": true,
+   "obj": "obj/st1_planter.obj",
+   "fbx": "fbx/st1_planter.fbx",
+   "objects": {
+    "st1_planter_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_bloom_gold",
+      "st_bloom_rose",
+      "st_bloom_violet",
+      "st_leaf",
+      "st_leaf_dark",
+      "st_leaf_top",
+      "st_planter",
+      "st_rim",
+      "st_rim_top"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_planter_nose": {
+   "name": "Nose planter",
+   "budget": 160,
+   "uses": 8,
+   "castShadow": true,
+   "obj": "obj/st1_planter_nose.obj",
+   "fbx": "fbx/st1_planter_nose.fbx",
+   "objects": {
+    "st1_planter_nose_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_bloom_gold",
+      "st_bloom_rose",
+      "st_bloom_violet",
+      "st_bloom_white",
+      "st_leaf",
+      "st_leaf_dark",
+      "st_leaf_top",
+      "st_planter",
+      "st_rim",
+      "st_rim_top"
+     ]
+    }
+   },
+   "extra": {
+    "signPost": {
+     "position": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "note": "a st1_blade_post may stand here (its foot sinks into the mound; no coplanar faces)"
+    }
+   }
+  },
+  "st1_hedge": {
+   "name": "Hedge 10",
+   "budget": 180,
+   "uses": 18,
+   "castShadow": true,
+   "obj": "obj/st1_hedge.obj",
+   "fbx": "fbx/st1_hedge.fbx",
+   "objects": {
+    "st1_hedge_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_hedge",
+      "st_hedge_dark",
+      "st_hedge_top"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_shrub": {
+   "name": "Round shrub",
+   "budget": 110,
+   "uses": 3,
+   "castShadow": true,
+   "obj": "obj/st1_shrub.obj",
+   "fbx": "fbx/st1_shrub.fbx",
+   "objects": {
+    "st1_shrub_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_hedge",
+      "st_hedge_dark",
+      "st_hedge_top"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_topiary": {
+   "name": "Topiary ball",
+   "budget": 140,
+   "uses": 3,
+   "castShadow": true,
+   "obj": "obj/st1_topiary.obj",
+   "fbx": "fbx/st1_topiary.fbx",
+   "objects": {
+    "st1_topiary_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_bark",
+      "st_hedge",
+      "st_hedge_dark",
+      "st_hedge_top",
+      "st_iron",
+      "st_planter",
+      "st_rim_top"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_post": {
+   "name": "Sign post",
+   "budget": 140,
+   "uses": 4,
+   "castShadow": true,
+   "obj": "obj/st1_post.obj",
+   "fbx": "fbx/st1_post.fbx",
+   "objects": {
+    "st1_post_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ]
+    }
+   },
+   "extra": {
+    "arms": {
+     "heights": [
+      6.9,
+      5.0
+     ],
+     "boardHeight": 1.7,
+     "boardThick": 0.3,
+     "note": "lower edge of each arm board (Roblox Y); arm board starts at the post axis (its inner end hidden in the shaft, r 0.2)"
+    }
+   }
+  },
+  "st1_blade_post": {
+   "name": "Street-name post",
+   "budget": 180,
+   "uses": 2,
+   "castShadow": true,
+   "obj": "obj/st1_blade_post.obj",
+   "fbx": "fbx/st1_blade_post.fbx",
+   "objects": {
+    "st1_blade_post_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_cap_top",
+      "st_cream",
+      "st_iron"
+     ]
+    }
+   },
+   "extra": {
+    "board": {
+     "lowerEdge": 8.5,
+     "height": 2.8,
+     "thick": 0.3,
+     "axis": "X (Roblox X): the board's length runs along the post's X",
+     "centre": [
+      0.0,
+      9.9,
+      0.0
+     ],
+     "note": "board centred on the post; any length"
+    }
+   }
+  },
+  "st1_blade_cap": {
+   "name": "Blade end cap",
+   "budget": 110,
+   "uses": 4,
+   "castShadow": true,
+   "obj": "obj/st1_blade_cap.obj",
+   "fbx": "fbx/st1_blade_cap.fbx",
+   "objects": {
+    "st1_blade_cap_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_cream",
+      "st_red",
+      "st_red_dark"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_finger_tip": {
+   "name": "Fingerpost arrow tip",
+   "budget": 30,
+   "uses": 8,
+   "castShadow": true,
+   "obj": "obj/st1_finger_tip.obj",
+   "fbx": "fbx/st1_finger_tip.fbx",
+   "objects": {
+    "st1_finger_tip_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_sign",
+      "st_sign_dark"
+     ]
+    }
+   },
+   "extra": {}
+  },
+  "st1_hanger": {
+   "name": "Shop board bracket",
+   "budget": 80,
+   "uses": 4,
+   "castShadow": true,
+   "obj": "obj/st1_hanger.obj",
+   "fbx": "fbx/st1_hanger.fbx",
+   "objects": {
+    "st1_hanger_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "st_gold",
+      "st_iron",
+      "st_iron_dark",
+      "st_red"
+     ]
+    }
+   },
+   "extra": {
+    "hook": {
+     "position": [
+      0.0,
+      -1.0,
+      -2.0
+     ],
+     "note": "board top edge hangs here; place the bracket at each board end"
+    }
+   }
+  }
+ }
+}

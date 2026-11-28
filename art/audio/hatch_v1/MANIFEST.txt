@@ -1,0 +1,33 @@
+Hatch a City hatch audio v1 (A07, M10). ORIGINAL: synthesised by tools/synth_sfx.py, no samples or
+third-party audio. Cleared for the game. STATUS: original, UNHEARD (nobody has listened yet).
+DRAFT = temp motif, not final. Re-generate: python tools/synth_sfx.py ; verify: --check
+Format: 44100 Hz, 16-bit, mono, peak -3.0 dBFS, 5 ms fades. Key: F major. Seed 20261116.
+
+cue                           ms   pk dB  rms dB  cent Hz    hit   pk ms  envelope (16 RMS buckets)  label
+hatch_tap_1                100.0   -3.00  -15.49      545      5     6.5  [#@#+=-::....    ]  final-candidate
+hatch_tap_2                110.0   -3.00  -16.44      612      5     5.8  [%@#+=-:....     ]  final-candidate
+hatch_tap_3                120.0   -3.00  -16.88      727      5     4.8  [@@*+-::...      ]  final-candidate
+hatch_crack_1              220.0   -3.00  -22.24     1204      5    18.3  [@@+::.          ]  final-candidate
+hatch_crack_2              250.0   -3.00  -22.14     1414     10    13.6  [@#-:.           ]  final-candidate
+hatch_crack_3              280.0   -3.00  -22.72     1563      5    16.7  [@*::.           ]  final-candidate
+hatch_pop                  350.0   -3.00  -17.53      758     15    15.9  [@#*+=--::....   ]  final-candidate
+hatch_reveal_common        600.0   -3.00  -17.39     1399    145   144.4  [@*-+@+-:::. ..  ]  final-candidate
+hatch_buildup_legendary   1200.0   -3.00  -19.14     1239   1165  1173.3  [..:.:.--:-++*##@]  final-candidate
+hatch_sting_legendary     2200.0   -3.00  -16.96      636     15   536.2  [@%%%@%#*+-.     ]  final-candidate
+hatch_hush                 400.0   -3.00  -19.06     1240    390   382.6  [   ....:::::-+#@]  final-candidate
+hatch_sting_mythic        2600.0   -3.00  -19.23      845    625   628.2  [%%@@@%#==:.     ]  DRAFT
+hatch_sting_celestial     3800.0   -3.00  -19.72     1567   1610  1964.9  [.:=+++*@@#=:.   ]  DRAFT
+
+hatch_tap_1.wav  final-candidate  shell knock 1 (C5 523 Hz)
+hatch_tap_2.wav  final-candidate  shell knock 2 (D5 587 Hz)
+hatch_tap_3.wav  final-candidate  shell knock 3 (F5 698 Hz)
+hatch_crack_1.wav  final-candidate  crack 1: 3 impulses, body F4, tick F6 1397 Hz
+hatch_crack_2.wav  final-candidate  crack 2: 4 impulses, body G4, tick A6 1760 Hz
+hatch_crack_3.wav  final-candidate  crack 3: 5 impulses, body A4, tick C7 2093 Hz
+hatch_pop.wav  final-candidate  ordinary open: bloop 330->990 Hz + mallets F5, C6
+hatch_reveal_common.wav  final-candidate  two-note chime C6 -> F6
+hatch_buildup_legendary.wav  final-candidate  rising shimmer, clean cut at 1200 ms
+hatch_sting_legendary.wav  final-candidate  signature motif C5-F5-A5-C6 + thump, 1.4 s + 0.8 s tail
+hatch_hush.wav  final-candidate  breath + reverse bell swell before a reveal
+hatch_sting_mythic.wav  DRAFT  DRAFT descending A6-F6-D6-C6-F5 over pulsing F2
+hatch_sting_celestial.wav  DRAFT  DRAFT open-fifth choir F3/C4/G4 + bell C7 at 1.6 s

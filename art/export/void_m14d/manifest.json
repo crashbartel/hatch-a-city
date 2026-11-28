@@ -1,0 +1,1134 @@
+{
+ "format": "hac-addon-m14/1",
+ "set": "void_m14d",
+ "theme": "void",
+ "mesh_id_prefix": "rbxasset://HAC/void_m14d/",
+ "generator": "art/blender/hac_void_m14d.py (Blender 5.2.2 LTS, headless); reference = the shipped .mesh files (read only)",
+ "axes": "as the shipped v1 / v2 meshes: Roblox axes, studs, +Y up, front -Z; origin = the building's bottom centre; vertices carry their offsets (1 x 1 x 1 holder parts at the origin, CFrame identity like every v1 part); pivot = PivotOffset of the part, in the same axes",
+ "uv": "every face samples ONE palette column of the palette named in texture_expected (the Base TextureId of the template); no palette file is shipped with this set",
+ "phases": {
+  "clearance": 16,
+  "swept_bbox": 64,
+  "min_clearance": 0.08,
+  "clearance_cap": 1.0
+ },
+ "motionMaths": "D5 3.1: w = 2 pi phase; spin angle = 2 pi k phase about axis; turn yaw = A sin(w + pi/3) about axis; bob lift = B (0.5 - 0.5 cos 2w) up; rest pose = identity",
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks are built at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0), same shapes, proportions and triangle counts; all numbers below are the x2 values",
+  "Legendary": "Orb: UV sphere 6 x 4 (36 tris), radius 0.36 (0.72 wide), centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at the roof (base buried 0.30) to a point in the orb centre, dark metal; 1.20 tall above the roof point; 44 tris (D5 ceiling 48)",
+  "Mythic": "Ringed orb: the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60, so 1.20 wide; 0.088 thick) round the orb centre tilted 20 degrees about X toward the front, dark metal; 1.60 tall; 80 tris",
+  "Celestial": "Star crown (contract 5e ruling 1, AD4's recipe): spindle = open octagonal cone (8 tris), radius 0.12, base buried 0.30, apex at 1.66 (the star centre), dark metal; orb = UV sphere 6 x 4 (36 tris), radius 0.36, centre 1.00, gold; the Mythic ring (36 tris, radius 0.42 to 0.60, 0.088 thick, 6 segments, tilted 20 degrees toward the front) round the orb centre, dark metal; star = five-point bipyramid (12 verts, 20 tris) facing the front, one point straight up, centre 1.66, points at radius 0.34, inner corners 0.153, front and back tips at +-0.14, gold; 100 tris, 2.00 tall",
+  "orb_orientation": "as AD1: a 6 x 4 orb whose bbox is 0.624 in x and 0.72 in z (round 2 turned AD5's orb 90 deg)"
+ },
+ "markColours": {
+  "orb_star": "vd_gold",
+  "spindle_ring": "vd_iron",
+  "ruling": "contract 5e ruling 2: spindle and ring in the darkest metal / neutral of the palette that contrasts with the theme gold; orb and star in the theme gold"
+ },
+ "exceptions": {
+  "void_orrery_tower.Planet.ruling": "Planet: ruling 10's brass arm to the orrery centre is not built. The orrery's own pale moon hangs on an arm from the brown nut on the lantern cap (out at y 13.3 to 13.6), through the pale moon and up a curved arm into the rings; with the rings above and the cap below, every rigid arm from the axis to an orbit clear of the rings cuts it (three routes tried: straight, level then down, cranked under). 1.5x and 33 s as ruled; it still flies free",
+  "void_nebula_conservatory.CometVane": "CometVane: its collar hugs the spire (gap 0.03) at y 13.46 to 13.78; joint exempt (ruling 10), clearance_min measured against the rest",
+  "void_eclipse_observatory.Moon.ruling": "Moon: 2x as ruled, but reach about 2.5 (ruling: at most 2.2) and period 36 s (ruling: 32 s): inside 2.2 a 2x moon always cuts a tripod leg; at 36 s the tip stays under 0.45",
+  "void_eclipse_observatory.CometVane": "CometVane (Eclipse): its collar hugs the turret cone's tip (gap about 0.02 to 0.03) at y 8.97 to 9.19; joint exempt (ruling 10), clearance_min measured against the rest"
+ },
+ "buildings": {
+  "void_stargazer_cottage": {
+   "name": "Stargazer Cottage",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2386,
+   "tris_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "template": "Assets.Buildings/void_stargazer_cottage (from void_v1/manifest.json void_stargazer_cottage_full)",
+   "texture_expected": "rbxasset://HAC/void_v1/hac_void_palette.png",
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     12.0,
+     3.6
+    ]
+   ],
+   "top": 12.0,
+   "moverSwept": null,
+   "objects": {
+    "void_stargazer_cottage_m14_Mark": {
+     "mesh": "void_stargazer_cottage_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 110,
+     "bbox": [
+      [
+       0.508,
+       9.14,
+       -0.64
+      ],
+      [
+       1.132,
+       10.64,
+       0.08
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_iron"
+     ],
+     "contact": [
+      0.82,
+      9.44,
+      -0.28
+     ],
+     "ceiling": 48,
+     "what": "rarity mark (Legendary)"
+    }
+   }
+  },
+  "void_comet_bakery": {
+   "name": "Comet Bakery",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2170,
+   "tris_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "template": "Assets.Buildings/void_comet_bakery (from void_v2/manifest_legendary.json void_comet_bakery_full)",
+   "texture_expected": "rbxasset://HAC/void_v2/hac_void_v2_legendary_palette.png",
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     11.383,
+     3.6
+    ]
+   ],
+   "top": 11.383,
+   "moverSwept": null,
+   "objects": {
+    "void_comet_bakery_m14_Mark": {
+     "mesh": "void_comet_bakery_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -0.312,
+       6.19,
+       -1.81
+      ],
+      [
+       0.312,
+       7.69,
+       -1.09
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_iron"
+     ],
+     "contact": [
+      0.0,
+      6.49,
+      -1.45
+     ],
+     "ceiling": 48,
+     "what": "rarity mark (Legendary)"
+    }
+   }
+  },
+  "void_moonwell_garden": {
+   "name": "Moonwell Garden",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2092,
+   "tris_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "template": "Assets.Buildings/void_moonwell_garden (from void_v2/manifest_legendary.json void_moonwell_garden_full)",
+   "texture_expected": "rbxasset://HAC/void_v2/hac_void_v2_legendary_palette.png",
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.62
+    ],
+    [
+     3.6,
+     10.117,
+     3.6
+    ]
+   ],
+   "top": 10.117,
+   "moverSwept": null,
+   "objects": {
+    "void_moonwell_garden_m14_Mark": {
+     "mesh": "void_moonwell_garden_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "tris": 44,
+     "verts": 108,
+     "bbox": [
+      [
+       -0.312,
+       3.63,
+       -3.24
+      ],
+      [
+       0.312,
+       5.13,
+       -2.52
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_iron"
+     ],
+     "contact": [
+      0.0,
+      3.93,
+      -2.88
+     ],
+     "ceiling": 48,
+     "what": "rarity mark (Legendary)"
+    }
+   }
+  },
+  "void_orrery_tower": {
+   "name": "Orrery Tower",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 3114,
+   "tris_detail": 0,
+   "tris_mark": 80,
+   "tris_motion": 52,
+   "template": "Assets.Buildings/void_orrery_tower (from void_v2/manifest_high.json void_orrery_tower)",
+   "texture_expected": "rbxasset://HAC/void_v2/hac_void_v2_high_palette.png",
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     18.19,
+     3.6
+    ]
+   ],
+   "top": 18.19,
+   "moverSwept": null,
+   "objects": {
+    "void_orrery_tower_m14_Mark": {
+     "mesh": "void_orrery_tower_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "tris": 80,
+     "verts": 186,
+     "bbox": [
+      [
+       1.1,
+       4.286,
+       -2.388
+      ],
+      [
+       2.3,
+       6.186,
+       -1.412
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_iron"
+     ],
+     "contact": [
+      1.7,
+      4.586,
+      -1.9
+     ],
+     "ceiling": 80,
+     "what": "rarity mark (Mythic)"
+    },
+    "void_orrery_tower_m14_Planet": {
+     "mesh": "void_orrery_tower_m14_Planet.mesh",
+     "group": "Motion",
+     "piece": "Planet",
+     "part": "Planet",
+     "tris": 52,
+     "verts": 144,
+     "bbox": [
+      [
+       -1.295,
+       13.105,
+       -1.445
+      ],
+      [
+       -0.27,
+       13.795,
+       -0.755
+      ]
+     ],
+     "size": [
+      1.025,
+      0.689,
+      0.689
+     ],
+     "pivot": [
+      -0.95,
+      13.45,
+      0.75
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "flower_pink",
+      "vd_brass_dark",
+      "vd_star_pale"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "motions": [
+       {
+        "type": "spin",
+        "k": 1
+       }
+      ],
+      "period": 33.0,
+      "phaseShift": 0.0
+     },
+     "ceiling": 80,
+     "what": "a pink fifth planet (1.5x, round 2) with a pale moon on a fine arm, on an outer orbit below the three rings (orbit radius 1.85 round the orrery axis)",
+     "swept_bbox": [
+      [
+       -3.155,
+       13.105,
+       -1.455
+      ],
+      [
+       1.255,
+       13.795,
+       2.955
+      ]
+     ],
+     "clearance_min": 0.1258,
+     "clearance_phases": [
+      0.6396,
+      0.5602,
+      0.5653,
+      0.1258,
+      0.1812,
+      0.3891,
+      0.6396,
+      0.5602,
+      0.4467,
+      0.1564,
+      0.1662,
+      0.3845,
+      0.6396,
+      0.5602,
+      0.6396,
+      0.5602
+     ],
+     "radius": 2.205,
+     "reach": 2.205,
+     "tip_speed": 0.42
+    }
+   }
+  },
+  "void_nebula_conservatory": {
+   "name": "Nebula Conservatory",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 3150,
+   "tris_detail": 0,
+   "tris_mark": 80,
+   "tris_motion": 40,
+   "template": "Assets.Buildings/void_nebula_conservatory (from void_v2/manifest_high.json void_nebula_conservatory)",
+   "texture_expected": "rbxasset://HAC/void_v2/hac_void_v2_high_palette.png",
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.603
+    ],
+    [
+     3.6,
+     17.3,
+     3.6
+    ]
+   ],
+   "top": 17.3,
+   "moverSwept": null,
+   "objects": {
+    "void_nebula_conservatory_m14_Mark": {
+     "mesh": "void_nebula_conservatory_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "tris": 80,
+     "verts": 198,
+     "bbox": [
+      [
+       0.55,
+       8.868,
+       -1.038
+      ],
+      [
+       1.75,
+       10.768,
+       -0.062
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_iron"
+     ],
+     "contact": [
+      1.15,
+      9.168,
+      -0.55
+     ],
+     "ceiling": 80,
+     "what": "rarity mark (Mythic)"
+    },
+    "void_nebula_conservatory_m14_CometVane": {
+     "mesh": "void_nebula_conservatory_m14_CometVane.mesh",
+     "group": "Motion",
+     "piece": "CometVane",
+     "part": "CometVane",
+     "tris": 40,
+     "verts": 104,
+     "bbox": [
+      [
+       -1.1,
+       13.402,
+       0.23
+      ],
+      [
+       0.937,
+       13.89,
+       0.447
+      ]
+     ],
+     "size": [
+      2.037,
+      0.488,
+      0.217
+     ],
+     "pivot": [
+      0.0,
+      13.62,
+      0.35
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      214,
+      155,
+      58
+     ],
+     "colours": [
+      "vd_brass",
+      "vd_gold",
+      "vd_star_pale"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "motions": [
+       {
+        "type": "turn",
+        "A": 30
+       }
+      ],
+      "period": 11.0,
+      "phaseShift": 0.0
+     },
+     "ceiling": 50,
+     "what": "a comet vane (gold star head on a brass arm, pale tail) round the spire over the teal lantern, between the gold ball and the tilted ring; a brass collar round the spire joins head and tail (round 2)",
+     "joint": {
+      "radius": 0.14,
+      "y": [
+       13.45,
+       13.79
+      ],
+      "why": "CometVane: its collar hugs the spire (gap 0.03) at y 13.46 to 13.78; joint exempt (ruling 10), clearance_min measured against the rest"
+     },
+     "swept_bbox": [
+      [
+       -1.1,
+       13.402,
+       -0.2
+      ],
+      [
+       0.937,
+       13.89,
+       0.9
+      ]
+     ],
+     "clearance_min": 0.2815,
+     "clearance_phases": [
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815,
+      0.2815
+     ],
+     "radius": 1.1,
+     "reach": 1.1,
+     "tip_speed": 0.329
+    }
+   }
+  },
+  "void_eclipse_observatory": {
+   "name": "Eclipse Observatory",
+   "rarity": "Celestial",
+   "budget": 4200,
+   "tris_v1": 3598,
+   "tris_detail": 0,
+   "tris_mark": 100,
+   "tris_motion": 76,
+   "template": "Assets.Buildings/void_eclipse_observatory (from void_v2/manifest_high.json void_eclipse_observatory)",
+   "texture_expected": "rbxasset://HAC/void_v2/hac_void_v2_high_palette.png",
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     23.042,
+     3.689
+    ]
+   ],
+   "top": 23.042,
+   "moverSwept": 4.771,
+   "objects": {
+    "void_eclipse_observatory_m14_Mark": {
+     "mesh": "void_eclipse_observatory_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "tris": 100,
+     "verts": 254,
+     "bbox": [
+      [
+       0.95,
+       10.943,
+       0.162
+      ],
+      [
+       2.15,
+       13.243,
+       1.138
+      ]
+     ],
+     "size": [
+      1.2,
+      2.3,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_iron"
+     ],
+     "contact": [
+      1.55,
+      11.243,
+      0.65
+     ],
+     "ceiling": 120,
+     "what": "rarity mark (Celestial)"
+    },
+    "void_eclipse_observatory_m14_CometVane": {
+     "mesh": "void_eclipse_observatory_m14_CometVane.mesh",
+     "group": "Motion",
+     "piece": "CometVane",
+     "part": "CometVane",
+     "tris": 40,
+     "verts": 104,
+     "bbox": [
+      [
+       -3.5,
+       8.926,
+       -2.42
+      ],
+      [
+       -2.199,
+       9.27,
+       -2.203
+      ]
+     ],
+     "size": [
+      1.301,
+      0.344,
+      0.217
+     ],
+     "pivot": [
+      -2.88,
+      9.08,
+      -2.3
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      214,
+      155,
+      58
+     ],
+     "colours": [
+      "vd_brass",
+      "vd_gold",
+      "vd_star_pale"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "motions": [
+       {
+        "type": "turn",
+        "A": 30
+       }
+      ],
+      "period": 11.0,
+      "phaseShift": 0.37
+     },
+     "ceiling": 40,
+     "what": "a comet vane on the tip of the right turret's violet cap, under its star finial; a brass collar round the tip joins head and tail (round 2)",
+     "joint": {
+      "radius": 0.14,
+      "y": [
+       8.96,
+       9.2
+      ],
+      "why": "CometVane (Eclipse): its collar hugs the turret cone's tip (gap about 0.02 to 0.03) at y 8.97 to 9.19; joint exempt (ruling 10), clearance_min measured against the rest"
+     },
+     "swept_bbox": [
+      [
+       -3.5,
+       8.926,
+       -2.64
+      ],
+      [
+       -2.199,
+       9.27,
+       -1.96
+      ]
+     ],
+     "clearance_min": 0.3425,
+     "clearance_phases": [
+      0.3539,
+      0.3571,
+      0.3564,
+      0.3522,
+      0.3464,
+      0.3425,
+      0.3434,
+      0.3483,
+      0.3539,
+      0.3571,
+      0.3564,
+      0.3522,
+      0.3464,
+      0.3425,
+      0.3434,
+      0.3483
+     ],
+     "radius": 0.681,
+     "reach": 0.681,
+     "tip_speed": 0.204
+    },
+    "void_eclipse_observatory_m14_Moon": {
+     "mesh": "void_eclipse_observatory_m14_Moon.mesh",
+     "group": "Motion",
+     "piece": "Moon",
+     "part": "Moon",
+     "tris": 36,
+     "verts": 108,
+     "bbox": [
+      [
+       -0.459,
+       14.041,
+       -1.869
+      ],
+      [
+       0.8,
+       15.5,
+       -0.951
+      ]
+     ],
+     "size": [
+      1.259,
+      1.459,
+      0.919
+     ],
+     "pivot": [
+      0.0,
+      14.5,
+      0.55
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_star_pale",
+      "vd_violet"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "motions": [
+       {
+        "type": "spin",
+        "k": 1
+       }
+      ],
+      "period": 36.0,
+      "phaseShift": 0.0
+     },
+     "ceiling": 48,
+     "what": "a violet moon with pale craters and a gold twinkle star (2x, round 2) circling the crown tripod above the dome, between the struts and the eclipse disc",
+     "swept_bbox": [
+      [
+       -2.436,
+       14.041,
+       -1.886
+      ],
+      [
+       2.436,
+       15.5,
+       2.986
+      ]
+     ],
+     "clearance_min": 0.1585,
+     "clearance_phases": [
+      0.4305,
+      0.1585,
+      0.2315,
+      0.6138,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.9628,
+      0.8142,
+      0.6138,
+      0.2315,
+      0.1585
+     ],
+     "radius": 2.436,
+     "reach": 2.436,
+     "tip_speed": 0.425
+    }
+   }
+  },
+  "void_constellation_palace": {
+   "name": "Constellation Palace",
+   "rarity": "Celestial",
+   "budget": 4200,
+   "tris_v1": 3874,
+   "tris_detail": 0,
+   "tris_mark": 100,
+   "tris_motion": 98,
+   "template": "Assets.Buildings/void_constellation_palace (from void_v2/manifest_high.json void_constellation_palace)",
+   "texture_expected": "rbxasset://HAC/void_v2/hac_void_v2_high_palette.png",
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     25.73,
+     3.6
+    ]
+   ],
+   "top": 25.73,
+   "moverSwept": 8.345,
+   "objects": {
+    "void_constellation_palace_m14_Mark": {
+     "mesh": "void_constellation_palace_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "tris": 100,
+     "verts": 254,
+     "bbox": [
+      [
+       -2.34,
+       7.537,
+       0.262
+      ],
+      [
+       -1.14,
+       9.837,
+       1.238
+      ]
+     ],
+     "size": [
+      1.2,
+      2.3,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_iron"
+     ],
+     "contact": [
+      -1.74,
+      7.837,
+      0.75
+     ],
+     "ceiling": 120,
+     "what": "rarity mark (Celestial)"
+    },
+    "void_constellation_palace_m14_Comet": {
+     "mesh": "void_constellation_palace_m14_Comet.mesh",
+     "group": "Motion",
+     "piece": "Comet",
+     "part": "Comet",
+     "tris": 58,
+     "verts": 174,
+     "bbox": [
+      [
+       -0.357,
+       20.597,
+       -0.431
+      ],
+      [
+       0.89,
+       21.275,
+       0.194
+      ]
+     ],
+     "size": [
+      1.247,
+      0.678,
+      0.624
+     ],
+     "pivot": [
+      0.0,
+      20.9,
+      0.75
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      242,
+      193,
+      78
+     ],
+     "colours": [
+      "vd_gold",
+      "vd_star_pale",
+      "vd_violet"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "motions": [
+       {
+        "type": "spin",
+        "k": 1
+       }
+      ],
+      "period": 24.0,
+      "phaseShift": 0.0
+     },
+     "ceiling": 60,
+     "what": "a comet (gold star head, pale and violet tails; 1.5x, round 2) circling the great spire, between the needle's gold rings and the constellation lines",
+     "swept_bbox": [
+      [
+       -1.204,
+       20.597,
+       -0.454
+      ],
+      [
+       1.204,
+       21.275,
+       1.954
+      ]
+     ],
+     "clearance_min": 0.2128,
+     "clearance_phases": [
+      0.3679,
+      0.3766,
+      0.3679,
+      0.3766,
+      0.3679,
+      0.3766,
+      0.3679,
+      0.3766,
+      0.3679,
+      0.3534,
+      0.2481,
+      0.2128,
+      0.2343,
+      0.2783,
+      0.3679,
+      0.3766
+     ],
+     "radius": 1.204,
+     "reach": 1.204,
+     "tip_speed": 0.315
+    },
+    "void_constellation_palace_m14_Crescent": {
+     "mesh": "void_constellation_palace_m14_Crescent.mesh",
+     "group": "Motion",
+     "piece": "Crescent",
+     "part": "Crescent",
+     "tris": 40,
+     "verts": 66,
+     "bbox": [
+      [
+       2.825,
+       11.414,
+       -1.18
+      ],
+      [
+       3.496,
+       12.133,
+       -1.06
+      ]
+     ],
+     "size": [
+      0.671,
+      0.719,
+      0.12
+     ],
+     "pivot": [
+      3.18,
+      11.78,
+      -1.12
+     ],
+     "emissive": false,
+     "castShadow": false,
+     "color": [
+      255,
+      233,
+      168
+     ],
+     "colours": [
+      "vd_star_pale"
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "motions": [
+       {
+        "type": "bob",
+        "B": 0.3
+       }
+      ],
+      "period": 6.0,
+      "phaseShift": 0.37
+     },
+     "ceiling": 40,
+     "what": "a small pale crescent moon floating beside the lowest corner spire (front left), bobbing up 0.30 (round 2, ruling 11)",
+     "swept_bbox": [
+      [
+       2.825,
+       11.414,
+       -1.18
+      ],
+      [
+       3.496,
+       12.433,
+       -1.06
+      ]
+     ],
+     "clearance_min": 0.1077,
+     "clearance_phases": [
+      0.1077,
+      0.1153,
+      0.1336,
+      0.152,
+      0.1547,
+      0.152,
+      0.1336,
+      0.1153,
+      0.1077,
+      0.1153,
+      0.1336,
+      0.152,
+      0.1547,
+      0.152,
+      0.1336,
+      0.1153
+     ],
+     "radius": 0.36,
+     "reach": 0.36,
+     "tip_speed": 0.314
+    }
+   }
+  }
+ }
+}

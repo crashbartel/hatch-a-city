@@ -1,0 +1,9 @@
+# keep every file byte for byte (the Studio sync compares checksums)
+* -text
+*.mesh binary
+*.blend binary
+*.gz binary
+*.png binary
+*.jpg binary
+*.wav binary
+*.luau linguist-language=Luau

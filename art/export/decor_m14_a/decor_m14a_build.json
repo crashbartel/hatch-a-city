@@ -1,0 +1,894 @@
+{
+ "format": "hac-decor-v2-build/1",
+ "generator": "art/blender/hac_decor_m14_a.py",
+ "kit": "art/blender/hac_suburban_kit.py",
+ "kitVersion": "1.2",
+ "blender": "5.2.2 LTS",
+ "palette": {
+  "file": "hac_decor_m14a_palette.png",
+  "size": [
+   512,
+   512
+  ],
+  "columns": 64,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "roof_slate",
+    "hex": "#5D7391",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.0078125,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_slate_dark",
+    "hex": "#455672",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.0234375,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal",
+    "hex": "#51555F",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.0390625,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal_dark",
+    "hex": "#3A3D45",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.0546875,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_cream",
+    "hex": "#F3E4C4",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.0703125,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_sage",
+    "hex": "#AFC49E",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.0859375,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_blue",
+    "hex": "#97B1CC",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.1015625,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_grey",
+    "hex": "#C2B6A6",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.1171875,
+     0.5
+    ]
+   },
+   {
+    "name": "shingle_honey",
+    "hex": "#D2A877",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.1328125,
+     0.5
+    ]
+   },
+   {
+    "name": "trim_white",
+    "hex": "#FBF8F0",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.1484375,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_light",
+    "hex": "#CFC5B4",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.1640625,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_dark",
+    "hex": "#978B7C",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.1796875,
+     0.5
+    ]
+   },
+   {
+    "name": "brick",
+    "hex": "#B9654B",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.1953125,
+     0.5
+    ]
+   },
+   {
+    "name": "porch_wood",
+    "hex": "#BE8758",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.2109375,
+     0.5
+    ]
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#7A5238",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.2265625,
+     0.5
+    ]
+   },
+   {
+    "name": "door_red",
+    "hex": "#C9483E",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.2421875,
+     0.5
+    ]
+   },
+   {
+    "name": "door_teal",
+    "hex": "#3F8F8B",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.2578125,
+     0.5
+    ]
+   },
+   {
+    "name": "door_navy",
+    "hex": "#3A5684",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.2734375,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_green",
+    "hex": "#50805C",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.2890625,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_navy",
+    "hex": "#3E5276",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.3046875,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_dark",
+    "hex": "#3E5876",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.3203125,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_light",
+    "hex": "#A9D3E7",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.3359375,
+     0.5
+    ]
+   },
+   {
+    "name": "lawn",
+    "hex": "#8DC765",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.3515625,
+     0.5
+    ]
+   },
+   {
+    "name": "hedge",
+    "hex": "#56A24A",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.3671875,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3D7D39",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.3828125,
+     0.5
+    ]
+   },
+   {
+    "name": "maple",
+    "hex": "#E9783D",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.3984375,
+     0.5
+    ]
+   },
+   {
+    "name": "maple_dark",
+    "hex": "#C35B2F",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.4140625,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_pink",
+    "hex": "#F592B3",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.4296875,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_yellow",
+    "hex": "#FFD65F",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.4453125,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_lilac",
+    "hex": "#B89DEA",
+    "column": 29,
+    "emissive": false,
+    "uv": [
+     0.4609375,
+     0.5
+    ]
+   },
+   {
+    "name": "path_stone",
+    "hex": "#D8CDBA",
+    "column": 30,
+    "emissive": false,
+    "uv": [
+     0.4765625,
+     0.5
+    ]
+   },
+   {
+    "name": "concrete",
+    "hex": "#C9C3B8",
+    "column": 31,
+    "emissive": false,
+    "uv": [
+     0.4921875,
+     0.5
+    ]
+   },
+   {
+    "name": "metal",
+    "hex": "#4C505B",
+    "column": 32,
+    "emissive": false,
+    "uv": [
+     0.5078125,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 33,
+    "emissive": false,
+    "uv": [
+     0.5234375,
+     0.5
+    ]
+   },
+   {
+    "name": "hair",
+    "hex": "#6E4428",
+    "column": 34,
+    "emissive": false,
+    "uv": [
+     0.5390625,
+     0.5
+    ]
+   },
+   {
+    "name": "shirt",
+    "hex": "#5C90D8",
+    "column": 35,
+    "emissive": false,
+    "uv": [
+     0.5546875,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 36,
+    "emissive": false,
+    "uv": [
+     0.5703125,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFC85E",
+    "column": 37,
+    "emissive": true,
+    "uv": [
+     0.5859375,
+     0.5
+    ]
+   },
+   {
+    "name": "lit_warm",
+    "hex": "#FFAA4A",
+    "column": 38,
+    "emissive": true,
+    "uv": [
+     0.6015625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_soil",
+    "hex": "#4E3628",
+    "column": 39,
+    "emissive": false,
+    "uv": [
+     0.6171875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_timber_dark",
+    "hex": "#6E4729",
+    "column": 40,
+    "emissive": false,
+    "uv": [
+     0.6328125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_timber",
+    "hex": "#A8703F",
+    "column": 41,
+    "emissive": false,
+    "uv": [
+     0.6484375,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_timber_light",
+    "hex": "#C9965E",
+    "column": 42,
+    "emissive": false,
+    "uv": [
+     0.6640625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_bench_wood",
+    "hex": "#BC7C43",
+    "column": 43,
+    "emissive": false,
+    "uv": [
+     0.6796875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_pot",
+    "hex": "#C9653F",
+    "column": 44,
+    "emissive": false,
+    "uv": [
+     0.6953125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_bloom_rose",
+    "hex": "#EE5A87",
+    "column": 45,
+    "emissive": false,
+    "uv": [
+     0.7109375,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_bloom_gold",
+    "hex": "#FFC233",
+    "column": 46,
+    "emissive": false,
+    "uv": [
+     0.7265625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_bloom_eye",
+    "hex": "#F28A1E",
+    "column": 47,
+    "emissive": false,
+    "uv": [
+     0.7421875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_bloom_violet",
+    "hex": "#9063DC",
+    "column": 48,
+    "emissive": false,
+    "uv": [
+     0.7578125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_leaf",
+    "hex": "#4FA046",
+    "column": 49,
+    "emissive": false,
+    "uv": [
+     0.7734375,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_leaf_dark",
+    "hex": "#2E6E35",
+    "column": 50,
+    "emissive": false,
+    "uv": [
+     0.7890625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_hedge_light",
+    "hex": "#6BB650",
+    "column": 51,
+    "emissive": false,
+    "uv": [
+     0.8046875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_hedge",
+    "hex": "#3B8C40",
+    "column": 52,
+    "emissive": false,
+    "uv": [
+     0.8203125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_hedge_dark",
+    "hex": "#275C31",
+    "column": 53,
+    "emissive": false,
+    "uv": [
+     0.8359375,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_sage_dark",
+    "hex": "#4C7A50",
+    "column": 54,
+    "emissive": false,
+    "uv": [
+     0.8515625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_awning_sage",
+    "hex": "#7DB07A",
+    "column": 55,
+    "emissive": false,
+    "uv": [
+     0.8671875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_awning_cream",
+    "hex": "#F1E2BF",
+    "column": 56,
+    "emissive": false,
+    "uv": [
+     0.8828125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_stone",
+    "hex": "#AAA196",
+    "column": 57,
+    "emissive": false,
+    "uv": [
+     0.8984375,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_stone_dark",
+    "hex": "#7C746B",
+    "column": 58,
+    "emissive": false,
+    "uv": [
+     0.9140625,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_iron",
+    "hex": "#353841",
+    "column": 59,
+    "emissive": false,
+    "uv": [
+     0.9296875,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_iron_dark",
+    "hex": "#24262D",
+    "column": 60,
+    "emissive": false,
+    "uv": [
+     0.9453125,
+     0.5
+    ]
+   },
+   {
+    "name": "dc_gold",
+    "hex": "#E0B04A",
+    "column": 61,
+    "emissive": false,
+    "uv": [
+     0.9609375,
+     0.5
+    ]
+   },
+   {
+    "name": "m14_snow",
+    "hex": "#F2F6FC",
+    "column": 62,
+    "emissive": false,
+    "uv": [
+     0.9765625,
+     0.5
+    ]
+   },
+   {
+    "name": "m14_snow_shade",
+    "hex": "#D6E0EE",
+    "column": 63,
+    "emissive": false,
+    "uv": [
+     0.9921875,
+     0.5
+    ]
+   }
+  ]
+ },
+ "pieces": {
+  "dc_tulip_planter": {
+   "name": "Tulip Planter",
+   "decorId": "tulip_planter",
+   "group": "garden",
+   "target": 400,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_tulip_planter.obj",
+   "fbx": "fbx/dc_tulip_planter.fbx",
+   "objects": {
+    "dc_tulip_planter_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_bloom_gold",
+      "dc_leaf",
+      "dc_leaf_dark",
+      "dc_soil",
+      "dc_timber",
+      "dc_timber_dark",
+      "dc_timber_light",
+      "door_red"
+     ]
+    }
+   }
+  },
+  "dc_topiary_ball": {
+   "name": "Topiary Ball",
+   "decorId": "topiary_ball",
+   "group": "garden",
+   "target": 300,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_topiary_ball.obj",
+   "fbx": "fbx/dc_topiary_ball.fbx",
+   "objects": {
+    "dc_topiary_ball_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_hedge",
+      "dc_hedge_dark",
+      "dc_hedge_light",
+      "dc_pot",
+      "dc_soil",
+      "maple_dark",
+      "wood_dark"
+     ]
+    }
+   }
+  },
+  "dc_bird_bath": {
+   "name": "Bird Bath",
+   "decorId": "bird_bath",
+   "group": "garden",
+   "target": 260,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_bird_bath.obj",
+   "fbx": "fbx/dc_bird_bath.fbx",
+   "objects": {
+    "dc_bird_bath_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_bloom_eye",
+      "dc_stone",
+      "dc_stone_dark",
+      "door_navy",
+      "glass_light",
+      "shirt",
+      "siding_blue"
+     ]
+    }
+   }
+  },
+  "dc_rose_arch": {
+   "name": "Rose Arch",
+   "decorId": "rose_arch",
+   "group": "garden",
+   "target": 450,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_rose_arch.obj",
+   "fbx": "fbx/dc_rose_arch.fbx",
+   "objects": {
+    "dc_rose_arch_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_awning_cream",
+      "dc_bloom_rose",
+      "dc_leaf",
+      "dc_leaf_dark",
+      "flower_pink",
+      "stone_light"
+     ]
+    }
+   }
+  },
+  "dc_picket_fence": {
+   "name": "Picket Fence",
+   "decorId": "picket_fence",
+   "group": "street",
+   "target": 160,
+   "castShadow": true,
+   "source": "REUSE (rebuilt)",
+   "obj": "obj/dc_picket_fence.obj",
+   "fbx": "fbx/dc_picket_fence.fbx",
+   "objects": {
+    "dc_picket_fence_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_timber",
+      "dc_timber_dark",
+      "dc_timber_light",
+      "m14_snow"
+     ]
+    }
+   }
+  },
+  "dc_bike_rack": {
+   "name": "Bike Rack",
+   "decorId": "bike_rack",
+   "group": "street",
+   "target": 320,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_bike_rack.obj",
+   "fbx": "fbx/dc_bike_rack.fbx",
+   "objects": {
+    "dc_bike_rack_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "dc_bloom_gold",
+      "dc_bloom_rose",
+      "dc_iron_dark",
+      "dc_timber_light",
+      "door_teal",
+      "roof_slate"
+     ]
+    }
+   }
+  },
+  "dc_picnic_table": {
+   "name": "Picnic Table",
+   "decorId": "picnic_table",
+   "group": "street",
+   "target": 280,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_picnic_table.obj",
+   "fbx": "fbx/dc_picnic_table.fbx",
+   "objects": {
+    "dc_picnic_table_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_bench_wood",
+      "dc_bloom_gold",
+      "dc_bloom_rose",
+      "dc_bloom_violet",
+      "dc_leaf",
+      "dc_leaf_dark",
+      "dc_pot",
+      "dc_timber",
+      "dc_timber_dark",
+      "door_red"
+     ]
+    }
+   }
+  },
+  "dc_flower_cart": {
+   "name": "Flower Cart",
+   "decorId": "flower_cart",
+   "group": "street",
+   "target": 480,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_flower_cart.obj",
+   "fbx": "fbx/dc_flower_cart.fbx",
+   "objects": {
+    "dc_flower_cart_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_bloom_gold",
+      "dc_bloom_rose",
+      "dc_bloom_violet",
+      "dc_leaf",
+      "dc_leaf_dark",
+      "dc_pot",
+      "dc_timber",
+      "dc_timber_dark",
+      "dc_timber_light"
+     ]
+    }
+   }
+  },
+  "dc_little_fountain": {
+   "name": "Little Fountain",
+   "decorId": "little_fountain",
+   "group": "street",
+   "target": 450,
+   "castShadow": true,
+   "source": "NEW",
+   "obj": "obj/dc_little_fountain.obj",
+   "fbx": "fbx/dc_little_fountain.fbx",
+   "objects": {
+    "dc_little_fountain_Base": {
+     "role": "Base",
+     "group": "Base",
+     "emissive": false,
+     "colours": [
+      "dc_stone",
+      "dc_stone_dark",
+      "glass_light",
+      "siding_blue",
+      "stone_light"
+     ]
+    }
+   }
+  }
+ }
+}

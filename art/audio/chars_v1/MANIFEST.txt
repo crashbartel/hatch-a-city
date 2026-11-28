@@ -1,0 +1,24 @@
+Hatch a City seller character sounds v1 (SX1, M14 Part 5). ORIGINAL: synthesised by
+tools/synth_sfx_chars_v1.py (helpers from tools/synth_sfx.py, synth_sfx_v2.py, synth_sfx_v3.py), no
+samples or third-party audio. Cleared for the game. STATUS: original, UNHEARD (nobody has listened yet).
+Re-generate: python tools/synth_sfx_chars_v1.py ; verify: --check
+Format: 44100 Hz, 16-bit, mono, peak -3.0 dBFS, 5 ms fade in, 15 ms fade out. Key: F major. Seed 20261120.
+f0 = autocorrelation pitch after the loudest 5 ms (clar = how tonal, 0..1); <150Hz / >6kHz = share of
+power; end20 = RMS of the last 20 ms (dBFS); first / last = first and last sample (16-bit).
+
+cue             ms  pk dB rms dB cent Hz   f0 Hz   f0 note clar <150Hz  >6kHz  end20 first  last  envelope (16 RMS buckets)
+char_pip     160.0  -3.00 -19.32    1112  1024.8    C6-36c 0.92   0.0%   0.0% -200.0     0     0  [@%--::.=:...    ]
+char_ting    600.0  -3.00 -18.70    1800  1775.9    A6+16c 0.95   0.0%   0.0%  -55.8     0     0  [@*-::....       ]
+char_plip    260.0  -3.00 -18.24    1236  1246.6    Eb6+3c 0.91   0.0%   0.0% -200.0     0     0  [@+:.    *-.     ]
+char_shrug   420.0  -3.00 -14.79     582   522.8     C5-1c 0.99   0.0%   0.0%  -40.3     0     0  [%%*+=@@*=-::... ]
+
+sha256 (first 16 hex)
+fa70434bc92ed709  char_pip.wav
+33aa56b8d9077b18  char_ting.wav
+fdd3ca7aabeb9cc0  char_plip.wav
+bb16b51f388a65e2  char_shrug.wav
+
+char_pip.wav  original, synthesised by tools/synth_sfx_chars_v1.py  Standard Eggs shopkeeper: egg-shell tap C6 + tiny A5->C6 'bwip', bounce tap F6 at 70 ms
+char_ting.wav  original, synthesised by tools/synth_sfx_chars_v1.py  Premium Eggs shopkeeper: glass ting A6 + slow-beating C7/F7 shimmer, no reverb tail
+char_plip.wav  original, synthesised by tools/synth_sfx_chars_v1.py  Garden Stall gardener: two water drops, rising chirps ending near F6 then A6 (130 ms apart)
+char_shrug.wav  original, synthesised by tools/synth_sfx_chars_v1.py  shared 'not enough': soft falling D5 -> C5 'oh well', flute-ish, gentle sag at the end

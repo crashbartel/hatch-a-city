@@ -1,0 +1,133 @@
+{
+ "format": "hac-characters/1",
+ "set": "santa_v2",
+ "extends": "santa_v1",
+ "generator": "art/blender/hac_santa_v2.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, front faces -Z (Blender +Y); model space of santa_v1 (origin = bottom centre of the 8 x 6 footprint, Santa between his boots at (2.45, 0, -0.55)); vertices are in MODEL space (not recentred): every Part rests at the model origin, PivotOffset = pivot",
+ "mesh_id_prefix": "rbxasset://HAC/santa_v2/",
+ "texture": "rbxasset://HAC/santa_v2/hac_santa_v2_palette.png",
+ "vertex_size": 36,
+ "budget": 250,
+ "motion": "santa_v2_motion.json",
+ "palette": [
+  {
+   "name": "s2_shell",
+   "hex": "#FFF1D6",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "s2_shell_shade",
+   "hex": "#E9D3AE",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "s2_ribbon",
+   "hex": "#D7263D",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "s2_gold",
+   "hex": "#F2C14E",
+   "column": 3,
+   "emissive": false
+  }
+ ],
+ "characters": {
+  "santa": {
+   "label": "Santa",
+   "extends": "santa_v1",
+   "order": [
+    "Body",
+    "Head",
+    "ArmR",
+    "ArmL",
+    "GiftEgg",
+    "Sack",
+    "Lantern",
+    "LanternLit"
+   ],
+   "pieces": {
+    "GiftEgg": {
+     "mesh": "santa_v2_GiftEgg.mesh",
+     "parent": "ArmL",
+     "group": "Anim",
+     "pivot": [
+      1.0,
+      0.58,
+      -1.75
+     ],
+     "tris": 220,
+     "verts": 518,
+     "bbox": [
+      [
+       0.675,
+       0.175,
+       -2.075
+      ],
+      [
+       1.325,
+       1.115,
+       -1.425
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "s2_gold",
+      "s2_ribbon",
+      "s2_shell",
+      "s2_shell_shade"
+     ],
+     "color": [
+      255,
+      241,
+      214
+     ],
+     "scaled": true,
+     "hiddenAtRest": true
+    }
+   },
+   "v1Pieces": [
+    "Body",
+    "Head",
+    "ArmR",
+    "ArmL",
+    "Sack",
+    "Lantern",
+    "LanternLit"
+   ],
+   "v1Unkeyed": [
+    "Stall",
+    "Eggs"
+   ],
+   "tris": 220,
+   "budget": 250,
+   "bbox": [
+    [
+     0.675,
+     0.175,
+     -2.075
+    ],
+    [
+     1.325,
+     1.115,
+     -1.425
+    ]
+   ],
+   "size": [
+    0.65,
+    0.94,
+    0.65
+   ],
+   "note": "GiftEgg rests INSIDE the Sack (hidden by position at rest, scale 0 while hidden in clips); it is visible only in thanks between 0.56 s and 2.09 s"
+  }
+ },
+ "motionOnly": {
+  "reindeer_a": "santa_corner_v1/sc_reindeer_a",
+  "reindeer_b": "santa_corner_v1/sc_reindeer_b"
+ },
+ "tris": 220
+}

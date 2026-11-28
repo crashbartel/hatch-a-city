@@ -1,0 +1,1491 @@
+{
+ "format": "hac-modern-v1-build/1",
+ "generator": "art/blender/hac_modern_v1.py",
+ "blender": "5.2.2 LTS",
+ "palette": {
+  "file": "hac_modern_palette.png",
+  "size": [
+   256,
+   256
+  ],
+  "columns": 32,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "wall_white",
+    "hex": "#FFF4E4",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.015625,
+     0.5
+    ]
+   },
+   {
+    "name": "wall_cream",
+    "hex": "#F7E2C0",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.046875,
+     0.5
+    ]
+   },
+   {
+    "name": "concrete",
+    "hex": "#DCD5CC",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.078125,
+     0.5
+    ]
+   },
+   {
+    "name": "paving",
+    "hex": "#BDB3A6",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.109375,
+     0.5
+    ]
+   },
+   {
+    "name": "teal",
+    "hex": "#4FC1B4",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.140625,
+     0.5
+    ]
+   },
+   {
+    "name": "teal_dark",
+    "hex": "#2C8F8A",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.171875,
+     0.5
+    ]
+   },
+   {
+    "name": "mint",
+    "hex": "#A9E8CF",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.203125,
+     0.5
+    ]
+   },
+   {
+    "name": "coral",
+    "hex": "#FF7D68",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.234375,
+     0.5
+    ]
+   },
+   {
+    "name": "coral_dark",
+    "hex": "#D9574B",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.265625,
+     0.5
+    ]
+   },
+   {
+    "name": "sunny",
+    "hex": "#FFC94D",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.296875,
+     0.5
+    ]
+   },
+   {
+    "name": "peach",
+    "hex": "#FFC6A2",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.328125,
+     0.5
+    ]
+   },
+   {
+    "name": "lilac",
+    "hex": "#B9A6F0",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.359375,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_navy",
+    "hex": "#45597C",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.390625,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_dark",
+    "hex": "#4E6E99",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.421875,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_sky",
+    "hex": "#9ED8F2",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.453125,
+     0.5
+    ]
+   },
+   {
+    "name": "metal",
+    "hex": "#4A5062",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.484375,
+     0.5
+    ]
+   },
+   {
+    "name": "trim",
+    "hex": "#FFFCF5",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.515625,
+     0.5
+    ]
+   },
+   {
+    "name": "wood",
+    "hex": "#C98A55",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.546875,
+     0.5
+    ]
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#7E5034",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.578125,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf",
+    "hex": "#6CC24A",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.609375,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3F8F3A",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.640625,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_light",
+    "hex": "#A5DE63",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.671875,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_pink",
+    "hex": "#FF8FB1",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.703125,
+     0.5
+    ]
+   },
+   {
+    "name": "maple",
+    "hex": "#F2733A",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.734375,
+     0.5
+    ]
+   },
+   {
+    "name": "terracotta",
+    "hex": "#D2774A",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.765625,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.796875,
+     0.5
+    ]
+   },
+   {
+    "name": "hair",
+    "hex": "#7A4A2A",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.828125,
+     0.5
+    ]
+   },
+   {
+    "name": "shirt",
+    "hex": "#4F8FE6",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.859375,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.890625,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFCF57",
+    "column": 29,
+    "emissive": true,
+    "uv": [
+     0.921875,
+     0.5
+    ]
+   },
+   {
+    "name": "aurora",
+    "hex": "#8CF5E0",
+    "column": 30,
+    "emissive": true,
+    "uv": [
+     0.953125,
+     0.5
+    ]
+   },
+   {
+    "name": "ribbon",
+    "hex": "#FFE27A",
+    "column": 31,
+    "emissive": true,
+    "uv": [
+     0.984375,
+     0.5
+    ]
+   }
+  ]
+ },
+ "buildings": {
+  "md_maple_bungalow": {
+   "name": "Maple Bungalow",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/md_maple_bungalow.obj",
+   "fbx": "fbx/md_maple_bungalow.fbx",
+   "objects": {
+    "md_maple_bungalow_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "coral",
+      "coral_dark",
+      "glass_dark",
+      "maple",
+      "metal",
+      "paving",
+      "roof_navy",
+      "sunny",
+      "teal",
+      "teal_dark",
+      "trim",
+      "wall_white",
+      "wood",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "md_maple_bungalow_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_maple_bungalow_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_pink",
+      "leaf",
+      "leaf_dark",
+      "sunny",
+      "terracotta"
+     ],
+     "starStage": null
+    },
+    "md_maple_bungalow_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "shirt",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "md_corner_cafe": {
+   "name": "Glass Corner Cafe",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "obj": "obj/md_corner_cafe.obj",
+   "fbx": "fbx/md_corner_cafe.fbx",
+   "objects": {
+    "md_corner_cafe_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "coral",
+      "glass_dark",
+      "leaf",
+      "metal",
+      "sunny",
+      "teal",
+      "trim",
+      "wall_white",
+      "wood",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "md_corner_cafe_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_corner_cafe_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "coral",
+      "flower_pink",
+      "leaf",
+      "metal",
+      "sunny",
+      "teal",
+      "terracotta",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_corner_cafe_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "teal",
+      "trim"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "md_balcony_row": {
+   "name": "Balcony Row",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "obj": "obj/md_balcony_row.obj",
+   "fbx": "fbx/md_balcony_row.fbx",
+   "objects": {
+    "md_balcony_row_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "coral",
+      "coral_dark",
+      "glass_dark",
+      "glass_sky",
+      "metal",
+      "peach",
+      "roof_navy",
+      "sunny",
+      "teal",
+      "teal_dark",
+      "trim",
+      "wall_white"
+     ],
+     "starStage": null
+    },
+    "md_balcony_row_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_balcony_row_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_pink",
+      "leaf",
+      "sunny",
+      "terracotta"
+     ],
+     "starStage": null
+    },
+    "md_balcony_row_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "coral",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "md_pocket_park": {
+   "name": "Rooftop Pocket Park",
+   "family": "Green",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "obj": "obj/md_pocket_park.obj",
+   "fbx": "fbx/md_pocket_park.fbx",
+   "objects": {
+    "md_pocket_park_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "glass_dark",
+      "leaf",
+      "leaf_dark",
+      "leaf_light",
+      "mint",
+      "sunny",
+      "teal",
+      "teal_dark",
+      "trim",
+      "wall_white",
+      "wood",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "md_pocket_park_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_pocket_park_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_pink",
+      "sunny"
+     ],
+     "starStage": null
+    },
+    "md_pocket_park_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "leaf_dark",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "md_lantern_lofts": {
+   "name": "Lantern Lofts",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "lofts_lightup",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "obj": "obj/md_lantern_lofts.obj",
+   "fbx": "fbx/md_lantern_lofts.fbx",
+   "objects": {
+    "md_lantern_lofts_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "glass_dark",
+      "metal",
+      "sunny",
+      "teal_dark",
+      "trim",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_lantern_lofts_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_lantern_lofts_anim_Floor1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Floor1",
+     "pivot": [
+      0.3,
+      3.65,
+      -0.2
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "leaf",
+      "metal",
+      "teal",
+      "trim",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_lantern_lofts_anim_Floor2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Floor2",
+     "pivot": [
+      -0.3,
+      6.8,
+      0.15
+     ],
+     "emissive": false,
+     "colours": [
+      "coral",
+      "glass_dark",
+      "leaf",
+      "metal",
+      "trim",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_lantern_lofts_anim_Floor3": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Floor3",
+     "pivot": [
+      0.2,
+      9.95,
+      -0.25
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "glass_dark",
+      "glass_sky",
+      "leaf",
+      "leaf_light",
+      "metal",
+      "sunny",
+      "teal_dark",
+      "trim",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_lantern_lofts_anim_Windows1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows1",
+     "pivot": [
+      0.3,
+      3.65,
+      -0.2
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": 1
+    },
+    "md_lantern_lofts_anim_Windows2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows2",
+     "pivot": [
+      -0.3,
+      6.8,
+      0.15
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": 1
+    },
+    "md_lantern_lofts_anim_Windows3": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows3",
+     "pivot": [
+      0.2,
+      9.95,
+      -0.25
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": 1
+    },
+    "md_lantern_lofts_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_pink",
+      "leaf",
+      "leaf_light",
+      "sunny",
+      "terracotta",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_lantern_lofts_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "coral",
+      "eye",
+      "hair",
+      "metal",
+      "skin"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "md_skylight_market": {
+   "name": "Skylight Market",
+   "family": "Shop",
+   "rarity": "Mythic",
+   "signature": "market_unfold",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "obj": "obj/md_skylight_market.obj",
+   "fbx": "fbx/md_skylight_market.fbx",
+   "objects": {
+    "md_skylight_market_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "coral",
+      "glass_dark",
+      "glass_sky",
+      "metal",
+      "paving",
+      "sunny",
+      "teal",
+      "teal_dark",
+      "trim",
+      "wall_white",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_anim_RoofPanel1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "RoofPanel1",
+     "pivot": [
+      3.2,
+      4.7,
+      0.3
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_sky",
+      "teal",
+      "teal_dark"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_anim_RoofPanel2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "RoofPanel2",
+     "pivot": [
+      0.0,
+      4.7,
+      0.3
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_sky",
+      "teal",
+      "teal_dark"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_anim_RoofPanel3": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "RoofPanel3",
+     "pivot": [
+      0.0,
+      4.7,
+      0.3
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_sky",
+      "teal",
+      "teal_dark"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_anim_RoofPanel4": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "RoofPanel4",
+     "pivot": [
+      -3.2,
+      4.7,
+      0.3
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_sky",
+      "teal",
+      "teal_dark"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_anim_Awning1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Awning1",
+     "pivot": [
+      -1.65,
+      2.95,
+      -2.0
+     ],
+     "emissive": false,
+     "colours": [
+      "coral",
+      "metal",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_anim_Awning2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Awning2",
+     "pivot": [
+      1.65,
+      2.95,
+      -2.0
+     ],
+     "emissive": false,
+     "colours": [
+      "metal",
+      "sunny",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "coral",
+      "flower_pink",
+      "leaf",
+      "maple",
+      "sunny",
+      "terracotta",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_skylight_market_stage3_resident": {
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "sunny",
+      "trim"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "md_aurora_tower": {
+   "name": "Aurora Tower",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "tower_rise",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "obj": "obj/md_aurora_tower.obj",
+   "fbx": "fbx/md_aurora_tower.fbx",
+   "objects": {
+    "md_aurora_tower_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "coral",
+      "glass_dark",
+      "leaf",
+      "leaf_dark",
+      "leaf_light",
+      "metal",
+      "paving",
+      "sunny",
+      "teal",
+      "teal_dark",
+      "trim",
+      "wall_white",
+      "wood"
+     ],
+     "starStage": null
+    },
+    "md_aurora_tower_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_aurora_tower_anim_Section1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Section1",
+     "pivot": [
+      0.0,
+      4.15,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "glass_sky",
+      "metal",
+      "teal",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_aurora_tower_anim_Section2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Section2",
+     "pivot": [
+      0.0,
+      9.55,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "glass_sky",
+      "metal",
+      "mint",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_aurora_tower_anim_Section3": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Section3",
+     "pivot": [
+      0.0,
+      14.95,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "glass_dark",
+      "glass_sky",
+      "lilac",
+      "metal",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_aurora_tower_anim_Windows1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows1",
+     "pivot": [
+      0.0,
+      4.15,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": 1
+    },
+    "md_aurora_tower_anim_Windows2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows2",
+     "pivot": [
+      0.0,
+      9.55,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": 1
+    },
+    "md_aurora_tower_anim_Windows3": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Windows3",
+     "pivot": [
+      0.0,
+      14.95,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": 1
+    },
+    "md_aurora_tower_anim_Crown": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Crown",
+     "pivot": [
+      0.0,
+      20.35,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_pink",
+      "lilac",
+      "mint",
+      "sunny",
+      "teal",
+      "teal_dark",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_aurora_tower_anim_Aurora": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Aurora",
+     "pivot": [
+      0.0,
+      22.7,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "aurora"
+     ],
+     "starStage": 1
+    }
+   }
+  },
+  "md_garden_spire": {
+   "name": "Sky Garden Spire",
+   "family": "Green",
+   "rarity": "Celestial",
+   "signature": "spire_bloom",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "obj": "obj/md_garden_spire.obj",
+   "fbx": "fbx/md_garden_spire.fbx",
+   "objects": {
+    "md_garden_spire_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "coral",
+      "flower_pink",
+      "glass_dark",
+      "leaf",
+      "leaf_dark",
+      "leaf_light",
+      "mint",
+      "paving",
+      "sunny",
+      "teal",
+      "trim"
+     ],
+     "starStage": null
+    },
+    "md_garden_spire_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    },
+    "md_garden_spire_anim_Terrace1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Terrace1",
+     "pivot": [
+      0.0,
+      5.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "flower_pink",
+      "leaf",
+      "leaf_dark",
+      "leaf_light",
+      "wood",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "md_garden_spire_anim_Terrace2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Terrace2",
+     "pivot": [
+      0.0,
+      9.3,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "leaf",
+      "leaf_dark",
+      "leaf_light",
+      "sunny",
+      "trim",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "md_garden_spire_anim_Terrace3": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Terrace3",
+     "pivot": [
+      0.0,
+      13.6,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "flower_pink",
+      "leaf",
+      "leaf_dark",
+      "leaf_light",
+      "wood",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "md_garden_spire_anim_Terrace4": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Terrace4",
+     "pivot": [
+      0.0,
+      17.9,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "concrete",
+      "leaf",
+      "leaf_dark",
+      "leaf_light",
+      "sunny",
+      "trim",
+      "wood_dark"
+     ],
+     "starStage": null
+    },
+    "md_garden_spire_anim_Ribbon1": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Ribbon1",
+     "pivot": [
+      0.0,
+      1.2,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "ribbon"
+     ],
+     "starStage": 1
+    },
+    "md_garden_spire_anim_Ribbon2": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Ribbon2",
+     "pivot": [
+      0.0,
+      8.4,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "ribbon"
+     ],
+     "starStage": 1
+    },
+    "md_garden_spire_anim_Ribbon3": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Ribbon3",
+     "pivot": [
+      0.0,
+      15.6,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "ribbon"
+     ],
+     "starStage": 1
+    },
+    "md_garden_spire_stage2_extras": {
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_pink",
+      "leaf",
+      "metal",
+      "sunny",
+      "wood"
+     ],
+     "starStage": null
+    }
+   }
+  }
+ }
+}

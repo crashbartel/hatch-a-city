@@ -1,0 +1,440 @@
+{
+ "format": "hac-addon-m14-build/1",
+ "blender": "5.2.2 LTS",
+ "buildings": {
+  "mv_guild_tower": {
+   "objects": {
+    "mv_guild_tower_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       1.85,
+       12.069997787475586,
+       0.45
+      ],
+      "rule": "front end of the lucarne ridge on the tower roof (the pyramid top carries the finial and pennant)"
+     },
+     "rest_clearance": 0.48,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "iron"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  },
+  "mv_stone_keep": {
+   "objects": {
+    "mv_stone_keep_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       0.0,
+       10.600000381469727,
+       -1.01
+      ],
+      "rule": "front-centre merlon over the banner (bartizans have finials, the roof house has the flag)"
+     },
+     "rest_clearance": 0.48,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "iron"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  },
+  "mv_wizard_spire": {
+   "objects": {
+    "mv_wizard_spire_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       -2.275,
+       3.700000762939453,
+       -1.62
+      ],
+      "rule": "front end of the cottage ridge (the hat apex carries the star finial)"
+     },
+     "rest_clearance": 0.7533,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "iron"
+     ]
+    },
+    "mv_wizard_spire_m14_StarMobile": {
+     "piece": "StarMobile",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      0.2614,
+      15.85,
+      0.6043
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "spin": 1
+     },
+     "period": 18.0,
+     "phase": 0.0,
+     "clearance_min": 0.3485,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       -0.754,
+       15.833,
+       -0.411
+      ],
+      [
+       1.276,
+       16.314,
+       1.619
+      ]
+     ],
+     "tip_speed": 0.354,
+     "reach": 1.015,
+     "emissive": false,
+     "colours": [
+      "gold"
+     ]
+    }
+   },
+   "detail_ceiling": null
+  },
+  "mv_gatehouse_castle": {
+   "objects": {
+    "mv_gatehouse_castle_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       0.0,
+       9.299999237060547,
+       -0.68
+      ],
+      "rule": "front-centre merlon over the gate (tower cones have finials, the hip roof has the flag)"
+     },
+     "rest_clearance": 0.432,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "iron"
+     ]
+    },
+    "mv_gatehouse_castle_m14_Detail": {
+     "piece": "Detail",
+     "group": "Base",
+     "kind": "detail",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "hedge",
+      "iron",
+      "leaf_dark",
+      "porch_wood",
+      "stone_buff_dark",
+      "terracotta",
+      "timber"
+     ]
+    },
+    "mv_gatehouse_castle_m14_Pennant": {
+     "piece": "Pennant",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      -2.3,
+      17.005,
+      0.6
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "flutter": 25
+     },
+     "period": 7.1,
+     "phase": 0.0,
+     "clearance_exempt": [
+      {
+       "p": [
+        -2.3,
+        17.005,
+        0.6
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 0.12,
+       "h": [
+        -0.555,
+        0.445
+       ]
+      }
+     ],
+     "exception": "joint (contract 5e ruling 10): the gold sleeve round the pole; the pole and its finial ball between y 16.45 and 17.45 is left out of clearance_min, which is measured against everything else",
+     "clearance_min": 0.085,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       -2.38,
+       16.78,
+       0.238
+      ],
+      [
+       -1.401,
+       17.23,
+       0.962
+      ]
+     ],
+     "tip_speed": 0.492,
+     "reach": 0.9,
+     "emissive": false,
+     "colours": [
+      "banner_red",
+      "gold"
+     ]
+    }
+   },
+   "detail_ceiling": 560
+  },
+  "mv_skyhold_castle": {
+   "objects": {
+    "mv_skyhold_castle_m14_Mark": {
+     "piece": "Mark",
+     "group": "Base",
+     "kind": "mark",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "place": {
+      "roof": [
+       -1.24,
+       15.55000114440918,
+       -0.59
+      ],
+      "rule": "front-left corner merlon of the keep (the spire carries flag and star; the front-centre merlon was too close to the lantern stage for the ring)"
+     },
+     "rest_clearance": 0.275,
+     "emissive": false,
+     "colours": [
+      "gold",
+      "iron"
+     ]
+    },
+    "mv_skyhold_castle_m14_Detail": {
+     "piece": "Detail",
+     "group": "Base",
+     "kind": "detail",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "hedge",
+      "iron",
+      "leaf_dark",
+      "porch_wood",
+      "stone_buff_dark"
+     ]
+    },
+    "mv_skyhold_castle_m14_DetailLights": {
+     "piece": "DetailLights",
+     "group": "stage1_lights",
+     "kind": "detail",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ]
+    },
+    "mv_skyhold_castle_m14_PennantKeep": {
+     "piece": "PennantKeep",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      0.1,
+      22.075,
+      0.75
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "flutter": 25
+     },
+     "period": 7.0,
+     "phase": 0.0,
+     "clearance_exempt": [
+      {
+       "p": [
+        0.1,
+        22.075,
+        0.75
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 0.08,
+       "h": [
+        -1.075,
+        1.625
+       ]
+      }
+     ],
+     "exception": "joint (contract 5e ruling 10): the gold sleeve round the pole; the pole between y 21.00 and 23.70 is left out of clearance_min, which is measured against everything else",
+     "clearance_min": 0.23,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       0.01,
+       21.85,
+       0.388
+      ],
+      [
+       0.999,
+       22.3,
+       1.112
+      ]
+     ],
+     "tip_speed": 0.499,
+     "reach": 0.9,
+     "emissive": false,
+     "colours": [
+      "banner_red",
+      "gold"
+     ]
+    },
+    "mv_skyhold_castle_m14_PennantTowerPole": {
+     "piece": "PennantTowerPole",
+     "group": "Base",
+     "kind": "static",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "gold"
+     ]
+    },
+    "mv_skyhold_castle_m14_PennantTower": {
+     "piece": "PennantTower",
+     "group": "Motion",
+     "kind": "motion",
+     "pivot": [
+      1.8,
+      13.625,
+      2.3
+     ],
+     "axis": [
+      0,
+      1,
+      0
+     ],
+     "motion": {
+      "flutter": 25
+     },
+     "period": 7.6,
+     "phase": 0.37,
+     "clearance_exempt": [
+      {
+       "p": [
+        1.8,
+        13.625,
+        2.3
+       ],
+       "d": [
+        0,
+        1,
+        0
+       ],
+       "r": 0.07,
+       "h": [
+        -1.125,
+        0.385
+       ]
+      }
+     ],
+     "exception": "joint (contract 5e ruling 10): the gold sleeve round the pole; the pole between y 12.50 and 14.01 is left out of clearance_min, which is measured against everything else",
+     "clearance_min": 0.126,
+     "clearance_phases": 16,
+     "swept_bbox": [
+      [
+       1.72,
+       13.4,
+       1.938
+      ],
+      [
+       2.699,
+       13.85,
+       2.662
+      ]
+     ],
+     "tip_speed": 0.459,
+     "reach": 0.9,
+     "emissive": false,
+     "colours": [
+      "banner_red",
+      "gold"
+     ]
+    }
+   },
+   "detail_ceiling": 440
+  }
+ }
+}

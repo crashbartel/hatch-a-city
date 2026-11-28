@@ -1,0 +1,1426 @@
+{
+ "format": "hac-addon-m14/1",
+ "set": "industrial_m14d",
+ "theme": "industrial",
+ "mesh_id_prefix": "rbxasset://HAC/industrial_m14d/",
+ "generator": "art/blender/hac_industrial_m14d.py + art/blender/hac_m14d_ad3_kit.py (+ art/blender/hac_industrial_v1.py and art/blender/hac_suburban_kit.py read-only; Blender 5.2.2 LTS)",
+ "axes": "as v1 (Roblox axes, studs, front -Z, origin bottom centre; vertices carry the offsets, every Part sits at the template's identity CFrame like the v1 parts)",
+ "texture": "the template's own Base TextureId (the v1 palette rbxasset://HAC/industrial_v1/hac_industrial_palette.png; snow swap works as for the Base)",
+ "copy": "art/export/industrial_m14d/rbxmesh/*.mesh into <Studio content>/HAC/industrial_m14d/ (no palette copy: add-ons use the template's Base texture)",
+ "palette_columns": "v1 palette of industrial_v1 (columns unchanged; no new colour)",
+ "partNames": "group Base / stage1_lights / stage2_extras: Part 'M14_<piece>'; group Motion: Part '<piece>' in the new child Model 'Motion' (PivotOffset = pivot)",
+ "ruling": "contract 5d: detail targets cut by 20 %% and used as ceilings; marks outside the rarity budgets",
+ "markShapes": {
+  "ruling": "director 2026-11-20: marks at TWICE D5's size (Legendary 1.2 tall, Mythic 1.6, Celestial 2.0); orb, spindle and ring exactly as AD1's markShapes (art/export/suburban_m14d/manifest.json)",
+  "Legendary": "orb UV sphere 6 x 4 (36 tris), radius 0.36, centre 0.84 above the roof point, gold; spindle = open octagonal cone (8 tris), radius 0.12 at its base buried 0.30 below the roof point, apex at the orb centre, dark metal; 1.20 tall; 44 tris",
+  "Mythic": "the Legendary orb + spindle with the orb centre 1.24 above the roof point, plus a ring of 6 segments with a triangular section (36 tris; radius 0.42 to 0.60; 0.088 thick) round the orb centre, tilted 20 degrees about X (rot_xyz(x=20), as AD1), dark metal; 1.60 tall; 80 tris",
+  "Celestial": "star crown, contract 5e ruling 1 (AD4's recipe as built on mv_skyhold_castle): spindle = open octagonal cone (8 tris), radius 0.12, base buried 0.30, apex at 1.66 (the star centre); orb UV sphere 6 x 4 (36 tris), radius 0.36, centre 1.00; the Mythic ring (radius 0.42 to 0.60, 0.088 thick, 6 segments, 36 tris) round the orb, tilted 20 degrees toward the front; star = 20-triangle five-point bipyramid facing the front, one point up, centre 1.66, points at radius 0.34, inner corners 0.153, front and back tips at +-0.14; 2.00 tall; 100 tris",
+  "colours": "contract 5e ruling 2: orb and star in the theme's gold; spindle and ring in the darkest metal of the theme palette that contrasts with that gold (Victorian vc_gold / vc_iron, Industrial mustard / steel_black)"
+ },
+ "exceptions": {},
+ "buildings": {
+  "in_gasworks_studio": {
+   "name": "Gasworks Studio Lofts",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 2388,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     13.61,
+     3.6
+    ]
+   ],
+   "top": 13.61,
+   "objects": {
+    "in_gasworks_studio_m14_Mark": {
+     "mesh": "in_gasworks_studio_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 44,
+     "verts": 110,
+     "bbox": [
+      [
+       0.588,
+       10.77,
+       1.09
+      ],
+      [
+       1.212,
+       12.27,
+       1.81
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      232,
+      178,
+      58
+     ],
+     "colours": [
+      "mustard",
+      "steel_black"
+     ]
+    }
+   },
+   "tris_detail": 0,
+   "ceiling_detail": 0,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_static": 0,
+   "tris_after": 2388,
+   "mark": {
+    "roofPoint": [
+     0.9,
+     11.07,
+     1.45
+    ],
+    "roofY": 11.07,
+    "topY": 12.27,
+    "where": "on the concrete roof of the glass drum, toward its back and to the left of the steam vent as the camera sees it (round 2: the first seat hid the orb behind the front frame column and its mustard cap; the six frame columns carry mustard caps)",
+    "at_bl": [
+     0.9,
+     -1.45,
+     11.070022583007812
+    ],
+    "height": 1.1999999999999993
+   }
+  },
+  "in_concrete_library": {
+   "name": "Concrete Library",
+   "rarity": "Legendary",
+   "budget": 2400,
+   "tris_v1": 1636,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     13.95,
+     3.6
+    ]
+   ],
+   "top": 13.95,
+   "objects": {
+    "in_concrete_library_m14_Detail": {
+     "mesh": "in_concrete_library_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "part": "M14_Detail",
+     "kind": "detail",
+     "tris": 180,
+     "verts": 366,
+     "bbox": [
+      [
+       -3.593,
+       0.85,
+       -1.58
+      ],
+      [
+       2.35,
+       11.3,
+       3.2
+      ]
+     ],
+     "size": [
+      5.943,
+      10.45,
+      4.78
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      155,
+      147,
+      135
+     ],
+     "colours": [
+      "concrete_dark",
+      "concrete_raw",
+      "copper",
+      "glass_sky",
+      "steel_black"
+     ]
+    },
+    "in_concrete_library_m14_Mark": {
+     "mesh": "in_concrete_library_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 44,
+     "verts": 110,
+     "bbox": [
+      [
+       -2.812,
+       12.35,
+       2.24
+      ],
+      [
+       -2.188,
+       13.85,
+       2.96
+      ]
+     ],
+     "size": [
+      0.624,
+      1.5,
+      0.72
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      232,
+      178,
+      58
+     ],
+     "colours": [
+      "mustard",
+      "steel_black"
+     ]
+    },
+    "in_concrete_library_m14_DetailLights": {
+     "mesh": "in_concrete_library_m14_DetailLights.mesh",
+     "group": "stage1_lights",
+     "piece": "DetailLights",
+     "part": "M14_DetailLights",
+     "kind": "detail",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -3.568,
+       5.05,
+       -0.225
+      ],
+      [
+       -3.528,
+       6.35,
+       1.125
+      ]
+     ],
+     "size": [
+      0.04,
+      1.3,
+      1.35
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "in_concrete_library_m14_DetailExtras": {
+     "mesh": "in_concrete_library_m14_DetailExtras.mesh",
+     "group": "stage2_extras",
+     "piece": "DetailExtras",
+     "part": "M14_DetailExtras",
+     "kind": "detail",
+     "tris": 88,
+     "verts": 216,
+     "bbox": [
+      [
+       -1.55,
+       0.85,
+       2.94
+      ],
+      [
+       2.3,
+       1.55,
+       3.36
+      ]
+     ],
+     "size": [
+      3.85,
+      0.7,
+      0.42
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      155,
+      147,
+      135
+     ],
+     "colours": [
+      "concrete_dark",
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark"
+     ]
+    }
+   },
+   "tris_detail": 280,
+   "ceiling_detail": 440,
+   "tris_mark": 44,
+   "tris_motion": 0,
+   "tris_motion_static": 0,
+   "tris_after": 1916,
+   "mark": {
+    "roofPoint": [
+     -2.5,
+     12.65,
+     2.6
+    ],
+    "roofY": 12.65,
+    "topY": 13.85,
+    "where": "on the round stair drum (the slab tower is the building's top: no room above it)",
+    "at_bl": [
+     -2.5,
+     -2.6,
+     12.649978637695312
+    ],
+    "height": 1.1999999999999993
+   }
+  },
+  "in_smokestack_foundry": {
+   "name": "Smokestack Foundry",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 2080,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     18.34,
+     3.6
+    ]
+   ],
+   "top": 18.34,
+   "objects": {
+    "in_smokestack_foundry_m14_Detail": {
+     "mesh": "in_smokestack_foundry_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "part": "M14_Detail",
+     "kind": "detail",
+     "tris": 396,
+     "verts": 828,
+     "bbox": [
+      [
+       -3.27,
+       0.2,
+       -2.48
+      ],
+      [
+       3.392,
+       15.2,
+       2.648
+      ]
+     ],
+     "size": [
+      6.662,
+      15.0,
+      5.128
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      232,
+      178,
+      58
+     ],
+     "colours": [
+      "mustard",
+      "porch_wood",
+      "steel_black",
+      "wood_dark"
+     ]
+    },
+    "in_smokestack_foundry_m14_Mark": {
+     "mesh": "in_smokestack_foundry_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 80,
+     "verts": 192,
+     "bbox": [
+      [
+       -2.1,
+       9.68,
+       -1.488
+      ],
+      [
+       -0.9,
+       11.58,
+       -0.512
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      232,
+      178,
+      58
+     ],
+     "colours": [
+      "mustard",
+      "steel_black"
+     ]
+    },
+    "in_smokestack_foundry_m14_TurbineMount": {
+     "mesh": "in_smokestack_foundry_m14_TurbineMount.mesh",
+     "group": "Base",
+     "piece": "TurbineMount",
+     "part": "M14_TurbineMount",
+     "kind": "motion_static",
+     "tris": 20,
+     "verts": 36,
+     "bbox": [
+      [
+       0.58,
+       9.93,
+       0.446
+      ],
+      [
+       0.82,
+       10.2,
+       0.654
+      ]
+     ],
+     "size": [
+      0.24,
+      0.27,
+      0.208
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      47,
+      52,
+      60
+     ],
+     "colours": [
+      "steel_black"
+     ]
+    },
+    "in_smokestack_foundry_m14_DetailExtras": {
+     "mesh": "in_smokestack_foundry_m14_DetailExtras.mesh",
+     "group": "stage2_extras",
+     "piece": "DetailExtras",
+     "part": "M14_DetailExtras",
+     "kind": "detail",
+     "tris": 96,
+     "verts": 192,
+     "bbox": [
+      [
+       -2.683,
+       0.24,
+       -2.533
+      ],
+      [
+       -1.217,
+       0.74,
+       -2.017
+      ]
+     ],
+     "size": [
+      1.467,
+      0.5,
+      0.517
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      47,
+      52,
+      60
+     ],
+     "colours": [
+      "steel_black",
+      "steel_grey"
+     ]
+    },
+    "in_smokestack_foundry_m14_VentTurbine": {
+     "mesh": "in_smokestack_foundry_m14_VentTurbine.mesh",
+     "group": "Motion",
+     "piece": "VentTurbine",
+     "part": "VentTurbine",
+     "kind": "motion",
+     "tris": 54,
+     "verts": 144,
+     "bbox": [
+      [
+       0.49,
+       10.29,
+       0.307
+      ],
+      [
+       1.12,
+       10.86,
+       0.793
+      ]
+     ],
+     "size": [
+      0.63,
+      0.57,
+      0.486
+     ],
+     "pivot": [
+      0.7,
+      10.29,
+      0.55
+     ],
+     "emissive": false,
+     "color": [
+      194,
+      187,
+      175
+     ],
+     "colours": [
+      "concrete_raw",
+      "mustard",
+      "steel_grey"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "spin": 2
+     },
+     "period": 12.0,
+     "phaseShift": 0.0,
+     "tipRadius": 0.421,
+     "swept_bbox": [
+      [
+       0.28,
+       10.29,
+       0.13
+      ],
+      [
+       1.12,
+       10.86,
+       0.97
+      ]
+     ],
+     "clearance_min": 0.09,
+     "clearance_min_64": 0.09,
+     "reach": 0.421,
+     "tipSpeedMax": 0.441
+    }
+   },
+   "tris_detail": 492,
+   "ceiling_detail": 560,
+   "tris_mark": 80,
+   "tris_motion": 54,
+   "tris_motion_static": 20,
+   "tris_after": 2646,
+   "mark": {
+    "roofPoint": [
+     -1.5,
+     9.98,
+     -1.0
+    ],
+    "roofY": 9.98,
+    "topY": 11.58,
+    "where": "on the front-left corner of the glass box roof (the chimney tops carry the steam)",
+    "at_bl": [
+     -1.5,
+     1.0,
+     9.979995727539062
+    ],
+    "height": 1.5999999999999996
+   }
+  },
+  "in_crane_yard": {
+   "name": "Crane Yard Park",
+   "rarity": "Mythic",
+   "budget": 3200,
+   "tris_v1": 1440,
+   "collisionBox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.5,
+     3.65
+    ]
+   ],
+   "top": 17.5,
+   "objects": {
+    "in_crane_yard_m14_AnemometerMast": {
+     "mesh": "in_crane_yard_m14_AnemometerMast.mesh",
+     "group": "Base",
+     "piece": "AnemometerMast",
+     "part": "M14_AnemometerMast",
+     "kind": "motion_static",
+     "tris": 24,
+     "verts": 48,
+     "bbox": [
+      [
+       -3.0,
+       16.29,
+       0.6
+      ],
+      [
+       -2.7,
+       16.9,
+       0.9
+      ]
+     ],
+     "size": [
+      0.3,
+      0.61,
+      0.3
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      47,
+      52,
+      60
+     ],
+     "colours": [
+      "steel_black"
+     ]
+    },
+    "in_crane_yard_m14_Detail": {
+     "mesh": "in_crane_yard_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "part": "M14_Detail",
+     "kind": "detail",
+     "tris": 476,
+     "verts": 996,
+     "bbox": [
+      [
+       -3.545,
+       0.185,
+       -3.55
+      ],
+      [
+       3.48,
+       16.775,
+       3.55
+      ]
+     ],
+     "size": [
+      7.025,
+      16.59,
+      7.1
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      140,
+      58,
+      45
+     ],
+     "colours": [
+      "brick_deep",
+      "brick_red",
+      "mustard",
+      "roof_charcoal",
+      "steel_black",
+      "steel_grey",
+      "teal",
+      "wood_dark"
+     ]
+    },
+    "in_crane_yard_m14_Mark": {
+     "mesh": "in_crane_yard_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 80,
+     "verts": 190,
+     "bbox": [
+      [
+       -3.0,
+       5.7,
+       1.812
+      ],
+      [
+       -1.8,
+       7.6,
+       2.788
+      ]
+     ],
+     "size": [
+      1.2,
+      1.9,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      232,
+      178,
+      58
+     ],
+     "colours": [
+      "mustard",
+      "steel_black"
+     ]
+    },
+    "in_crane_yard_m14_DetailLights": {
+     "mesh": "in_crane_yard_m14_DetailLights.mesh",
+     "group": "stage1_lights",
+     "piece": "DetailLights",
+     "part": "M14_DetailLights",
+     "kind": "detail",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       1.08,
+       0.95,
+       -0.11
+      ],
+      [
+       1.22,
+       1.05,
+       -0.01
+      ]
+     ],
+     "size": [
+      0.14,
+      0.1,
+      0.1
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "in_crane_yard_m14_DetailExtras": {
+     "mesh": "in_crane_yard_m14_DetailExtras.mesh",
+     "group": "stage2_extras",
+     "piece": "DetailExtras",
+     "part": "M14_DetailExtras",
+     "kind": "detail",
+     "tris": 136,
+     "verts": 312,
+     "bbox": [
+      [
+       -1.928,
+       0.23,
+       -3.395
+      ],
+      [
+       1.273,
+       0.86,
+       -0.028
+      ]
+     ],
+     "size": [
+      3.201,
+      0.63,
+      3.367
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "colours": [
+      "flower_pink",
+      "flower_yellow",
+      "hedge",
+      "leaf_dark",
+      "porch_wood",
+      "steel_black",
+      "teal"
+     ]
+    },
+    "in_crane_yard_m14_Anemometer": {
+     "mesh": "in_crane_yard_m14_Anemometer.mesh",
+     "group": "Motion",
+     "piece": "Anemometer",
+     "part": "Anemometer",
+     "kind": "motion",
+     "tris": 62,
+     "verts": 150,
+     "bbox": [
+      [
+       -3.405,
+       16.946,
+       0.08
+      ],
+      [
+       -2.245,
+       17.154,
+       1.129
+      ]
+     ],
+     "size": [
+      1.16,
+      0.208,
+      1.049
+     ],
+     "pivot": [
+      -2.85,
+      17.05,
+      0.75
+     ],
+     "emissive": false,
+     "color": [
+      232,
+      178,
+      58
+     ],
+     "colours": [
+      "mustard",
+      "steel_black"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "spin": 1
+     },
+     "period": 10.0,
+     "phaseShift": 0.0,
+     "tipRadius": 0.672,
+     "swept_bbox": [
+      [
+       -3.522,
+       16.946,
+       0.078
+      ],
+      [
+       -2.178,
+       17.154,
+       1.422
+      ]
+     ],
+     "clearance_min": 0.085,
+     "clearance_min_64": 0.085,
+     "reach": 0.672,
+     "tipSpeedMax": 0.422
+    }
+   },
+   "tris_detail": 624,
+   "ceiling_detail": 800,
+   "tris_mark": 80,
+   "tris_motion": 62,
+   "tris_motion_static": 24,
+   "tris_after": 2150,
+   "mark": {
+    "roofPoint": [
+     -2.4,
+     6.0,
+     2.3
+    ],
+    "roofY": 6.0,
+    "topY": 7.6,
+    "where": "on the depot's gable ridge (the girder top is 1.2 below the beacon top: no room for the 1.6-tall mark there); round 2: slid 1.2 along the ridge toward the back gable end, clear of the hanging basket, in the gantry's open frame",
+    "at_bl": [
+     -2.4,
+     -2.3,
+     6.0
+    ],
+    "height": 1.5999999999999996
+   }
+  },
+  "in_monolith_powerhouse": {
+   "name": "Monolith Powerhouse",
+   "rarity": "Celestial",
+   "budget": 4200,
+   "tris_v1": 2786,
+   "collisionBox": [
+    [
+     -3.671,
+     0.0,
+     -3.688
+    ],
+    [
+     3.691,
+     23.725,
+     3.6
+    ]
+   ],
+   "top": 23.725,
+   "objects": {
+    "in_monolith_powerhouse_m14_BeaconMount": {
+     "mesh": "in_monolith_powerhouse_m14_BeaconMount.mesh",
+     "group": "Base",
+     "piece": "BeaconMount",
+     "part": "M14_BeaconMount",
+     "kind": "motion_static",
+     "tris": 20,
+     "verts": 36,
+     "bbox": [
+      [
+       -0.52,
+       18.3,
+       -0.25
+      ],
+      [
+       0.52,
+       18.36,
+       0.65
+      ]
+     ],
+     "size": [
+      1.04,
+      0.06,
+      0.901
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      47,
+      52,
+      60
+     ],
+     "colours": [
+      "steel_black"
+     ]
+    },
+    "in_monolith_powerhouse_m14_Detail": {
+     "mesh": "in_monolith_powerhouse_m14_Detail.mesh",
+     "group": "Base",
+     "piece": "Detail",
+     "part": "M14_Detail",
+     "kind": "detail",
+     "tris": 456,
+     "verts": 852,
+     "bbox": [
+      [
+       -3.362,
+       4.2,
+       -2.512
+      ],
+      [
+       3.362,
+       21.98,
+       2.912
+      ]
+     ],
+     "size": [
+      6.725,
+      17.78,
+      5.425
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      208,
+      122,
+      85
+     ],
+     "colours": [
+      "brick_light",
+      "steel_black"
+     ]
+    },
+    "in_monolith_powerhouse_m14_Mark": {
+     "mesh": "in_monolith_powerhouse_m14_Mark.mesh",
+     "group": "Base",
+     "piece": "Mark",
+     "part": "M14_Mark",
+     "kind": "mark",
+     "tris": 100,
+     "verts": 260,
+     "bbox": [
+      [
+       -2.5,
+       14.6,
+       -1.638
+      ],
+      [
+       -1.3,
+       16.9,
+       -0.662
+      ]
+     ],
+     "size": [
+      1.2,
+      2.3,
+      0.977
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      232,
+      178,
+      58
+     ],
+     "colours": [
+      "mustard",
+      "steel_black"
+     ]
+    },
+    "in_monolith_powerhouse_m14_TurbineMount": {
+     "mesh": "in_monolith_powerhouse_m14_TurbineMount.mesh",
+     "group": "Base",
+     "piece": "TurbineMount",
+     "part": "M14_TurbineMount",
+     "kind": "motion_static",
+     "tris": 20,
+     "verts": 36,
+     "bbox": [
+      [
+       -1.12,
+       11.35,
+       -1.884
+      ],
+      [
+       -0.88,
+       11.62,
+       -1.676
+      ]
+     ],
+     "size": [
+      0.24,
+      0.27,
+      0.208
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "color": [
+      47,
+      52,
+      60
+     ],
+     "colours": [
+      "steel_black"
+     ]
+    },
+    "in_monolith_powerhouse_m14_DetailLights": {
+     "mesh": "in_monolith_powerhouse_m14_DetailLights.mesh",
+     "group": "stage1_lights",
+     "piece": "DetailLights",
+     "part": "M14_DetailLights",
+     "kind": "detail",
+     "tris": 72,
+     "verts": 126,
+     "bbox": [
+      [
+       -2.025,
+       2.02,
+       2.1
+      ],
+      [
+       2.025,
+       8.975,
+       2.215
+      ]
+     ],
+     "size": [
+      4.05,
+      6.955,
+      0.115
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "in_monolith_powerhouse_m14_Beacon": {
+     "mesh": "in_monolith_powerhouse_m14_Beacon.mesh",
+     "group": "Motion",
+     "piece": "Beacon",
+     "part": "Beacon",
+     "kind": "motion",
+     "tris": 60,
+     "verts": 120,
+     "bbox": [
+      [
+       -0.67,
+       18.48,
+       -0.285
+      ],
+      [
+       0.67,
+       18.62,
+       0.685
+      ]
+     ],
+     "size": [
+      1.34,
+      0.14,
+      0.97
+     ],
+     "pivot": [
+      0.0,
+      18.55,
+      0.2
+     ],
+     "emissive": true,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "spin": 1
+     },
+     "period": 10.0,
+     "phaseShift": 0.0,
+     "tipRadius": 0.677,
+     "swept_bbox": [
+      [
+       -0.677,
+       18.48,
+       -0.477
+      ],
+      [
+       0.677,
+       18.62,
+       0.877
+      ]
+     ],
+     "clearance_min": 0.09,
+     "clearance_min_64": 0.09,
+     "reach": 0.677,
+     "tipSpeedMax": 0.425
+    },
+    "in_monolith_powerhouse_m14_VentTurbine": {
+     "mesh": "in_monolith_powerhouse_m14_VentTurbine.mesh",
+     "group": "Motion",
+     "piece": "VentTurbine",
+     "part": "VentTurbine",
+     "kind": "motion",
+     "tris": 54,
+     "verts": 144,
+     "bbox": [
+      [
+       -1.21,
+       11.71,
+       -2.023
+      ],
+      [
+       -0.58,
+       12.28,
+       -1.537
+      ]
+     ],
+     "size": [
+      0.63,
+      0.57,
+      0.486
+     ],
+     "pivot": [
+      -1.0,
+      11.71,
+      -1.78
+     ],
+     "emissive": false,
+     "color": [
+      194,
+      187,
+      175
+     ],
+     "colours": [
+      "concrete_raw",
+      "mustard",
+      "steel_grey"
+     ],
+     "axis": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "motions": {
+      "spin": 2
+     },
+     "period": 12.0,
+     "phaseShift": 0.37,
+     "tipRadius": 0.421,
+     "swept_bbox": [
+      [
+       -1.42,
+       11.71,
+       -2.2
+      ],
+      [
+       -0.58,
+       12.28,
+       -1.36
+      ]
+     ],
+     "clearance_min": 0.09,
+     "clearance_min_64": 0.09,
+     "reach": 0.421,
+     "tipSpeedMax": 0.441
+    }
+   },
+   "tris_detail": 528,
+   "ceiling_detail": 720,
+   "tris_mark": 100,
+   "tris_motion": 114,
+   "tris_motion_static": 40,
+   "tris_after": 3468,
+   "mark": {
+    "roofPoint": [
+     -1.9,
+     14.9,
+     -1.15
+    ],
+    "roofY": 14.9,
+    "topY": 16.9,
+    "where": "on the front corner of the lower crown tier's concrete cap that the line-up camera sees past the chimneys (the spire carries the lit finial and the beacon; the chimney tops carry steam); round 2: moved 0.35 out and 0.25 forward to the cap's outer corner, so the star and orb stand against the sky instead of the amber glass of the upper tier",
+    "at_bl": [
+     -1.9,
+     1.15,
+     14.899993896484375
+    ],
+    "height": 2.0
+   }
+  }
+ },
+ "order": [
+  "in_gasworks_studio",
+  "in_concrete_library",
+  "in_smokestack_foundry",
+  "in_crane_yard",
+  "in_monolith_powerhouse"
+ ],
+ "v1Guard": {
+  "files": 112,
+  "sha256": {
+   "art/blender/hac_industrial_v1.blend": "23ce6717145b270499a9e65017d6ad233cb9484ab897f8ae7112d582786593cd",
+   "art/blender/hac_industrial_v1.py": "7c3101bb92f7c84e88114eb17a96ec52eb0a4fee8bb1f202a05454efc0feff0c",
+   "art/blender/hac_industrial_v2.py": "b77b33ef4dc42da338a0714b7b5e79ad762827aada862aa1c8a20675dc8f6cd0",
+   "art/blender/hac_suburban_kit.py": "2c8682942a8fab3a9506bd310170200b919e460c93c98abd637c158ab557580f",
+   "art/export/industrial_v1/fbx/in_boiler_house.fbx": "e9820a64cb0403fa62789ef991c709fb8d194f59586db47a6cfebe8ff78841ca",
+   "art/export/industrial_v1/fbx/in_brick_workshop.fbx": "740591fcbe9ea0eee5b511330da4ee845ff301e8504b31f11ab3998459eee904",
+   "art/export/industrial_v1/fbx/in_concrete_library.fbx": "8fe66255e4056a65ced19667c6e6b5f8b73c027a5a8db5cbc25458e42e619312",
+   "art/export/industrial_v1/fbx/in_crane_yard.fbx": "92eae19c5baa37dce8723bb7dcab5bbf12c58f7d0aa1d24a09fa07e94b3183cb",
+   "art/export/industrial_v1/fbx/in_gasworks_studio.fbx": "b1d6a8eb0c90a351663fc93c76c6fd13faf3b99f55c1fffe90db3be97ed97167",
+   "art/export/industrial_v1/fbx/in_loading_dock.fbx": "8bb16b0f617582caf552b9d819eb95d975cc2255938ec3eac26e806be8411667",
+   "art/export/industrial_v1/fbx/in_monolith_powerhouse.fbx": "1a8b762ca7705b69db9b270c0b481341d46bac65a4da93668310d2a1065f92a3",
+   "art/export/industrial_v1/fbx/in_sawtooth_factory.fbx": "d354d4f0103b2653e05c970be8445e114debc23c4711eb053b237d6a7fc892b1",
+   "art/export/industrial_v1/fbx/in_smokestack_foundry.fbx": "e4df4b7f27b97f4d34b88155312718afeb2758fa0f7f23f59350d4d1fdf1b1ac",
+   "art/export/industrial_v1/fbx/in_water_tower_lofts.fbx": "9528360be9aa5c6271dc955dad30358208c429ee795b7dda0e7bdb8473d3ea4f",
+   "art/export/industrial_v1/hac_industrial_palette.png": "6e387dfab7d610fda1dfb3c74fe16ba62393d0484f20098c3aeaad3233d1e93b",
+   "art/export/industrial_v1/hac_industrial_palette_snow.png": "c25972ec38d630601256676e460bf106bfd2c1d67b50e8e4f0ac87901be35ea7",
+   "art/export/industrial_v1/industrial_build.json": "d05fec87834846c554c4e476a157cfa31d1bf8377ed3d805c071607a755f62bc",
+   "art/export/industrial_v1/manifest.json": "afaf33a51677a6faab9e42f2bda10eeef1ab17bbbf8f4bc47349a9b524ec5eec",
+   "art/export/industrial_v1/obj/in_boiler_house.mtl": "ad2749948624956391bd5723c0541c24656e548619066e658252413481f2653e",
+   "art/export/industrial_v1/obj/in_boiler_house.obj": "8dd718931b49e19acc70555c5ae44e755feb14c276f4af994baca910b1d472ae",
+   "art/export/industrial_v1/obj/in_brick_workshop.mtl": "b759593810ff83c4439ce793aba0f72d89fd7ba0144b6f5e8540cbf10e50d15a",
+   "art/export/industrial_v1/obj/in_brick_workshop.obj": "87e765d748afe1a1a22ace94218c625b3f8c6d03fd5ffe9a6c05507f55f082b0",
+   "art/export/industrial_v1/obj/in_concrete_library.mtl": "624b6fe9f6e0ec2e38c561ee7857ac1045a6d9845b659aaf4f1021352cecc5ce",
+   "art/export/industrial_v1/obj/in_concrete_library.obj": "e802df65e6319c3b01c7243d0bc0b2c6c3cb5159c89a5d32e4efc4487ca4c8e4",
+   "art/export/industrial_v1/obj/in_crane_yard.mtl": "4d3858706eb1108beb05abfe171c4f32760061d8fab159da1ef7bc447e38bae5",
+   "art/export/industrial_v1/obj/in_crane_yard.obj": "0568bd66233092446c05f00e5e85dee601edf5e1323d3ff175292e706363f43d",
+   "art/export/industrial_v1/obj/in_gasworks_studio.mtl": "d8a463881573efccae8603e8d97e569663086e7bbd36a6039056e688875ba9b6",
+   "art/export/industrial_v1/obj/in_gasworks_studio.obj": "696c1950e22fe9ddc4f2e07fcec0711533c3e6fc81ecc89b1edc1ff4c848ba85",
+   "art/export/industrial_v1/obj/in_loading_dock.mtl": "29896777d09e2a6be8eb9df825a5efbb19ceb23622f82960a6a74863f8792e2f",
+   "art/export/industrial_v1/obj/in_loading_dock.obj": "9ae1d5fa63daee4eb47ec78d127bf5860d40e2556ee1810f7baaa7d09bfb380a",
+   "art/export/industrial_v1/obj/in_monolith_powerhouse.mtl": "c772fbba0d7c79176261d82af3ac6896e501dd3ea220d9518c2e43e747356292",
+   "art/export/industrial_v1/obj/in_monolith_powerhouse.obj": "4b9212d789740a83e8d261ca138cd57ffa78f74bfbb3089d27144b7379dbbde2",
+   "art/export/industrial_v1/obj/in_sawtooth_factory.mtl": "7f6419ed079f4e8e3abfdb50d540741aca71e83e4a2cfb25cccbb6719d00e680",
+   "art/export/industrial_v1/obj/in_sawtooth_factory.obj": "f6ae221364df7f640b4142fc124dbee15d4901fa5c8ad0defe0ebd844d7ec0cb",
+   "art/export/industrial_v1/obj/in_smokestack_foundry.mtl": "29af07138e333b508021921ade95f67381e8dc4e815b0b24f675f2f5e09409c2",
+   "art/export/industrial_v1/obj/in_smokestack_foundry.obj": "9ce846683be72cf03ef22f88fc321160ebe9654fad729486a4df79194a330a36",
+   "art/export/industrial_v1/obj/in_water_tower_lofts.mtl": "dfb56c671e054cc532890cc0cbf070cd6bb1cafb45453d7fe6594a09aea61edb",
+   "art/export/industrial_v1/obj/in_water_tower_lofts.obj": "49c0c8e25cbd80f958c62a28eee122bd01cd319331cd3b09b29661113efb5954",
+   "art/export/industrial_v1/rbxmesh/in_boiler_house_Base.mesh": "35fe4296dc8bde6bcd05e1da1d8fdbeb6b7f28951d4cd6b4f3baafc1f83efb4a",
+   "art/export/industrial_v1/rbxmesh/in_boiler_house_stage1_lights.mesh": "5e6105e11334ae177921e42d00bad79c99bb083e47f78617e3e1d9c8fc0d36d4",
+   "art/export/industrial_v1/rbxmesh/in_boiler_house_stage2_extras.mesh": "f03475db61de7b38097494b70cf721fa89b1b1468bd3f44bb4b1df3eae04ea6c",
+   "art/export/industrial_v1/rbxmesh/in_boiler_house_stage3_resident.mesh": "02e958389a4398d8242b8754206f66e7e91655f319a8b34be1d1070d886a46b8",
+   "art/export/industrial_v1/rbxmesh/in_brick_workshop_Base.mesh": "8c6f638c879fcfabe9d0f0d3d0cbbeba087c3086c582b3ce6a56a9255b3addc6",
+   "art/export/industrial_v1/rbxmesh/in_brick_workshop_stage1_lights.mesh": "5de7ad9ae850d36b8f50ba173a57ef1b38a3080750e7c1333fb4b07fb96dc935",
+   "art/export/industrial_v1/rbxmesh/in_brick_workshop_stage2_extras.mesh": "532d2650dac60d1f675eb817349acc1d7bb239aa3a39acbb9adb10df2f230a3f",
+   "art/export/industrial_v1/rbxmesh/in_brick_workshop_stage3_resident.mesh": "174efe884553f0dce917ec750f4a63a776e27496b9774504ccd12f64d2687ffb",
+   "art/export/industrial_v1/rbxmesh/in_concrete_library_Base.mesh": "721f9624851b5beda800b20f76752af9109e746ebf73b8445f57f855f6b3efd7",
+   "art/export/industrial_v1/rbxmesh/in_concrete_library_stage1_lights.mesh": "d8419dc80e8553ffea3ab8a9b6353fabfd8b6dd2dceae7f01eaf436150495325",
+   "art/export/industrial_v1/rbxmesh/in_concrete_library_stage2_extras.mesh": "a60e84ad04c32ea26558d6ef086a397e412afc1404d09769920ff487014b28a1",
+   "art/export/industrial_v1/rbxmesh/in_concrete_library_stage3_resident.mesh": "74c49ecca844d7c2fcf125115d59a7186c70310f05d73b031da85641b43de8bf",
+   "art/export/industrial_v1/rbxmesh/in_crane_yard_Base.mesh": "3487b8d6582a4cfc736d4bdbec74f773793260f75122e54f1f902a116dceaea2",
+   "art/export/industrial_v1/rbxmesh/in_crane_yard_stage1_lights.mesh": "29941ed9afdf7fb5d4fef0e6e472b0c8a5d5aa4a8dd9d3ad1f67577a0f4b3c0a",
+   "art/export/industrial_v1/rbxmesh/in_crane_yard_stage2_extras.mesh": "64507bb51e6e69a55f4c6c0ffca4674ebab6fc9853029affecddc0352bb4643e",
+   "art/export/industrial_v1/rbxmesh/in_crane_yard_stage3_resident.mesh": "4159d22a2aae8112f47362bbe4e0db498873aeba3e75a827f9f27d7b6584fbc0",
+   "art/export/industrial_v1/rbxmesh/in_gasworks_studio_Base.mesh": "4ca769459716a7255ee3ff56b374c315943c1a7cd6045caeb1ee25087db41a74",
+   "art/export/industrial_v1/rbxmesh/in_gasworks_studio_stage1_lights.mesh": "940c679bf64923bc5fbd6e231a58172bf855b8be014a4ae6d6c545fcd695d803",
+   "art/export/industrial_v1/rbxmesh/in_gasworks_studio_stage2_extras.mesh": "894b3316cd7c5a506ac0d09921c50a866d94166aeb7c028cc89e39bf66da11cc",
+   "art/export/industrial_v1/rbxmesh/in_gasworks_studio_stage3_resident.mesh": "acb908aa8f2c74ec35168157453444391e29217a09a177cd69ba7618bdd4adcc",
+   "art/export/industrial_v1/rbxmesh/in_loading_dock_Base.mesh": "e9a1fbbef0b4991906ecbbb1963749ea3f98cd8a7d43615e2198591b0239f688",
+   "art/export/industrial_v1/rbxmesh/in_loading_dock_stage1_lights.mesh": "99fa8eddba9eecf9928e16cca00c004a7689dc2a0cdc54291cebe9f552947aca",
+   "art/export/industrial_v1/rbxmesh/in_loading_dock_stage2_extras.mesh": "405ec39b36f0703e73106cc6fa65cc1f844039e4f9eaf4577c96753b1c3e4010",
+   "art/export/industrial_v1/rbxmesh/in_loading_dock_stage3_resident.mesh": "10a21cd91d7830a0a93f5e211caf83908e858703b013acb71e8d17522d2dbc7d",
+   "art/export/industrial_v1/rbxmesh/in_monolith_powerhouse_Base.mesh": "a3dd3c931fc85a90cdd0e2ce81d7ad80c7612e75eaa71cf828a5a380c505940c",
+   "art/export/industrial_v1/rbxmesh/in_monolith_powerhouse_stage1_lights.mesh": "99b280a82e066afe442b9dd37511f0cf6ad8f0fd98e2cf25bbde46e5ff8b2517",
+   "art/export/industrial_v1/rbxmesh/in_monolith_powerhouse_stage2_extras.mesh": "dbaa9b9f84e462c3193220f176929d4daf15f4f497ec115063260058cefb90c4",
+   "art/export/industrial_v1/rbxmesh/in_monolith_powerhouse_stage3_resident.mesh": "991e2892c1ce9d18eec760c9160f25050fa73f2ad4d33e104cd59ac81ee4356a",
+   "art/export/industrial_v1/rbxmesh/in_sawtooth_factory_Base.mesh": "7e7915dfb76d691e0ebe929ebe72e913f6d4bbb1faaaff45d99d304ccdb2cdd6",
+   "art/export/industrial_v1/rbxmesh/in_sawtooth_factory_stage1_lights.mesh": "3a82d25c7205ceb55a4fda86fb273894b5feb927761b75b2ef3b1a64a3aff488",
+   "art/export/industrial_v1/rbxmesh/in_sawtooth_factory_stage2_extras.mesh": "e134820ce5ee417f1d3000ed4c4463d9f149b7839eb373048839d209a6a829b7",
+   "art/export/industrial_v1/rbxmesh/in_sawtooth_factory_stage3_resident.mesh": "ddc7da84feb4d7b89ae727daeb79271a4da6f1cad198e0110e30aaabbc1d81b2",
+   "art/export/industrial_v1/rbxmesh/in_smokestack_foundry_Base.mesh": "86569af99c7b9cb136bb4f29907b39e83e5a1c68209509ba14d8aed44e5402ca",
+   "art/export/industrial_v1/rbxmesh/in_smokestack_foundry_stage1_lights.mesh": "35500b8aaf92b328a430746fef4d1483ea9fb66e285931a37e153e09f676015c",
+   "art/export/industrial_v1/rbxmesh/in_smokestack_foundry_stage2_extras.mesh": "3eefe78bed7c69ca543761a4ad59fca6408e8fe5b9422bd1a41cc0b7c4a821aa",
+   "art/export/industrial_v1/rbxmesh/in_smokestack_foundry_stage3_resident.mesh": "0d3a9d5be34291ddb1e550c7f80ad98ebd95031f2b3b31303c277685c87f12c1",
+   "art/export/industrial_v1/rbxmesh/in_water_tower_lofts_Base.mesh": "8365282f99491dcd753fad41b2301b8cdda868934ca0d1a7c383aae9f8c91d48",
+   "art/export/industrial_v1/rbxmesh/in_water_tower_lofts_stage1_lights.mesh": "cb0bf20c108801ccf3789f01f5af4666f8c6bb634c78dc2917a590f03cb3667d",
+   "art/export/industrial_v1/rbxmesh/in_water_tower_lofts_stage2_extras.mesh": "c86774c2fcfbb334fc93f9066753ef8affd95053ee1bd7aadbdbe126fa073a06",
+   "art/export/industrial_v1/rbxmesh/in_water_tower_lofts_stage3_resident.mesh": "26656b5339ecbc226f5b39586a19f626216d816841af47dc9819b174372d48e3",
+   "art/export/industrial_v2/fbx/in_canal_towpath.fbx": "939f755cc176f5801fd7b8374a26f65528142186b5dc5a13894db69267db4b1b",
+   "art/export/industrial_v2/fbx/in_container_shops.fbx": "20e71f584b73346c75d9dab157561dca05f01ceb4734d6e52ee3a0e9645a1b7e",
+   "art/export/industrial_v2/fbx/in_food_truck_yard.fbx": "8b94f0d2574a0802a3fa6158ae6c4c351b18058cdeee0fd5a04b221806d1261b",
+   "art/export/industrial_v2/fbx/in_rail_trail.fbx": "aad1c9068c615b43b1c16c9439e93b8662c3252e82830a8a143496972a9a4293",
+   "art/export/industrial_v2/hac_industrial_palette.png": "db0635eb0aa1bc765527e3da66b46295b044bc01d7bade25745c3631c33be393",
+   "art/export/industrial_v2/hac_industrial_palette_snow.png": "197c4544be653fc82d80f12592bb4e56bbeadedce93a76e7f4218b38513c1406",
+   "art/export/industrial_v2/industrial_build.json": "81d29038f5753f9b742570da1bb93b15177430c240c9760ee9b6e9e671be356f",
+   "art/export/industrial_v2/manifest.json": "f8674c60f26e401b9ae0655e4600ae46621c988e59124bd6113f1db4884348a3",
+   "art/export/industrial_v2/obj/in_canal_towpath.mtl": "1b93944ca942a032329eef5526142f0517f03c7732c0af9dfc7f3541d91c33a1",
+   "art/export/industrial_v2/obj/in_canal_towpath.obj": "2e45b906b1ce843edf82dcfcdc5433d8e7f5d63d033d2a5d7b98feaee2704d44",
+   "art/export/industrial_v2/obj/in_container_shops.mtl": "160c9f6108c191da029a328580fb02874dbfe49a582332c10fbacd143dd39fa9",
+   "art/export/industrial_v2/obj/in_container_shops.obj": "7715a7d274695eb4aeb96dbfbc58a751fcd01f0b1e4435781a3a23efb5c341b8",
+   "art/export/industrial_v2/obj/in_food_truck_yard.mtl": "51d319913a9c1b451b2ef8a87f013316f0e62472d94e8005588b43558f2f3ede",
+   "art/export/industrial_v2/obj/in_food_truck_yard.obj": "d6996e208fb481253e8da296dbd5b960539a5c73ae1afa2fe6152f28264fee67",
+   "art/export/industrial_v2/obj/in_rail_trail.mtl": "f950b2b3a2b3150614a5194f884ee19f51cafe50e77858ad80aa6b89b87b6b84",
+   "art/export/industrial_v2/obj/in_rail_trail.obj": "6f72a88b44229bb7c16a51a5649724801cfe8f8767d752106dd110f1af324311",
+   "art/export/industrial_v2/rbxmesh/in_canal_towpath_Base.mesh": "303ac19642721a3ccac6401732dc59f5cc43d9379d1937b210b85499c799c6cc",
+   "art/export/industrial_v2/rbxmesh/in_canal_towpath_stage1_lights.mesh": "684a722e699acf5ab65d9d4b906cd34b1f34e173650f5417d5e45e6045aeb98b",
+   "art/export/industrial_v2/rbxmesh/in_canal_towpath_stage2_extras.mesh": "b5b59c060acb9fe431ddbdd5a0fd0264da374b60dc4b86e61c411660f64dd1bc",
+   "art/export/industrial_v2/rbxmesh/in_canal_towpath_stage3_resident.mesh": "a7cc3f0105d35f7076e66dbe49e4714febbfabf5925751262d6971ae72f294b4",
+   "art/export/industrial_v2/rbxmesh/in_container_shops_Base.mesh": "aac2498783f671a0daaf0ee8f6c2bf90f824451bdd017c8aa6dcab533ea33246",
+   "art/export/industrial_v2/rbxmesh/in_container_shops_stage1_lights.mesh": "ab6ef33dc2264d2948df3bc8d7ab12f4919f02f1ec45f7f8f5fe77dbd4b5bef5",
+   "art/export/industrial_v2/rbxmesh/in_container_shops_stage2_extras.mesh": "b437be119e5821f2c79ee44ca70b5bd3dccd4579d5f454e306941efa87a35e6d",
+   "art/export/industrial_v2/rbxmesh/in_container_shops_stage3_resident.mesh": "600e3f25ac3328e3fbf76fe8dec5810e610872dff356a6bd06a2c46d9abb964d",
+   "art/export/industrial_v2/rbxmesh/in_food_truck_yard_Base.mesh": "cb4477b6f4a2795c4f782c0ca3b621d04bf6cd461cddedbb9905b924caabae47",
+   "art/export/industrial_v2/rbxmesh/in_food_truck_yard_stage1_lights.mesh": "b1b75b768bea2a01f93ca4ecef95a0aa081642040d985dc9db8bb4986ca63d15",
+   "art/export/industrial_v2/rbxmesh/in_food_truck_yard_stage2_extras.mesh": "3b8e856e4bbb93ec0f2c358ba5de4994b6cba73d7f4f06675278629be0d60a57",
+   "art/export/industrial_v2/rbxmesh/in_food_truck_yard_stage3_resident.mesh": "d9fae2bc126465fa2428b5e169d34c41a653158a3f90e5e5fe825c5b2399b85b",
+   "art/export/industrial_v2/rbxmesh/in_rail_trail_Base.mesh": "7b6d0dc62fee809f0f603bd8a86d2dd7d88f1b5ddb4eda710cc232247f12f99c",
+   "art/export/industrial_v2/rbxmesh/in_rail_trail_stage1_lights.mesh": "4416fbe4a4a8bde9b2baabfc77ce00e37cfcf200e2ca1c4c86104d668b518a53",
+   "art/export/industrial_v2/rbxmesh/in_rail_trail_stage2_extras.mesh": "521347469e2cbdd9198c98b80fcd6f74d2437b08f4cfea1e206b33b3772731dd",
+   "art/export/industrial_v2/rbxmesh/in_rail_trail_stage3_resident.mesh": "08a9dce668efee312e90ef502f215a6febc6c2d06b6d87adc94e0c253585785a",
+   "studio/IndustrialManifest.luau": "81f782d2244691fe3016dcd945a106581ac48b19f12b0dac0284058d7194d920",
+   "studio/IndustrialManifestV2.luau": "a960913414042ef64652c33f6304d50036cd80929756fd8e5c2beabc006e78c9"
+  }
+ }
+}

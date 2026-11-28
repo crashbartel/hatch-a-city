@@ -1,0 +1,1368 @@
+{
+ "format": "hac-suburban-v1-build/1",
+ "generator": "art/blender/hac_santa_corner_v1.py",
+ "kit": "art/blender/hac_suburban_kit.py",
+ "kitVersion": "1.2",
+ "blender": "5.2.2 LTS",
+ "foot": 9.0,
+ "scale": 1.0,
+ "palette": {
+  "file": "hac_santa_corner_palette.png",
+  "size": [
+   512,
+   512
+  ],
+  "columns": 64,
+  "column_px": 8,
+  "colours": [
+   {
+    "name": "roof_slate",
+    "hex": "#5D7391",
+    "column": 0,
+    "emissive": false,
+    "uv": [
+     0.0078125,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_slate_dark",
+    "hex": "#455672",
+    "column": 1,
+    "emissive": false,
+    "uv": [
+     0.0234375,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal",
+    "hex": "#51555F",
+    "column": 2,
+    "emissive": false,
+    "uv": [
+     0.0390625,
+     0.5
+    ]
+   },
+   {
+    "name": "roof_charcoal_dark",
+    "hex": "#3A3D45",
+    "column": 3,
+    "emissive": false,
+    "uv": [
+     0.0546875,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_cream",
+    "hex": "#F3E4C4",
+    "column": 4,
+    "emissive": false,
+    "uv": [
+     0.0703125,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_sage",
+    "hex": "#AFC49E",
+    "column": 5,
+    "emissive": false,
+    "uv": [
+     0.0859375,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_blue",
+    "hex": "#97B1CC",
+    "column": 6,
+    "emissive": false,
+    "uv": [
+     0.1015625,
+     0.5
+    ]
+   },
+   {
+    "name": "siding_grey",
+    "hex": "#C2B6A6",
+    "column": 7,
+    "emissive": false,
+    "uv": [
+     0.1171875,
+     0.5
+    ]
+   },
+   {
+    "name": "shingle_honey",
+    "hex": "#D2A877",
+    "column": 8,
+    "emissive": false,
+    "uv": [
+     0.1328125,
+     0.5
+    ]
+   },
+   {
+    "name": "trim_white",
+    "hex": "#FBF8F0",
+    "column": 9,
+    "emissive": false,
+    "uv": [
+     0.1484375,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_light",
+    "hex": "#CFC5B4",
+    "column": 10,
+    "emissive": false,
+    "uv": [
+     0.1640625,
+     0.5
+    ]
+   },
+   {
+    "name": "stone_dark",
+    "hex": "#978B7C",
+    "column": 11,
+    "emissive": false,
+    "uv": [
+     0.1796875,
+     0.5
+    ]
+   },
+   {
+    "name": "brick",
+    "hex": "#B9654B",
+    "column": 12,
+    "emissive": false,
+    "uv": [
+     0.1953125,
+     0.5
+    ]
+   },
+   {
+    "name": "porch_wood",
+    "hex": "#BE8758",
+    "column": 13,
+    "emissive": false,
+    "uv": [
+     0.2109375,
+     0.5
+    ]
+   },
+   {
+    "name": "wood_dark",
+    "hex": "#7A5238",
+    "column": 14,
+    "emissive": false,
+    "uv": [
+     0.2265625,
+     0.5
+    ]
+   },
+   {
+    "name": "door_red",
+    "hex": "#C9483E",
+    "column": 15,
+    "emissive": false,
+    "uv": [
+     0.2421875,
+     0.5
+    ]
+   },
+   {
+    "name": "door_teal",
+    "hex": "#3F8F8B",
+    "column": 16,
+    "emissive": false,
+    "uv": [
+     0.2578125,
+     0.5
+    ]
+   },
+   {
+    "name": "door_navy",
+    "hex": "#3A5684",
+    "column": 17,
+    "emissive": false,
+    "uv": [
+     0.2734375,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_green",
+    "hex": "#50805C",
+    "column": 18,
+    "emissive": false,
+    "uv": [
+     0.2890625,
+     0.5
+    ]
+   },
+   {
+    "name": "shutter_navy",
+    "hex": "#3E5276",
+    "column": 19,
+    "emissive": false,
+    "uv": [
+     0.3046875,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_dark",
+    "hex": "#3E5876",
+    "column": 20,
+    "emissive": false,
+    "uv": [
+     0.3203125,
+     0.5
+    ]
+   },
+   {
+    "name": "glass_light",
+    "hex": "#A9D3E7",
+    "column": 21,
+    "emissive": false,
+    "uv": [
+     0.3359375,
+     0.5
+    ]
+   },
+   {
+    "name": "lawn",
+    "hex": "#8DC765",
+    "column": 22,
+    "emissive": false,
+    "uv": [
+     0.3515625,
+     0.5
+    ]
+   },
+   {
+    "name": "hedge",
+    "hex": "#56A24A",
+    "column": 23,
+    "emissive": false,
+    "uv": [
+     0.3671875,
+     0.5
+    ]
+   },
+   {
+    "name": "leaf_dark",
+    "hex": "#3D7D39",
+    "column": 24,
+    "emissive": false,
+    "uv": [
+     0.3828125,
+     0.5
+    ]
+   },
+   {
+    "name": "maple",
+    "hex": "#E9783D",
+    "column": 25,
+    "emissive": false,
+    "uv": [
+     0.3984375,
+     0.5
+    ]
+   },
+   {
+    "name": "maple_dark",
+    "hex": "#C35B2F",
+    "column": 26,
+    "emissive": false,
+    "uv": [
+     0.4140625,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_pink",
+    "hex": "#F592B3",
+    "column": 27,
+    "emissive": false,
+    "uv": [
+     0.4296875,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_yellow",
+    "hex": "#FFD65F",
+    "column": 28,
+    "emissive": false,
+    "uv": [
+     0.4453125,
+     0.5
+    ]
+   },
+   {
+    "name": "flower_lilac",
+    "hex": "#B89DEA",
+    "column": 29,
+    "emissive": false,
+    "uv": [
+     0.4609375,
+     0.5
+    ]
+   },
+   {
+    "name": "path_stone",
+    "hex": "#D8CDBA",
+    "column": 30,
+    "emissive": false,
+    "uv": [
+     0.4765625,
+     0.5
+    ]
+   },
+   {
+    "name": "concrete",
+    "hex": "#C9C3B8",
+    "column": 31,
+    "emissive": false,
+    "uv": [
+     0.4921875,
+     0.5
+    ]
+   },
+   {
+    "name": "metal",
+    "hex": "#4C505B",
+    "column": 32,
+    "emissive": false,
+    "uv": [
+     0.5078125,
+     0.5
+    ]
+   },
+   {
+    "name": "skin",
+    "hex": "#FFC9A0",
+    "column": 33,
+    "emissive": false,
+    "uv": [
+     0.5234375,
+     0.5
+    ]
+   },
+   {
+    "name": "hair",
+    "hex": "#6E4428",
+    "column": 34,
+    "emissive": false,
+    "uv": [
+     0.5390625,
+     0.5
+    ]
+   },
+   {
+    "name": "shirt",
+    "hex": "#5C90D8",
+    "column": 35,
+    "emissive": false,
+    "uv": [
+     0.5546875,
+     0.5
+    ]
+   },
+   {
+    "name": "eye",
+    "hex": "#2A2230",
+    "column": 36,
+    "emissive": false,
+    "uv": [
+     0.5703125,
+     0.5
+    ]
+   },
+   {
+    "name": "lit",
+    "hex": "#FFC85E",
+    "column": 37,
+    "emissive": true,
+    "uv": [
+     0.5859375,
+     0.5
+    ]
+   },
+   {
+    "name": "lit_warm",
+    "hex": "#FFAA4A",
+    "column": 38,
+    "emissive": true,
+    "uv": [
+     0.6015625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_red",
+    "hex": "#C8433F",
+    "column": 39,
+    "emissive": false,
+    "uv": [
+     0.6171875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_red_dark",
+    "hex": "#962F2E",
+    "column": 40,
+    "emissive": false,
+    "uv": [
+     0.6328125,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_green",
+    "hex": "#2F7D4E",
+    "column": 41,
+    "emissive": false,
+    "uv": [
+     0.6484375,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_log",
+    "hex": "#9A6B45",
+    "column": 42,
+    "emissive": false,
+    "uv": [
+     0.6640625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_log_dark",
+    "hex": "#6E4A30",
+    "column": 43,
+    "emissive": false,
+    "uv": [
+     0.6796875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_stone",
+    "hex": "#A8A196",
+    "column": 44,
+    "emissive": false,
+    "uv": [
+     0.6953125,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_snow",
+    "hex": "#F5F8FF",
+    "column": 45,
+    "emissive": false,
+    "uv": [
+     0.7109375,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_snow_ground",
+    "hex": "#E3ECF6",
+    "column": 46,
+    "emissive": false,
+    "uv": [
+     0.7265625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_gold",
+    "hex": "#EDBB3F",
+    "column": 47,
+    "emissive": false,
+    "uv": [
+     0.7421875,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_string",
+    "hex": "#26352B",
+    "column": 48,
+    "emissive": false,
+    "uv": [
+     0.7578125,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_kraft",
+    "hex": "#D2A064",
+    "column": 49,
+    "emissive": false,
+    "uv": [
+     0.7734375,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_pine",
+    "hex": "#3B8A55",
+    "column": 50,
+    "emissive": false,
+    "uv": [
+     0.7890625,
+     0.5
+    ]
+   },
+   {
+    "name": "xm_blue",
+    "hex": "#5D86C2",
+    "column": 51,
+    "emissive": false,
+    "uv": [
+     0.8046875,
+     0.5
+    ]
+   },
+   {
+    "name": "rd_fur",
+    "hex": "#8B5E3C",
+    "column": 52,
+    "emissive": false,
+    "uv": [
+     0.8203125,
+     0.5
+    ]
+   },
+   {
+    "name": "rd_fur_b",
+    "hex": "#A0724E",
+    "column": 53,
+    "emissive": false,
+    "uv": [
+     0.8359375,
+     0.5
+    ]
+   },
+   {
+    "name": "rd_fur_dark",
+    "hex": "#5C3A26",
+    "column": 54,
+    "emissive": false,
+    "uv": [
+     0.8515625,
+     0.5
+    ]
+   },
+   {
+    "name": "rd_cream",
+    "hex": "#EFE0C4",
+    "column": 55,
+    "emissive": false,
+    "uv": [
+     0.8671875,
+     0.5
+    ]
+   },
+   {
+    "name": "rd_antler",
+    "hex": "#D9BE8C",
+    "column": 56,
+    "emissive": false,
+    "uv": [
+     0.8828125,
+     0.5
+    ]
+   },
+   {
+    "name": "rd_hoof",
+    "hex": "#3A2B24",
+    "column": 57,
+    "emissive": false,
+    "uv": [
+     0.8984375,
+     0.5
+    ]
+   },
+   {
+    "name": "rd_nose",
+    "hex": "#2E2226",
+    "column": 58,
+    "emissive": false,
+    "uv": [
+     0.9140625,
+     0.5
+    ]
+   },
+   {
+    "name": "egg_red",
+    "hex": "#C8283A",
+    "column": 59,
+    "emissive": false,
+    "uv": [
+     0.9296875,
+     0.5
+    ]
+   },
+   {
+    "name": "egg_green",
+    "hex": "#2E9A52",
+    "column": 60,
+    "emissive": false,
+    "uv": [
+     0.9453125,
+     0.5
+    ]
+   },
+   {
+    "name": "hay",
+    "hex": "#E2BE5C",
+    "column": 61,
+    "emissive": false,
+    "uv": [
+     0.9609375,
+     0.5
+    ]
+   },
+   {
+    "name": "hay_dark",
+    "hex": "#B98F3A",
+    "column": 62,
+    "emissive": false,
+    "uv": [
+     0.9765625,
+     0.5
+    ]
+   }
+  ]
+ },
+ "buildings": {
+  "sc_reindeer_a": {
+   "name": "Reindeer A (head up)",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 6.0,
+   "budget": 1500,
+   "obj": "obj/sc_reindeer_a.obj",
+   "fbx": "fbx/sc_reindeer_a.fbx",
+   "objects": {
+    "sc_reindeer_a_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "xm_snow"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_a_anim_Body": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Body",
+     "pivot": [
+      0.0,
+      1.85,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_cream",
+      "rd_fur",
+      "rd_fur_dark",
+      "rd_hoof",
+      "xm_gold",
+      "xm_red"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_a_anim_Tail": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Tail",
+     "pivot": [
+      0.0,
+      2.05,
+      1.25
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_cream"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_a_anim_Head": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Head",
+     "pivot": [
+      0.0,
+      2.1,
+      -0.95
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "rd_antler",
+      "rd_cream",
+      "rd_fur",
+      "rd_fur_dark",
+      "rd_nose"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_a_anim_EarL": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarL",
+     "pivot": [
+      -0.29,
+      3.24,
+      -1.5
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_fur"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_a_anim_EarR": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarR",
+     "pivot": [
+      0.29,
+      3.24,
+      -1.5
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_fur"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_reindeer_b": {
+   "name": "Reindeer B (grazing)",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 6.0,
+   "budget": 1500,
+   "obj": "obj/sc_reindeer_b.obj",
+   "fbx": "fbx/sc_reindeer_b.fbx",
+   "objects": {
+    "sc_reindeer_b_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "xm_snow"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_b_anim_Body": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Body",
+     "pivot": [
+      0.0,
+      1.85,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_cream",
+      "rd_fur_b",
+      "rd_fur_dark",
+      "rd_hoof",
+      "xm_gold",
+      "xm_red"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_b_anim_Tail": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Tail",
+     "pivot": [
+      0.0,
+      2.05,
+      1.25
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_cream"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_b_anim_Head": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Head",
+     "pivot": [
+      0.0,
+      2.1,
+      -0.95
+     ],
+     "emissive": false,
+     "colours": [
+      "eye",
+      "rd_antler",
+      "rd_cream",
+      "rd_fur",
+      "rd_fur_dark",
+      "rd_nose"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_b_anim_EarL": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarL",
+     "pivot": [
+      -0.29,
+      1.7563,
+      -2.1682
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_fur"
+     ],
+     "starStage": null
+    },
+    "sc_reindeer_b_anim_EarR": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarR",
+     "pivot": [
+      0.29,
+      1.7563,
+      -2.1682
+     ],
+     "emissive": false,
+     "colours": [
+      "rd_fur"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_hay_pile": {
+   "name": "Hay pile",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 1.2,
+   "budget": 1500,
+   "obj": "obj/sc_hay_pile.obj",
+   "fbx": "fbx/sc_hay_pile.fbx",
+   "objects": {
+    "sc_hay_pile_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "hay",
+      "hay_dark"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_sleigh": {
+   "name": "Sleigh",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 3.9,
+   "budget": 1500,
+   "obj": "obj/sc_sleigh.obj",
+   "fbx": "fbx/sc_sleigh.fbx",
+   "objects": {
+    "sc_sleigh_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "egg_green",
+      "egg_red",
+      "flower_lilac",
+      "trim_white",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_kraft",
+      "xm_log",
+      "xm_log_dark",
+      "xm_red",
+      "xm_red_dark",
+      "xm_snow"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_tree": {
+   "name": "Decorated tree",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 8.6,
+   "budget": 1500,
+   "obj": "obj/sc_tree.obj",
+   "fbx": "fbx/sc_tree.fbx",
+   "objects": {
+    "sc_tree_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_log_dark",
+      "xm_pine",
+      "xm_red",
+      "xm_snow",
+      "xm_string"
+     ],
+     "starStage": null
+    },
+    "sc_tree_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "sc_tree_anim_Star": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Star",
+     "pivot": [
+      0.0,
+      7.05,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_gifts_a": {
+   "name": "Gift pile A",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.0,
+   "budget": 1500,
+   "obj": "obj/sc_gifts_a.obj",
+   "fbx": "fbx/sc_gifts_a.fbx",
+   "objects": {
+    "sc_gifts_a_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "flower_lilac",
+      "trim_white",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_red"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_gifts_b": {
+   "name": "Gift pile B",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.0,
+   "budget": 1500,
+   "obj": "obj/sc_gifts_b.obj",
+   "fbx": "fbx/sc_gifts_b.fbx",
+   "objects": {
+    "sc_gifts_b_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "xm_gold",
+      "xm_green",
+      "xm_kraft",
+      "xm_red"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_gifts_c": {
+   "name": "Gift pile C",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.0,
+   "budget": 1500,
+   "obj": "obj/sc_gifts_c.obj",
+   "fbx": "fbx/sc_gifts_c.fbx",
+   "objects": {
+    "sc_gifts_c_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "trim_white",
+      "xm_gold",
+      "xm_green",
+      "xm_red"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_lamp": {
+   "name": "Candy-cane lamp",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 4.8,
+   "budget": 1500,
+   "obj": "obj/sc_lamp.obj",
+   "fbx": "fbx/sc_lamp.fbx",
+   "objects": {
+    "sc_lamp_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "metal",
+      "trim_white",
+      "xm_red",
+      "xm_snow"
+     ],
+     "starStage": null
+    },
+    "sc_lamp_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_barrier": {
+   "name": "Rope barrier 3",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 1.6,
+   "budget": 1500,
+   "obj": "obj/sc_barrier.obj",
+   "fbx": "fbx/sc_barrier.fbx",
+   "objects": {
+    "sc_barrier_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "trim_white",
+      "xm_gold",
+      "xm_log",
+      "xm_red",
+      "xm_snow"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_arch": {
+   "name": "Arch sign frame",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 8.8,
+   "budget": 1500,
+   "obj": "obj/sc_arch.obj",
+   "fbx": "fbx/sc_arch.fbx",
+   "objects": {
+    "sc_arch_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_log",
+      "xm_log_dark",
+      "xm_red",
+      "xm_snow",
+      "xm_string"
+     ],
+     "starStage": null
+    },
+    "sc_arch_stage1_lights": {
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    },
+    "sc_arch_anim_Board": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Board",
+     "pivot": [
+      0.0,
+      7.6,
+      -0.085
+     ],
+     "emissive": false,
+     "colours": [
+      "trim_white"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_brazier": {
+   "name": "Fire bowl",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.2,
+   "budget": 1500,
+   "obj": "obj/sc_brazier.obj",
+   "fbx": "fbx/sc_brazier.fbx",
+   "objects": {
+    "sc_brazier_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "metal",
+      "xm_gold",
+      "xm_log",
+      "xm_log_dark",
+      "xm_snow"
+     ],
+     "starStage": null
+    },
+    "sc_brazier_anim_Flame": {
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Flame",
+     "pivot": [
+      0.0,
+      1.15,
+      0.0
+     ],
+     "emissive": true,
+     "colours": [
+      "lit_warm"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_mound_long": {
+   "name": "Snow drift",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 0.6,
+   "budget": 1500,
+   "obj": "obj/sc_mound_long.obj",
+   "fbx": "fbx/sc_mound_long.fbx",
+   "objects": {
+    "sc_mound_long_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "xm_snow"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_mound_med": {
+   "name": "Snow mound",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 0.6,
+   "budget": 1500,
+   "obj": "obj/sc_mound_med.obj",
+   "fbx": "fbx/sc_mound_med.fbx",
+   "objects": {
+    "sc_mound_med_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "xm_snow"
+     ],
+     "starStage": null
+    }
+   }
+  },
+  "sc_mound_small": {
+   "name": "Snow mound small",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 0.6,
+   "budget": 1500,
+   "obj": "obj/sc_mound_small.obj",
+   "fbx": "fbx/sc_mound_small.fbx",
+   "objects": {
+    "sc_mound_small_Base": {
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "colours": [
+      "xm_snow"
+     ],
+     "starStage": null
+    }
+   }
+  }
+ }
+}

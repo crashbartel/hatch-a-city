@@ -1,0 +1,843 @@
+{
+ "format": "hac-characters/1",
+ "set": "gardener_v1",
+ "generator": "art/blender/hac_gardener_v1.py + art/blender/hac_suburban_kit.py + art/blender/hac_shopkeepers_v1.py (both read-only) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, front faces -Z (Blender +Y); origin of the character model = ground between the feet; vertices are in MODEL space (not recentred): every Part rests at the model origin, PivotOffset = pivot",
+ "mesh_id_prefix": "rbxasset://HAC/gardener_v1/",
+ "texture": "rbxasset://HAC/gardener_v1/hac_gardener_palette.png",
+ "vertex_size": 36,
+ "budget": 2100,
+ "motion": "gardener_motion.json",
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "sk_pink",
+   "hex": "#F48FB1",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "sk_pink_deep",
+   "hex": "#D9667F",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "sk_cream",
+   "hex": "#FFF2DC",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "sk_coral",
+   "hex": "#E8505B",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "sk_cheek",
+   "hex": "#F29A8E",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "sk_nose",
+   "hex": "#F0A97E",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "sk_mouth",
+   "hex": "#B04A5A",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "pm_purple",
+   "hex": "#5A2D82",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "pm_purple_dark",
+   "hex": "#3B1E57",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "pm_velvet",
+   "hex": "#7B3FA6",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "pm_gold",
+   "hex": "#F0C04A",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "pm_gold_dark",
+   "hex": "#C08A2E",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "pm_skin",
+   "hex": "#C98B63",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "pm_hair",
+   "hex": "#3A2A25",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "gd_leaf",
+   "hex": "#5FAE4B",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "gd_leaf_dark",
+   "hex": "#3C7E37",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "gd_straw",
+   "hex": "#EBCB7E",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "gd_skin",
+   "hex": "#A86B47",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "gd_nose",
+   "hex": "#8E5537",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "gd_cheek",
+   "hex": "#D07A64",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "gd_clay",
+   "hex": "#CC6E43",
+   "column": 59,
+   "emissive": false
+  },
+  {
+   "name": "gd_clay_dark",
+   "hex": "#A3522F",
+   "column": 60,
+   "emissive": false
+  },
+  {
+   "name": "gd_can",
+   "hex": "#4E9FD8",
+   "column": 61,
+   "emissive": false
+  },
+  {
+   "name": "gd_can_dark",
+   "hex": "#2F73A8",
+   "column": 62,
+   "emissive": false
+  },
+  {
+   "name": "gd_water",
+   "hex": "#3FA9F5",
+   "column": 63,
+   "emissive": false
+  }
+ ],
+ "characters": {
+  "garden": {
+   "label": "Garden Stall",
+   "order": [
+    "Body",
+    "Head",
+    "Hat",
+    "ArmR",
+    "Can",
+    "ArmL",
+    "Pot",
+    "Sprout",
+    "Flower",
+    "Drops"
+   ],
+   "pieces": {
+    "Body": {
+     "mesh": "gd_garden_Body.mesh",
+     "parent": null,
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tris": 458,
+     "verts": 856,
+     "bbox": [
+      [
+       -0.715,
+       0.0,
+       -0.747
+      ],
+      [
+       0.715,
+       3.36,
+       0.68
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "gd_leaf",
+      "gd_leaf_dark",
+      "gd_skin",
+      "pm_gold",
+      "sk_cream",
+      "wood_dark"
+     ],
+     "color": [
+      95,
+      174,
+      75
+     ],
+     "scaled": false
+    },
+    "Head": {
+     "mesh": "gd_garden_Head.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      2.98,
+      0.0
+     ],
+     "tris": 400,
+     "verts": 1076,
+     "bbox": [
+      [
+       -0.799,
+       3.18,
+       -0.825
+      ],
+      [
+       0.799,
+       4.561,
+       0.74
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "eye",
+      "gd_cheek",
+      "gd_leaf",
+      "gd_nose",
+      "gd_skin",
+      "pm_hair",
+      "sk_mouth"
+     ],
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "scaled": false
+    },
+    "Hat": {
+     "mesh": "gd_garden_Hat.mesh",
+     "parent": "Head",
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      4.12,
+      0.02
+     ],
+     "tris": 174,
+     "verts": 352,
+     "bbox": [
+      [
+       -1.18,
+       3.875,
+       -1.134
+      ],
+      [
+       1.18,
+       4.649,
+       1.189
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "flower_pink",
+      "flower_yellow",
+      "gd_leaf",
+      "gd_straw"
+     ],
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "scaled": false
+    },
+    "ArmR": {
+     "mesh": "gd_garden_ArmR.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      0.86,
+      2.78,
+      0.0
+     ],
+     "tris": 132,
+     "verts": 291,
+     "bbox": [
+      [
+       0.619,
+       2.105,
+       -1.204
+      ],
+      [
+       1.276,
+       3.05,
+       0.23
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "gd_skin",
+      "sk_cream",
+      "trim_white"
+     ],
+     "color": [
+      168,
+      107,
+      71
+     ],
+     "scaled": false
+    },
+    "Can": {
+     "mesh": "gd_garden_Can.mesh",
+     "parent": "ArmR",
+     "group": "Anim",
+     "pivot": [
+      1.0994,
+      2.2772,
+      -1.0176
+     ],
+     "tris": 174,
+     "verts": 332,
+     "bbox": [
+      [
+       0.899,
+       2.097,
+       -1.969
+      ],
+      [
+       1.299,
+       2.637,
+       -0.953
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "gd_can",
+      "gd_can_dark"
+     ],
+     "color": [
+      78,
+      159,
+      216
+     ],
+     "scaled": false
+    },
+    "ArmL": {
+     "mesh": "gd_garden_ArmL.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      -0.86,
+      2.78,
+      0.0
+     ],
+     "tris": 132,
+     "verts": 284,
+     "bbox": [
+      [
+       -1.329,
+       1.448,
+       -0.265
+      ],
+      [
+       -0.619,
+       3.05,
+       0.265
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "gd_skin",
+      "sk_cream",
+      "trim_white"
+     ],
+     "color": [
+      168,
+      107,
+      71
+     ],
+     "scaled": false
+    },
+    "Pot": {
+     "mesh": "gd_garden_Pot.mesh",
+     "parent": null,
+     "group": "Anim",
+     "pivot": [
+      0.3855,
+      1.9584,
+      -1.7194
+     ],
+     "tris": 132,
+     "verts": 240,
+     "bbox": [
+      [
+       -0.048,
+       -0.0,
+       -2.209
+      ],
+      [
+       0.819,
+       2.278,
+       -1.349
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "gd_clay",
+      "gd_clay_dark",
+      "porch_wood",
+      "wood_dark"
+     ],
+     "color": [
+      204,
+      110,
+      67
+     ],
+     "scaled": false
+    },
+    "Sprout": {
+     "mesh": "gd_garden_Sprout.mesh",
+     "parent": "Pot",
+     "group": "Anim",
+     "pivot": [
+      0.3855,
+      2.2784,
+      -1.7194
+     ],
+     "tris": 136,
+     "verts": 390,
+     "bbox": [
+      [
+       0.16,
+       2.258,
+       -1.804
+      ],
+      [
+       0.599,
+       2.673,
+       -1.654
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "gd_leaf",
+      "hedge"
+     ],
+     "color": [
+      95,
+      174,
+      75
+     ],
+     "scaled": true
+    },
+    "Flower": {
+     "mesh": "gd_garden_Flower.mesh",
+     "parent": "Pot",
+     "group": "Anim",
+     "pivot": [
+      0.3855,
+      2.5984,
+      -1.7294
+     ],
+     "tris": 120,
+     "verts": 360,
+     "bbox": [
+      [
+       0.336,
+       2.567,
+       -1.775
+      ],
+      [
+       0.435,
+       2.627,
+       -1.691
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "flower_pink",
+      "flower_yellow"
+     ],
+     "color": [
+      245,
+      146,
+      179
+     ],
+     "scaled": true,
+     "hiddenAtRest": "inside the bud on top of the sprout (opens by its scale keys)"
+    },
+    "Drops": {
+     "mesh": "gd_garden_Drops.mesh",
+     "parent": "Pot",
+     "group": "Anim",
+     "pivot": [
+      0.3855,
+      2.0284,
+      -1.7194
+     ],
+     "tris": 60,
+     "verts": 180,
+     "bbox": [
+      [
+       0.275,
+       1.976,
+       -1.783
+      ],
+      [
+       0.506,
+       2.14,
+       -1.635
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "gd_water"
+     ],
+     "color": [
+      63,
+      169,
+      245
+     ],
+     "scaled": true,
+     "hiddenAtRest": "inside the closed pot, below the soil (fall, scaled up, only during action)"
+    }
+   },
+   "height": 4.649,
+   "tris": 1918,
+   "bbox": [
+    [
+     -1.329,
+     0.0,
+     -1.969
+    ],
+    [
+     1.299,
+     4.649,
+     1.189
+    ]
+   ],
+   "size": [
+    2.628,
+    4.649,
+    3.158
+   ],
+   "gameHeight": 6.03,
+   "stand": {
+    "note": "She stands in the open in front of her stall, facing the street. height/bbox/size are the figure without the pot set (Pot with its plant stand, Sprout, Flower, Drops). The game shows her gameHeight tall: f = gameHeight / height (NOT 6.7 / height); pivots and pos keys times f. Her feet and the plant stand's three feet share the ground plane (model y 0).",
+    "fitScale": 1.2971,
+    "potBaseModel": [
+     0.3855,
+     1.9584,
+     -1.7194
+    ],
+    "standFeetModelY": -0.0,
+    "restFootprintModel": {
+     "x": [
+      -1.329,
+      1.299
+     ],
+     "z": [
+      -2.209,
+      1.189
+     ]
+    },
+    "restFootprintGame": {
+     "x": [
+      -1.72,
+      1.68
+     ],
+     "z": [
+      -2.87,
+      1.54
+     ]
+    }
+   }
+  }
+ },
+ "tris": 1918
+}

@@ -1,0 +1,2432 @@
+{
+ "format": "hac-santa-corner-v1/1",
+ "theme": "santa_corner",
+ "part": "santa_corner",
+ "generator": "art/blender/hac_santa_corner_v1.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, each object's front faces -Z (Blender +Y); origin = base centre of the object; geometry is stored relative to the object origin (not recentred): every mesh Part sits at the object origin, PivotOffset = the piece pivot",
+ "mesh_id_prefix": "rbxasset://HAC/santa_corner_v1/",
+ "texture": "rbxasset://HAC/santa_corner_v1/hac_santa_corner_palette.png",
+ "vertex_size": 36,
+ "foot": 9.0,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "xm_red",
+   "hex": "#C8433F",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "xm_red_dark",
+   "hex": "#962F2E",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "xm_green",
+   "hex": "#2F7D4E",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "xm_log",
+   "hex": "#9A6B45",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "xm_log_dark",
+   "hex": "#6E4A30",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "xm_stone",
+   "hex": "#A8A196",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "xm_snow",
+   "hex": "#F5F8FF",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "xm_snow_ground",
+   "hex": "#E3ECF6",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "xm_gold",
+   "hex": "#EDBB3F",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "xm_string",
+   "hex": "#26352B",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "xm_kraft",
+   "hex": "#D2A064",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "xm_pine",
+   "hex": "#3B8A55",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "xm_blue",
+   "hex": "#5D86C2",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "rd_fur",
+   "hex": "#8B5E3C",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "rd_fur_b",
+   "hex": "#A0724E",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "rd_fur_dark",
+   "hex": "#5C3A26",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "rd_cream",
+   "hex": "#EFE0C4",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "rd_antler",
+   "hex": "#D9BE8C",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "rd_hoof",
+   "hex": "#3A2B24",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "rd_nose",
+   "hex": "#2E2226",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "egg_red",
+   "hex": "#C8283A",
+   "column": 59,
+   "emissive": false
+  },
+  {
+   "name": "egg_green",
+   "hex": "#2E9A52",
+   "column": 60,
+   "emissive": false
+  },
+  {
+   "name": "hay",
+   "hex": "#E2BE5C",
+   "column": 61,
+   "emissive": false
+  },
+  {
+   "name": "hay_dark",
+   "hex": "#B98F3A",
+   "column": 62,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "sc_reindeer_a": {
+   "name": "Reindeer A (head up)",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 6.0,
+   "budget": 1500,
+   "objects": {
+    "sc_reindeer_a_Base": {
+     "mesh": "sc_reindeer_a_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 52,
+     "verts": 108,
+     "bbox": [
+      [
+       -1.428,
+       0.0,
+       -0.943
+      ],
+      [
+       1.428,
+       0.13,
+       0.9
+      ]
+     ],
+     "size": [
+      2.856,
+      0.13,
+      1.843
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      248,
+      255
+     ],
+     "colours": [
+      "xm_snow"
+     ]
+    },
+    "sc_reindeer_a_anim_Body": {
+     "mesh": "sc_reindeer_a_anim_Body.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Body",
+     "tris": 458,
+     "verts": 1150,
+     "bbox": [
+      [
+       -0.653,
+       0.0,
+       -1.47
+      ],
+      [
+       0.653,
+       2.593,
+       1.32
+      ]
+     ],
+     "size": [
+      1.306,
+      2.593,
+      2.79
+     ],
+     "pivot": [
+      0.0,
+      1.85,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      239,
+      224,
+      196
+     ],
+     "colours": [
+      "rd_cream",
+      "rd_fur",
+      "rd_fur_dark",
+      "rd_hoof",
+      "xm_gold",
+      "xm_red"
+     ]
+    },
+    "sc_reindeer_a_anim_EarL": {
+     "mesh": "sc_reindeer_a_anim_EarL.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarL",
+     "tris": 6,
+     "verts": 16,
+     "bbox": [
+      [
+       -0.69,
+       3.131,
+       -1.6
+      ],
+      [
+       -0.205,
+       3.382,
+       -1.415
+      ]
+     ],
+     "size": [
+      0.486,
+      0.251,
+      0.185
+     ],
+     "pivot": [
+      -0.29,
+      3.24,
+      -1.5
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      139,
+      94,
+      60
+     ],
+     "colours": [
+      "rd_fur"
+     ]
+    },
+    "sc_reindeer_a_anim_EarR": {
+     "mesh": "sc_reindeer_a_anim_EarR.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarR",
+     "tris": 6,
+     "verts": 16,
+     "bbox": [
+      [
+       0.205,
+       3.131,
+       -1.6
+      ],
+      [
+       0.69,
+       3.382,
+       -1.415
+      ]
+     ],
+     "size": [
+      0.486,
+      0.251,
+      0.185
+     ],
+     "pivot": [
+      0.29,
+      3.24,
+      -1.5
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      139,
+      94,
+      60
+     ],
+     "colours": [
+      "rd_fur"
+     ]
+    },
+    "sc_reindeer_a_anim_Head": {
+     "mesh": "sc_reindeer_a_anim_Head.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Head",
+     "tris": 306,
+     "verts": 780,
+     "bbox": [
+      [
+       -1.032,
+       1.66,
+       -2.53
+      ],
+      [
+       1.032,
+       5.094,
+       -0.649
+      ]
+     ],
+     "size": [
+      2.064,
+      3.434,
+      1.881
+     ],
+     "pivot": [
+      0.0,
+      2.1,
+      -0.95
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "rd_antler",
+      "rd_cream",
+      "rd_fur",
+      "rd_fur_dark",
+      "rd_nose"
+     ]
+    },
+    "sc_reindeer_a_anim_Tail": {
+     "mesh": "sc_reindeer_a_anim_Tail.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Tail",
+     "tris": 8,
+     "verts": 20,
+     "bbox": [
+      [
+       -0.138,
+       1.919,
+       1.088
+      ],
+      [
+       0.17,
+       2.383,
+       1.471
+      ]
+     ],
+     "size": [
+      0.308,
+      0.464,
+      0.383
+     ],
+     "pivot": [
+      0.0,
+      2.05,
+      1.25
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      239,
+      224,
+      196
+     ],
+     "colours": [
+      "rd_cream"
+     ]
+    }
+   },
+   "tris": 836,
+   "parts": 6,
+   "bbox": [
+    [
+     -1.428,
+     0.0,
+     -2.53
+    ],
+    [
+     1.428,
+     5.094,
+     1.471
+    ]
+   ],
+   "size": [
+    2.856,
+    5.094,
+    4.001
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 880
+  },
+  "sc_reindeer_b": {
+   "name": "Reindeer B (grazing)",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 6.0,
+   "budget": 1500,
+   "objects": {
+    "sc_reindeer_b_Base": {
+     "mesh": "sc_reindeer_b_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 52,
+     "verts": 108,
+     "bbox": [
+      [
+       -1.428,
+       0.0,
+       -0.943
+      ],
+      [
+       1.428,
+       0.13,
+       0.9
+      ]
+     ],
+     "size": [
+      2.856,
+      0.13,
+      1.843
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      248,
+      255
+     ],
+     "colours": [
+      "xm_snow"
+     ]
+    },
+    "sc_reindeer_b_anim_Body": {
+     "mesh": "sc_reindeer_b_anim_Body.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Body",
+     "tris": 458,
+     "verts": 1150,
+     "bbox": [
+      [
+       -0.653,
+       0.0,
+       -1.47
+      ],
+      [
+       0.653,
+       2.593,
+       1.32
+      ]
+     ],
+     "size": [
+      1.306,
+      2.593,
+      2.79
+     ],
+     "pivot": [
+      0.0,
+      1.85,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      239,
+      224,
+      196
+     ],
+     "colours": [
+      "rd_cream",
+      "rd_fur_b",
+      "rd_fur_dark",
+      "rd_hoof",
+      "xm_gold",
+      "xm_red"
+     ]
+    },
+    "sc_reindeer_b_anim_EarL": {
+     "mesh": "sc_reindeer_b_anim_EarL.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarL",
+     "tris": 6,
+     "verts": 16,
+     "bbox": [
+      [
+       -0.69,
+       1.643,
+       -2.297
+      ],
+      [
+       -0.205,
+       1.848,
+       -2.05
+      ]
+     ],
+     "size": [
+      0.486,
+      0.205,
+      0.247
+     ],
+     "pivot": [
+      -0.29,
+      1.7563,
+      -2.1682
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      139,
+      94,
+      60
+     ],
+     "colours": [
+      "rd_fur"
+     ]
+    },
+    "sc_reindeer_b_anim_EarR": {
+     "mesh": "sc_reindeer_b_anim_EarR.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "EarR",
+     "tris": 6,
+     "verts": 16,
+     "bbox": [
+      [
+       0.205,
+       1.643,
+       -2.297
+      ],
+      [
+       0.69,
+       1.848,
+       -2.05
+      ]
+     ],
+     "size": [
+      0.486,
+      0.205,
+      0.247
+     ],
+     "pivot": [
+      0.29,
+      1.7563,
+      -2.1682
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      139,
+      94,
+      60
+     ],
+     "colours": [
+      "rd_fur"
+     ]
+    },
+    "sc_reindeer_b_anim_Head": {
+     "mesh": "sc_reindeer_b_anim_Head.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Head",
+     "tris": 306,
+     "verts": 782,
+     "bbox": [
+      [
+       -1.032,
+       0.683,
+       -3.974
+      ],
+      [
+       1.032,
+       2.434,
+       -0.551
+      ]
+     ],
+     "size": [
+      2.064,
+      1.751,
+      3.423
+     ],
+     "pivot": [
+      0.0,
+      2.1,
+      -0.95
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "rd_antler",
+      "rd_cream",
+      "rd_fur",
+      "rd_fur_dark",
+      "rd_nose"
+     ]
+    },
+    "sc_reindeer_b_anim_Tail": {
+     "mesh": "sc_reindeer_b_anim_Tail.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Tail",
+     "tris": 8,
+     "verts": 20,
+     "bbox": [
+      [
+       -0.138,
+       1.919,
+       1.088
+      ],
+      [
+       0.17,
+       2.383,
+       1.471
+      ]
+     ],
+     "size": [
+      0.308,
+      0.464,
+      0.383
+     ],
+     "pivot": [
+      0.0,
+      2.05,
+      1.25
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      239,
+      224,
+      196
+     ],
+     "colours": [
+      "rd_cream"
+     ]
+    }
+   },
+   "tris": 836,
+   "parts": 6,
+   "bbox": [
+    [
+     -1.428,
+     0.0,
+     -3.974
+    ],
+    [
+     1.428,
+     2.593,
+     1.471
+    ]
+   ],
+   "size": [
+    2.856,
+    2.593,
+    5.445
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 880
+  },
+  "sc_hay_pile": {
+   "name": "Hay pile",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 1.2,
+   "budget": 1500,
+   "objects": {
+    "sc_hay_pile_Base": {
+     "mesh": "sc_hay_pile_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 94,
+     "verts": 204,
+     "bbox": [
+      [
+       -0.786,
+       0.0,
+       -0.788
+      ],
+      [
+       0.782,
+       0.68,
+       0.788
+      ]
+     ],
+     "size": [
+      1.568,
+      0.68,
+      1.576
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      226,
+      190,
+      92
+     ],
+     "colours": [
+      "hay",
+      "hay_dark"
+     ]
+    }
+   },
+   "tris": 94,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.786,
+     0.0,
+     -0.788
+    ],
+    [
+     0.782,
+     0.68,
+     0.788
+    ]
+   ],
+   "size": [
+    1.568,
+    0.68,
+    1.576
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 120
+  },
+  "sc_sleigh": {
+   "name": "Sleigh",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 3.9,
+   "budget": 1500,
+   "objects": {
+    "sc_sleigh_Base": {
+     "mesh": "sc_sleigh_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1318,
+     "verts": 2706,
+     "bbox": [
+      [
+       -1.5,
+       0.03,
+       -3.52
+      ],
+      [
+       1.5,
+       3.638,
+       3.451
+      ]
+     ],
+     "size": [
+      3.0,
+      3.608,
+      6.971
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      46,
+      154,
+      82
+     ],
+     "colours": [
+      "egg_green",
+      "egg_red",
+      "flower_lilac",
+      "trim_white",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_kraft",
+      "xm_log",
+      "xm_log_dark",
+      "xm_red",
+      "xm_red_dark",
+      "xm_snow"
+     ]
+    }
+   },
+   "tris": 1318,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.5,
+     0.03,
+     -3.52
+    ],
+    [
+     1.5,
+     3.638,
+     3.451
+    ]
+   ],
+   "size": [
+    3.0,
+    3.608,
+    6.971
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 1400
+  },
+  "sc_tree": {
+   "name": "Decorated tree",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 8.6,
+   "budget": 1500,
+   "objects": {
+    "sc_tree_Base": {
+     "mesh": "sc_tree_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 596,
+     "verts": 1378,
+     "bbox": [
+      [
+       -2.05,
+       0.0,
+       -2.05
+      ],
+      [
+       2.05,
+       7.13,
+       2.05
+      ]
+     ],
+     "size": [
+      4.1,
+      7.13,
+      4.1
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "leaf_dark",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_log_dark",
+      "xm_pine",
+      "xm_red",
+      "xm_snow",
+      "xm_string"
+     ]
+    },
+    "sc_tree_stage1_lights": {
+     "mesh": "sc_tree_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 96,
+     "verts": 288,
+     "bbox": [
+      [
+       -1.225,
+       1.044,
+       -1.316
+      ],
+      [
+       1.306,
+       5.88,
+       0.861
+      ]
+     ],
+     "size": [
+      2.531,
+      4.835,
+      2.177
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "sc_tree_anim_Star": {
+     "mesh": "sc_tree_anim_Star.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Star",
+     "tris": 84,
+     "verts": 154,
+     "bbox": [
+      [
+       -0.495,
+       6.99,
+       -0.495
+      ],
+      [
+       0.495,
+       8.05,
+       0.495
+      ]
+     ],
+     "size": [
+      0.989,
+      1.06,
+      0.989
+     ],
+     "pivot": [
+      0.0,
+      7.05,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    }
+   },
+   "tris": 776,
+   "parts": 3,
+   "bbox": [
+    [
+     -2.05,
+     0.0,
+     -2.05
+    ],
+    [
+     2.05,
+     8.05,
+     2.05
+    ]
+   ],
+   "size": [
+    4.1,
+    8.05,
+    4.1
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 900
+  },
+  "sc_gifts_a": {
+   "name": "Gift pile A",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.0,
+   "budget": 1500,
+   "objects": {
+    "sc_gifts_a_Base": {
+     "mesh": "sc_gifts_a_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 240,
+     "verts": 480,
+     "bbox": [
+      [
+       -1.125,
+       0.0,
+       -0.782
+      ],
+      [
+       1.322,
+       1.5,
+       0.515
+      ]
+     ],
+     "size": [
+      2.447,
+      1.5,
+      1.297
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      184,
+      157,
+      234
+     ],
+     "colours": [
+      "flower_lilac",
+      "trim_white",
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_red"
+     ]
+    }
+   },
+   "tris": 240,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.125,
+     0.0,
+     -0.782
+    ],
+    [
+     1.322,
+     1.5,
+     0.515
+    ]
+   ],
+   "size": [
+    2.447,
+    1.5,
+    1.297
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 300
+  },
+  "sc_gifts_b": {
+   "name": "Gift pile B",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.0,
+   "budget": 1500,
+   "objects": {
+    "sc_gifts_b_Base": {
+     "mesh": "sc_gifts_b_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 180,
+     "verts": 360,
+     "bbox": [
+      [
+       -0.465,
+       0.0,
+       -0.568
+      ],
+      [
+       1.105,
+       1.45,
+       0.375
+      ]
+     ],
+     "size": [
+      1.57,
+      1.45,
+      0.943
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      237,
+      187,
+      63
+     ],
+     "colours": [
+      "xm_gold",
+      "xm_green",
+      "xm_kraft",
+      "xm_red"
+     ]
+    }
+   },
+   "tris": 180,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.465,
+     0.0,
+     -0.568
+    ],
+    [
+     1.105,
+     1.45,
+     0.375
+    ]
+   ],
+   "size": [
+    1.57,
+    1.45,
+    0.943
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 240
+  },
+  "sc_gifts_c": {
+   "name": "Gift pile C",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.0,
+   "budget": 1500,
+   "objects": {
+    "sc_gifts_c_Base": {
+     "mesh": "sc_gifts_c_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 120,
+     "verts": 240,
+     "bbox": [
+      [
+       -0.679,
+       0.0,
+       -0.489
+      ],
+      [
+       0.857,
+       1.12,
+       0.359
+      ]
+     ],
+     "size": [
+      1.536,
+      1.12,
+      0.848
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      251,
+      248,
+      240
+     ],
+     "colours": [
+      "trim_white",
+      "xm_gold",
+      "xm_green",
+      "xm_red"
+     ]
+    }
+   },
+   "tris": 120,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.679,
+     0.0,
+     -0.489
+    ],
+    [
+     0.857,
+     1.12,
+     0.359
+    ]
+   ],
+   "size": [
+    1.536,
+    1.12,
+    0.848
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 180
+  },
+  "sc_lamp": {
+   "name": "Candy-cane lamp",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 4.8,
+   "budget": 1500,
+   "objects": {
+    "sc_lamp_Base": {
+     "mesh": "sc_lamp_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 302,
+     "verts": 652,
+     "bbox": [
+      [
+       -0.58,
+       0.0,
+       -0.62
+      ],
+      [
+       1.16,
+       4.351,
+       0.62
+      ]
+     ],
+     "size": [
+      1.74,
+      4.351,
+      1.24
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      76,
+      80,
+      91
+     ],
+     "colours": [
+      "metal",
+      "trim_white",
+      "xm_red",
+      "xm_snow"
+     ]
+    },
+    "sc_lamp_stage1_lights": {
+     "mesh": "sc_lamp_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       0.81,
+       2.74,
+       -0.15
+      ],
+      [
+       1.11,
+       3.2,
+       0.15
+      ]
+     ],
+     "size": [
+      0.3,
+      0.46,
+      0.3
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    }
+   },
+   "tris": 314,
+   "parts": 2,
+   "bbox": [
+    [
+     -0.58,
+     0.0,
+     -0.62
+    ],
+    [
+     1.16,
+     4.351,
+     0.62
+    ]
+   ],
+   "size": [
+    1.74,
+    4.351,
+    1.24
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 340
+  },
+  "sc_barrier": {
+   "name": "Rope barrier 3",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 1.6,
+   "budget": 1500,
+   "objects": {
+    "sc_barrier_Base": {
+     "mesh": "sc_barrier_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 208,
+     "verts": 430,
+     "bbox": [
+      [
+       -1.689,
+       0.0,
+       -0.42
+      ],
+      [
+       1.689,
+       1.44,
+       0.42
+      ]
+     ],
+     "size": [
+      3.378,
+      1.44,
+      0.84
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      251,
+      248,
+      240
+     ],
+     "colours": [
+      "trim_white",
+      "xm_gold",
+      "xm_log",
+      "xm_red",
+      "xm_snow"
+     ]
+    }
+   },
+   "tris": 208,
+   "parts": 1,
+   "bbox": [
+    [
+     -1.689,
+     0.0,
+     -0.42
+    ],
+    [
+     1.689,
+     1.44,
+     0.42
+    ]
+   ],
+   "size": [
+    3.378,
+    1.44,
+    0.84
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 240
+  },
+  "sc_arch": {
+   "name": "Arch sign frame",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 8.8,
+   "budget": 1500,
+   "objects": {
+    "sc_arch_Base": {
+     "mesh": "sc_arch_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 560,
+     "verts": 1194,
+     "bbox": [
+      [
+       -4.1,
+       0.0,
+       -0.55
+      ],
+      [
+       4.1,
+       8.45,
+       0.55
+      ]
+     ],
+     "size": [
+      8.2,
+      8.45,
+      1.1
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      93,
+      134,
+      194
+     ],
+     "colours": [
+      "xm_blue",
+      "xm_gold",
+      "xm_green",
+      "xm_log",
+      "xm_log_dark",
+      "xm_red",
+      "xm_snow",
+      "xm_string"
+     ]
+    },
+    "sc_arch_stage1_lights": {
+     "mesh": "sc_arch_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 48,
+     "verts": 144,
+     "bbox": [
+      [
+       -2.885,
+       5.939,
+       -0.505
+      ],
+      [
+       2.885,
+       6.177,
+       -0.335
+      ]
+     ],
+     "size": [
+      5.77,
+      0.238,
+      0.17
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    },
+    "sc_arch_anim_Board": {
+     "mesh": "sc_arch_anim_Board.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Board",
+     "tris": 12,
+     "verts": 24,
+     "bbox": [
+      [
+       -2.3,
+       7.05,
+       -0.085
+      ],
+      [
+       2.3,
+       8.15,
+       0.06
+      ]
+     ],
+     "size": [
+      4.6,
+      1.1,
+      0.145
+     ],
+     "pivot": [
+      0.0,
+      7.6,
+      -0.085
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      251,
+      248,
+      240
+     ],
+     "colours": [
+      "trim_white"
+     ]
+    }
+   },
+   "tris": 620,
+   "parts": 3,
+   "bbox": [
+    [
+     -4.1,
+     0.0,
+     -0.55
+    ],
+    [
+     4.1,
+     8.45,
+     0.55
+    ]
+   ],
+   "size": [
+    8.2,
+    8.45,
+    1.1
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 660
+  },
+  "sc_brazier": {
+   "name": "Fire bowl",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 2.2,
+   "budget": 1500,
+   "objects": {
+    "sc_brazier_Base": {
+     "mesh": "sc_brazier_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 186,
+     "verts": 358,
+     "bbox": [
+      [
+       -0.74,
+       0.0,
+       -0.78
+      ],
+      [
+       0.74,
+       1.265,
+       0.78
+      ]
+     ],
+     "size": [
+      1.48,
+      1.265,
+      1.56
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      76,
+      80,
+      91
+     ],
+     "colours": [
+      "metal",
+      "xm_gold",
+      "xm_log",
+      "xm_log_dark",
+      "xm_snow"
+     ]
+    },
+    "sc_brazier_anim_Flame": {
+     "mesh": "sc_brazier_anim_Flame.mesh",
+     "role": "anim",
+     "group": "Anim",
+     "animPart": "Flame",
+     "tris": 32,
+     "verts": 80,
+     "bbox": [
+      [
+       -0.352,
+       1.058,
+       -0.285
+      ],
+      [
+       0.314,
+       2.02,
+       0.321
+      ]
+     ],
+     "size": [
+      0.666,
+      0.962,
+      0.607
+     ],
+     "pivot": [
+      0.0,
+      1.15,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      170,
+      74
+     ],
+     "colours": [
+      "lit_warm"
+     ]
+    }
+   },
+   "tris": 218,
+   "parts": 2,
+   "bbox": [
+    [
+     -0.74,
+     0.0,
+     -0.78
+    ],
+    [
+     0.74,
+     2.02,
+     0.78
+    ]
+   ],
+   "size": [
+    1.48,
+    2.02,
+    1.56
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 260
+  },
+  "sc_mound_long": {
+   "name": "Snow drift",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 0.6,
+   "budget": 1500,
+   "objects": {
+    "sc_mound_long_Base": {
+     "mesh": "sc_mound_long_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 58,
+     "verts": 120,
+     "bbox": [
+      [
+       -0.685,
+       0.0,
+       -1.75
+      ],
+      [
+       0.685,
+       0.38,
+       1.75
+      ]
+     ],
+     "size": [
+      1.37,
+      0.38,
+      3.5
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      248,
+      255
+     ],
+     "colours": [
+      "xm_snow"
+     ]
+    }
+   },
+   "tris": 58,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.685,
+     0.0,
+     -1.75
+    ],
+    [
+     0.685,
+     0.38,
+     1.75
+    ]
+   ],
+   "size": [
+    1.37,
+    0.38,
+    3.5
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 80
+  },
+  "sc_mound_med": {
+   "name": "Snow mound",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 0.6,
+   "budget": 1500,
+   "objects": {
+    "sc_mound_med_Base": {
+     "mesh": "sc_mound_med_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 52,
+     "verts": 108,
+     "bbox": [
+      [
+       -0.837,
+       0.0,
+       -0.99
+      ],
+      [
+       0.879,
+       0.46,
+       0.978
+      ]
+     ],
+     "size": [
+      1.716,
+      0.46,
+      1.968
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      248,
+      255
+     ],
+     "colours": [
+      "xm_snow"
+     ]
+    }
+   },
+   "tris": 52,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.837,
+     0.0,
+     -0.99
+    ],
+    [
+     0.879,
+     0.46,
+     0.978
+    ]
+   ],
+   "size": [
+    1.716,
+    0.46,
+    1.968
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 80
+  },
+  "sc_mound_small": {
+   "name": "Snow mound small",
+   "family": "Corner",
+   "rarity": "Corner",
+   "signature": null,
+   "maxHeight": 0.6,
+   "budget": 1500,
+   "objects": {
+    "sc_mound_small_Base": {
+     "mesh": "sc_mound_small_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 40,
+     "verts": 84,
+     "bbox": [
+      [
+       -0.487,
+       0.0,
+       -0.541
+      ],
+      [
+       0.487,
+       0.28,
+       0.6
+      ]
+     ],
+     "size": [
+      0.975,
+      0.28,
+      1.141
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      245,
+      248,
+      255
+     ],
+     "colours": [
+      "xm_snow"
+     ]
+    }
+   },
+   "tris": 40,
+   "parts": 1,
+   "bbox": [
+    [
+     -0.487,
+     0.0,
+     -0.541
+    ],
+    [
+     0.487,
+     0.28,
+     0.6
+    ]
+   ],
+   "size": [
+    0.974,
+    0.28,
+    1.141
+   ],
+   "subset": "santa_corner",
+   "ownBudget": 80
+  }
+ },
+ "copy": "art/export/santa_corner_v1/rbxmesh/*.mesh + art/export/santa_corner_v1/hac_santa_corner_palette.png into <Studio content>/HAC/santa_corner_v1/ (one flat folder)",
+ "order": [
+  "sc_reindeer_a",
+  "sc_reindeer_b",
+  "sc_hay_pile",
+  "sc_sleigh",
+  "sc_tree",
+  "sc_gifts_a",
+  "sc_gifts_b",
+  "sc_gifts_c",
+  "sc_lamp",
+  "sc_barrier",
+  "sc_arch",
+  "sc_brazier",
+  "sc_mound_long",
+  "sc_mound_med",
+  "sc_mound_small"
+ ],
+ "litNote": "lit at night (and warm while it snows): every stage1_lights part (lit_warm: tree bulbs, lamp lanterns, arch bulbs) and the emissive Anim pieces Star (lit) and Flame (lit_warm); all carry Emissive = true, Neon, no texture, no shadow - the lit-window convention of the building sets (World.applyStars / warmPart)",
+ "setTris": 5910,
+ "layout": {
+  "santaFacing": "-Z of the corner frame (toward the street)",
+  "units": "studs",
+  "frame": "corner-local Roblox axes, origin = Santa's standing point on the ground",
+  "standZone": {
+   "x": [
+    -3.0,
+    3.0
+   ],
+   "z": [
+    -7.9,
+    -1.9
+   ]
+  },
+  "santaZone": {
+   "x": [
+    -6.42,
+    1.53
+   ],
+   "z": [
+    -1.79,
+    2.72
+   ]
+  },
+  "board": {
+   "object": "sc_arch",
+   "piece": "Board",
+   "faceSize": [
+    4.6,
+    1.1
+   ],
+   "faceCentre": [
+    0.0,
+    7.6,
+    -0.085
+   ],
+   "faceNormal": "-Z (NormalId.Front)"
+  },
+  "instances": [
+   {
+    "name": "Sleigh",
+    "object": "sc_sleigh",
+    "pos": [
+     0.45,
+     0,
+     4.4
+    ],
+    "yawDeg": -90.0
+   },
+   {
+    "name": "ReindeerA",
+    "object": "sc_reindeer_a",
+    "pos": [
+     5.6,
+     0,
+     4.75
+    ],
+    "yawDeg": -90.0
+   },
+   {
+    "name": "ReindeerB",
+    "object": "sc_reindeer_b",
+    "pos": [
+     5.2,
+     0,
+     2.3
+    ],
+    "yawDeg": -90.0
+   },
+   {
+    "name": "Hay",
+    "object": "sc_hay_pile",
+    "pos": [
+     7.299,
+     0,
+     2.3
+    ],
+    "yawDeg": 0.0
+   },
+   {
+    "name": "Tree",
+    "object": "sc_tree",
+    "pos": [
+     -5.6,
+     0,
+     5.0
+    ],
+    "yawDeg": 15.0
+   },
+   {
+    "name": "GiftsA",
+    "object": "sc_gifts_a",
+    "pos": [
+     -7.35,
+     0,
+     2.55
+    ],
+    "yawDeg": 70.0
+   },
+   {
+    "name": "GiftsB",
+    "object": "sc_gifts_b",
+    "pos": [
+     2.45,
+     0,
+     2.0
+    ],
+    "yawDeg": -15.0
+   },
+   {
+    "name": "GiftsC",
+    "object": "sc_gifts_c",
+    "pos": [
+     3.3,
+     0,
+     -0.35
+    ],
+    "yawDeg": 30.0
+   },
+   {
+    "name": "Brazier",
+    "object": "sc_brazier",
+    "pos": [
+     -5.0,
+     0,
+     -3.35
+    ],
+    "yawDeg": 0.0
+   },
+   {
+    "name": "LampEast",
+    "object": "sc_lamp",
+    "pos": [
+     4.65,
+     0,
+     -3.75
+    ],
+    "yawDeg": 0.0
+   },
+   {
+    "name": "Barrier",
+    "object": "sc_barrier",
+    "pos": [
+     6.0,
+     0,
+     -0.95
+    ],
+    "yawDeg": 0.0
+   },
+   {
+    "name": "Arch",
+    "object": "sc_arch",
+    "pos": [
+     0.0,
+     0,
+     -3.35
+    ],
+    "yawDeg": 0.0
+   },
+   {
+    "name": "DriftBack",
+    "object": "sc_mound_long",
+    "pos": [
+     -1.4,
+     0,
+     5.8
+    ],
+    "yawDeg": 6.0
+   },
+   {
+    "name": "DriftBackEast",
+    "object": "sc_mound_long",
+    "pos": [
+     3.3,
+     0,
+     5.75
+    ],
+    "yawDeg": -8.0
+   },
+   {
+    "name": "MoundTree",
+    "object": "sc_mound_med",
+    "pos": [
+     -7.55,
+     0,
+     0.7
+    ],
+    "yawDeg": 0.0
+   },
+   {
+    "name": "MoundEast",
+    "object": "sc_mound_med",
+    "pos": [
+     7.5,
+     0,
+     3.3
+    ],
+    "yawDeg": 40.0
+   },
+   {
+    "name": "MoundWest",
+    "object": "sc_mound_small",
+    "pos": [
+     -7.4,
+     0,
+     -1.6
+    ],
+    "yawDeg": 30.0
+   },
+   {
+    "name": "MoundArch",
+    "object": "sc_mound_small",
+    "pos": [
+     3.9,
+     0,
+     -2.3
+    ],
+    "yawDeg": 0.0
+   }
+  ]
+ },
+ "animated": {
+  "sc_reindeer_a": [
+   "Body",
+   "Head",
+   "EarL",
+   "EarR",
+   "Tail"
+  ],
+  "sc_reindeer_b": [
+   "Body",
+   "Head",
+   "EarL",
+   "EarR",
+   "Tail"
+  ],
+  "sc_tree": [
+   "Star"
+  ],
+  "sc_brazier": [
+   "Flame"
+  ]
+ }
+}

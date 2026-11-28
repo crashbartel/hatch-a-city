@@ -1,0 +1,2520 @@
+{
+ "format": "hac-japanese-v1/1",
+ "theme": "japanese",
+ "part": "japanese",
+ "generator": "art/blender/hac_japanese_v1.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/japanese_v1/",
+ "texture": "rbxasset://HAC/japanese_v1/hac_japanese_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "tile_slate",
+   "hex": "#56657C",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "tile_dark",
+   "hex": "#3B4456",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "vermilion",
+   "hex": "#D8462F",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "vermilion_dark",
+   "hex": "#A8331F",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "plaster",
+   "hex": "#F7F1E3",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "wood_natural",
+   "hex": "#C99A66",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "wood_deep",
+   "hex": "#5E4130",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "gold",
+   "hex": "#EDBB45",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "gold_dark",
+   "hex": "#C08F2C",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "lantern_stone",
+   "hex": "#B9B4A8",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "lantern_stone_dk",
+   "hex": "#8E897F",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "gravel",
+   "hex": "#E6DFCD",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "moss",
+   "hex": "#7DAA55",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "pine",
+   "hex": "#3F7A4A",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "blossom",
+   "hex": "#F6B3C8",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "blossom_light",
+   "hex": "#FCD6E2",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "blossom_deep",
+   "hex": "#E48AA8",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "bamboo",
+   "hex": "#9DC25B",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "bamboo_dark",
+   "hex": "#6E9440",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "water",
+   "hex": "#6DBACB",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "koi",
+   "hex": "#F28A3A",
+   "column": 59,
+   "emissive": false
+  },
+  {
+   "name": "indigo",
+   "hex": "#34497A",
+   "column": 60,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "jp_machiya_house": {
+   "name": "Machiya Townhouse",
+   "family": "Home",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "jp_machiya_house_Base": {
+     "mesh": "jp_machiya_house_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 812,
+     "verts": 1590,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       6.557,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      6.557,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      230,
+      223,
+      205
+     ],
+     "colours": [
+      "gravel",
+      "indigo",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_machiya_house_stage1_lights": {
+     "mesh": "jp_machiya_house_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 116,
+     "verts": 228,
+     "bbox": [
+      [
+       -2.99,
+       0.52,
+       -2.293
+      ],
+      [
+       2.99,
+       4.275,
+       1.25
+      ]
+     ],
+     "size": [
+      5.98,
+      3.755,
+      3.543
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_machiya_house_stage2_extras": {
+     "mesh": "jp_machiya_house_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 104,
+     "verts": 264,
+     "bbox": [
+      [
+       -2.801,
+       0.085,
+       -3.405
+      ],
+      [
+       3.293,
+       1.172,
+       -1.893
+      ]
+     ],
+     "size": [
+      6.094,
+      1.087,
+      1.512
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "leaf_dark",
+      "moss",
+      "pine",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_machiya_house_stage3_resident": {
+     "mesh": "jp_machiya_house_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       -0.395,
+       0.2,
+       -2.745
+      ],
+      [
+       0.35,
+       1.297,
+       -2.345
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "indigo",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1148,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     6.557,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    6.557,
+    7.2
+   ],
+   "subset": "japanese"
+  },
+  "jp_tea_stall": {
+   "name": "Tea Stall",
+   "family": "Shop",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "jp_tea_stall_Base": {
+     "mesh": "jp_tea_stall_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 700,
+     "verts": 1377,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       5.357,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      5.357,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "gravel",
+      "indigo",
+      "lantern_stone_dk",
+      "moss",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion",
+      "vermilion_dark",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_tea_stall_stage1_lights": {
+     "mesh": "jp_tea_stall_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 32,
+     "verts": 60,
+     "bbox": [
+      [
+       -2.75,
+       1.075,
+       -1.193
+      ],
+      [
+       0.9,
+       3.15,
+       2.34
+      ]
+     ],
+     "size": [
+      3.65,
+      2.075,
+      3.533
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_tea_stall_stage2_extras": {
+     "mesh": "jp_tea_stall_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 136,
+     "verts": 292,
+     "bbox": [
+      [
+       -3.3,
+       0.076,
+       -3.315
+      ],
+      [
+       3.343,
+       2.35,
+       -1.15
+      ]
+     ],
+     "size": [
+      6.643,
+      2.274,
+      2.165
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      157,
+      194,
+      91
+     ],
+     "colours": [
+      "bamboo",
+      "bamboo_dark",
+      "lantern_stone_dk",
+      "moss",
+      "pine",
+      "vermilion",
+      "wood_natural"
+     ]
+    },
+    "jp_tea_stall_stage3_resident": {
+     "mesh": "jp_tea_stall_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 128,
+     "verts": 264,
+     "bbox": [
+      [
+       -1.195,
+       0.35,
+       0.205
+      ],
+      [
+       -0.45,
+       1.447,
+       0.605
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "plaster",
+      "skin",
+      "vermilion"
+     ]
+    }
+   },
+   "tris": 996,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     5.357,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    5.357,
+    7.2
+   ],
+   "subset": "japanese"
+  },
+  "jp_bamboo_teahouse": {
+   "name": "Bamboo Teahouse",
+   "family": "Green",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "jp_bamboo_teahouse_Base": {
+     "mesh": "jp_bamboo_teahouse_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1288,
+     "verts": 2572,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       9.4,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      9.4,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      157,
+      194,
+      91
+     ],
+     "colours": [
+      "bamboo",
+      "bamboo_dark",
+      "glass_dark",
+      "koi",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "moss",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion_dark",
+      "water",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_bamboo_teahouse_stage1_lights": {
+     "mesh": "jp_bamboo_teahouse_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 88,
+     "verts": 168,
+     "bbox": [
+      [
+       -3.203,
+       0.905,
+       -0.79
+      ],
+      [
+       2.54,
+       2.655,
+       1.35
+      ]
+     ],
+     "size": [
+      5.743,
+      1.75,
+      2.14
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_bamboo_teahouse_stage2_extras": {
+     "mesh": "jp_bamboo_teahouse_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 100,
+     "verts": 252,
+     "bbox": [
+      [
+       -2.54,
+       0.049,
+       -2.358
+      ],
+      [
+       3.492,
+       1.09,
+       1.768
+      ]
+     ],
+     "size": [
+      6.032,
+      1.041,
+      4.126
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "blossom_light",
+      "moss",
+      "pine"
+     ]
+    },
+    "jp_bamboo_teahouse_stage3_resident": {
+     "mesh": "jp_bamboo_teahouse_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       1.305,
+       0.72,
+       -1.315
+      ],
+      [
+       2.05,
+       1.817,
+       -0.915
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "moss",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1592,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     9.4,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    9.4,
+    7.2
+   ],
+   "subset": "japanese"
+  },
+  "jp_ryokan_inn": {
+   "name": "Ryokan Inn",
+   "family": "Home",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "jp_ryokan_inn_Base": {
+     "mesh": "jp_ryokan_inn_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1186,
+     "verts": 2414,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       8.71,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      8.71,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      230,
+      223,
+      205
+     ],
+     "colours": [
+      "gravel",
+      "indigo",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "leaf_dark",
+      "pine",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion_dark",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_ryokan_inn_stage1_lights": {
+     "mesh": "jp_ryokan_inn_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 184,
+     "verts": 360,
+     "bbox": [
+      [
+       -3.19,
+       0.5,
+       -2.762
+      ],
+      [
+       3.19,
+       5.325,
+       1.925
+      ]
+     ],
+     "size": [
+      6.38,
+      4.825,
+      4.687
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_ryokan_inn_stage2_extras": {
+     "mesh": "jp_ryokan_inn_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 92,
+     "verts": 222,
+     "bbox": [
+      [
+       -2.2,
+       0.076,
+       -3.472
+      ],
+      [
+       1.922,
+       1.451,
+       -1.029
+      ]
+     ],
+     "size": [
+      4.122,
+      1.375,
+      2.443
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      52,
+      73,
+      122
+     ],
+     "colours": [
+      "indigo",
+      "moss",
+      "pine",
+      "vermilion",
+      "wood_natural"
+     ]
+    },
+    "jp_ryokan_inn_stage3_resident": {
+     "mesh": "jp_ryokan_inn_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.705,
+       0.2,
+       -2.795
+      ],
+      [
+       1.45,
+       1.297,
+       -2.395
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "indigo",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 1578,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     8.71,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    8.71,
+    7.2
+   ],
+   "subset": "japanese"
+  },
+  "jp_lantern_shop": {
+   "name": "Lantern Shop",
+   "family": "Shop",
+   "rarity": "Rare",
+   "signature": null,
+   "maxHeight": 11.0,
+   "budget": 1600,
+   "objects": {
+    "jp_lantern_shop_Base": {
+     "mesh": "jp_lantern_shop_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 908,
+     "verts": 1733,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       8.907,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      8.907,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      62,
+      88,
+      118
+     ],
+     "colours": [
+      "glass_dark",
+      "gravel",
+      "lantern_stone_dk",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_lantern_shop_stage1_lights": {
+     "mesh": "jp_lantern_shop_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 308,
+     "verts": 564,
+     "bbox": [
+      [
+       -3.166,
+       0.625,
+       -2.77
+      ],
+      [
+       3.27,
+       5.11,
+       1.725
+      ]
+     ],
+     "size": [
+      6.436,
+      4.485,
+      4.495
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_lantern_shop_stage2_extras": {
+     "mesh": "jp_lantern_shop_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 160,
+     "verts": 348,
+     "bbox": [
+      [
+       -3.3,
+       0.085,
+       -3.455
+      ],
+      [
+       2.076,
+       1.84,
+       -2.261
+      ]
+     ],
+     "size": [
+      5.376,
+      1.755,
+      1.194
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      142,
+      137,
+      127
+     ],
+     "colours": [
+      "lantern_stone_dk",
+      "leaf_dark",
+      "moss",
+      "pine",
+      "vermilion",
+      "wood_deep"
+     ]
+    },
+    "jp_lantern_shop_stage3_resident": {
+     "mesh": "jp_lantern_shop_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 128,
+     "verts": 264,
+     "bbox": [
+      [
+       -1.395,
+       0.2,
+       -2.145
+      ],
+      [
+       -0.65,
+       1.297,
+       -1.745
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "plaster",
+      "skin",
+      "vermilion"
+     ]
+    }
+   },
+   "tris": 1504,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     8.907,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    8.907,
+    7.2
+   ],
+   "subset": "japanese"
+  },
+  "jp_garden_villa": {
+   "name": "Garden Villa",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "jp_garden_villa_Base": {
+     "mesh": "jp_garden_villa_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1606,
+     "verts": 3233,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       12.521,
+       3.616
+      ]
+     ],
+     "size": [
+      7.2,
+      12.521,
+      7.216
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "blossom_light",
+      "gold",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "moss",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion",
+      "vermilion_dark",
+      "water",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_garden_villa_stage1_lights": {
+     "mesh": "jp_garden_villa_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 144,
+     "verts": 288,
+     "bbox": [
+      [
+       -2.59,
+       1.001,
+       -3.212
+      ],
+      [
+       2.19,
+       8.05,
+       2.25
+      ]
+     ],
+     "size": [
+      4.78,
+      7.049,
+      5.462
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_garden_villa_stage2_extras": {
+     "mesh": "jp_garden_villa_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 160,
+     "verts": 414,
+     "bbox": [
+      [
+       -3.526,
+       0.062,
+       -3.433
+      ],
+      [
+       3.493,
+       1.947,
+       -0.478
+      ]
+     ],
+     "size": [
+      7.019,
+      1.884,
+      2.955
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      242,
+      138,
+      58
+     ],
+     "colours": [
+      "koi",
+      "leaf_dark",
+      "moss",
+      "pine",
+      "wood_deep"
+     ]
+    },
+    "jp_garden_villa_stage3_resident": {
+     "mesh": "jp_garden_villa_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.305,
+       0.74,
+       -0.545
+      ],
+      [
+       1.05,
+       1.837,
+       -0.145
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "indigo",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2026,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     12.521,
+     3.616
+    ]
+   ],
+   "size": [
+    7.2,
+    12.521,
+    7.216
+   ],
+   "subset": "japanese"
+  },
+  "jp_three_tier_pagoda": {
+   "name": "Three-Tier Pagoda",
+   "family": "Home",
+   "rarity": "Legendary",
+   "signature": null,
+   "maxHeight": 15.0,
+   "budget": 2400,
+   "objects": {
+    "jp_three_tier_pagoda_Base": {
+     "mesh": "jp_three_tier_pagoda_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1868,
+     "verts": 3830,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       14.376,
+       3.631
+      ]
+     ],
+     "size": [
+      7.2,
+      14.376,
+      7.231
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "blossom_light",
+      "gold",
+      "gold_dark",
+      "gravel",
+      "indigo",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion",
+      "vermilion_dark",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_three_tier_pagoda_stage1_lights": {
+     "mesh": "jp_three_tier_pagoda_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 208,
+     "verts": 408,
+     "bbox": [
+      [
+       -1.64,
+       0.97,
+       -2.78
+      ],
+      [
+       2.862,
+       8.85,
+       2.19
+      ]
+     ],
+     "size": [
+      4.502,
+      7.88,
+      4.97
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_three_tier_pagoda_stage2_extras": {
+     "mesh": "jp_three_tier_pagoda_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 184,
+     "verts": 424,
+     "bbox": [
+      [
+       -3.557,
+       0.031,
+       -3.455
+      ],
+      [
+       3.326,
+       4.3,
+       0.95
+      ]
+     ],
+     "size": [
+      6.883,
+      4.269,
+      4.405
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      157,
+      194,
+      91
+     ],
+     "colours": [
+      "bamboo",
+      "bamboo_dark",
+      "lantern_stone_dk",
+      "moss",
+      "pine",
+      "water"
+     ]
+    },
+    "jp_three_tier_pagoda_stage3_resident": {
+     "mesh": "jp_three_tier_pagoda_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.555,
+       0.2,
+       -3.145
+      ],
+      [
+       1.3,
+       1.297,
+       -2.745
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "indigo",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2376,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     14.376,
+     3.631
+    ]
+   ],
+   "size": [
+    7.2,
+    14.376,
+    7.231
+   ],
+   "subset": "japanese"
+  },
+  "jp_blossom_castle": {
+   "name": "Blossom Castle",
+   "family": "Home",
+   "rarity": "Mythic",
+   "signature": "japanese_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "jp_blossom_castle_Base": {
+     "mesh": "jp_blossom_castle_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 1956,
+     "verts": 4009,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       17.462,
+       3.602
+      ]
+     ],
+     "size": [
+      7.2,
+      17.462,
+      7.202
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "blossom_light",
+      "gold",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "moss",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "wood_deep"
+     ]
+    },
+    "jp_blossom_castle_stage1_lights": {
+     "mesh": "jp_blossom_castle_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 252,
+     "verts": 504,
+     "bbox": [
+      [
+       -2.39,
+       0.275,
+       -3.235
+      ],
+      [
+       2.39,
+       13.899,
+       0.995
+      ]
+     ],
+     "size": [
+      4.78,
+      13.624,
+      4.23
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_blossom_castle_stage2_extras": {
+     "mesh": "jp_blossom_castle_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 120,
+     "verts": 312,
+     "bbox": [
+      [
+       -3.579,
+       0.192,
+       -3.56
+      ],
+      [
+       3.579,
+       1.008,
+       3.508
+      ]
+     ],
+     "size": [
+      7.159,
+      0.816,
+      7.068
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "blossom_light"
+     ]
+    },
+    "jp_blossom_castle_stage3_resident": {
+     "mesh": "jp_blossom_castle_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.605,
+       0.2,
+       -2.945
+      ],
+      [
+       1.35,
+       1.297,
+       -2.545
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "indigo",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 2444,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.462,
+     3.602
+    ]
+   ],
+   "size": [
+    7.2,
+    17.462,
+    7.202
+   ],
+   "subset": "japanese",
+   "signatureNote": "themed signature japanese_mythic (worker 21, parametric): NO Anim parts on purpose, the effect plays on the whole model"
+  },
+  "jp_lake_pavilion": {
+   "name": "Lake Pavilion",
+   "family": "Green",
+   "rarity": "Mythic",
+   "signature": "japanese_mythic",
+   "maxHeight": 19.0,
+   "budget": 3200,
+   "objects": {
+    "jp_lake_pavilion_Base": {
+     "mesh": "jp_lake_pavilion_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2082,
+     "verts": 4290,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       17.1,
+       3.68
+      ]
+     ],
+     "size": [
+      7.2,
+      17.1,
+      7.28
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "gold_dark",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "leaf_dark",
+      "moss",
+      "pine",
+      "plaster",
+      "tile_dark",
+      "vermilion",
+      "water",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_lake_pavilion_stage1_lights": {
+     "mesh": "jp_lake_pavilion_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 168,
+     "verts": 336,
+     "bbox": [
+      [
+       -1.94,
+       0.923,
+       -2.976
+      ],
+      [
+       1.94,
+       10.825,
+       1.9
+      ]
+     ],
+     "size": [
+      3.88,
+      9.902,
+      4.876
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_lake_pavilion_stage2_extras": {
+     "mesh": "jp_lake_pavilion_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 212,
+     "verts": 448,
+     "bbox": [
+      [
+       -3.16,
+       0.1,
+       -3.025
+      ],
+      [
+       3.456,
+       2.8,
+       3.125
+      ]
+     ],
+     "size": [
+      6.616,
+      2.7,
+      6.15
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      157,
+      194,
+      91
+     ],
+     "colours": [
+      "bamboo",
+      "bamboo_dark",
+      "blossom_light",
+      "koi",
+      "moss"
+     ]
+    },
+    "jp_lake_pavilion_stage3_resident": {
+     "mesh": "jp_lake_pavilion_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       -1.195,
+       0.9,
+       -0.945
+      ],
+      [
+       -0.45,
+       1.997,
+       -0.545
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "skin",
+      "vermilion"
+     ]
+    }
+   },
+   "tris": 2578,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     17.1,
+     3.68
+    ]
+   ],
+   "size": [
+    7.2,
+    17.1,
+    7.28
+   ],
+   "subset": "japanese",
+   "signatureNote": "themed signature japanese_mythic (worker 21, parametric): NO Anim parts on purpose, the effect plays on the whole model"
+  },
+  "jp_sky_pagoda": {
+   "name": "Sky Pagoda",
+   "family": "Home",
+   "rarity": "Celestial",
+   "signature": "japanese_celestial",
+   "maxHeight": 27.0,
+   "budget": 4200,
+   "objects": {
+    "jp_sky_pagoda_Base": {
+     "mesh": "jp_sky_pagoda_Base.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 2870,
+     "verts": 5900,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       24.94,
+       3.699
+      ]
+     ],
+     "size": [
+      7.2,
+      24.94,
+      7.299
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "blossom_light",
+      "gold",
+      "gold_dark",
+      "gravel",
+      "indigo",
+      "lantern_stone",
+      "lantern_stone_dk",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion",
+      "vermilion_dark",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_sky_pagoda_stage1_lights": {
+     "mesh": "jp_sky_pagoda_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 408,
+     "verts": 804,
+     "bbox": [
+      [
+       -2.87,
+       0.912,
+       -3.394
+      ],
+      [
+       2.87,
+       25.336,
+       3.147
+      ]
+     ],
+     "size": [
+      5.74,
+      24.424,
+      6.541
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_sky_pagoda_stage2_extras": {
+     "mesh": "jp_sky_pagoda_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 320,
+     "verts": 960,
+     "bbox": [
+      [
+       -3.573,
+       0.184,
+       -1.857
+      ],
+      [
+       3.14,
+       8.534,
+       3.283
+      ]
+     ],
+     "size": [
+      6.713,
+      8.35,
+      5.14
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      246,
+      179,
+      200
+     ],
+     "colours": [
+      "blossom",
+      "blossom_deep",
+      "plaster"
+     ]
+    },
+    "jp_sky_pagoda_stage3_resident": {
+     "mesh": "jp_sky_pagoda_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 116,
+     "verts": 240,
+     "bbox": [
+      [
+       0.455,
+       0.2,
+       -3.345
+      ],
+      [
+       1.2,
+       1.297,
+       -2.945
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "indigo",
+      "metal",
+      "skin"
+     ]
+    }
+   },
+   "tris": 3714,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     25.336,
+     3.699
+    ]
+   ],
+   "size": [
+    7.2,
+    25.336,
+    7.299
+   ],
+   "subset": "japanese",
+   "signatureNote": "themed signature japanese_celestial (worker 21, parametric): NO Anim parts on purpose, the effect plays on the whole model"
+  }
+ },
+ "copy": "art/export/japanese_v1/rbxmesh/*.mesh + art/export/japanese_v1/hac_japanese_palette.png into <Studio content>/HAC/japanese_v1/ (one flat folder)",
+ "order": [
+  "jp_machiya_house",
+  "jp_tea_stall",
+  "jp_bamboo_teahouse",
+  "jp_ryokan_inn",
+  "jp_lantern_shop",
+  "jp_garden_villa",
+  "jp_three_tier_pagoda",
+  "jp_blossom_castle",
+  "jp_lake_pavilion",
+  "jp_sky_pagoda"
+ ],
+ "heightBands": {
+  "Common": [
+   5.0,
+   8.0
+  ],
+  "Rare": [
+   8.5,
+   10.0
+  ],
+  "Legendary": [
+   12.0,
+   14.5
+  ],
+  "Mythic": [
+   17.0,
+   18.5
+  ],
+  "Celestial": [
+   21.0,
+   26.0
+  ]
+ }
+}

@@ -1,0 +1,717 @@
+{
+ "format": "hac-characters/1",
+ "set": "vendors_v3_premium",
+ "generator": "art/blender/hac_vendors_v3_premium.py + art/blender/hac_suburban_kit.py (read-only) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, front faces -Z (Blender +Y); origin of each character model = ground between the feet; vertices are in MODEL space (not recentred): every Part rests at the model origin, PivotOffset = pivot",
+ "mesh_id_prefix": "rbxasset://HAC/vendors_v3_premium/",
+ "texture": "rbxasset://HAC/vendors_v3_premium/hac_vendors_v3_premium_palette.png",
+ "vertex_size": 36,
+ "budget": {
+  "premium": 2100
+ },
+ "motion": "vendors_v3_premium_motion.json",
+ "maxPieces": 12,
+ "scale_rule": "no piece of this set is scaled",
+ "transparency_rule": "\"transparency\" > 0: suggested Part.Transparency (premium Dome 0.7: the glass)",
+ "palette": [
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "white",
+   "hex": "#FBF8F0",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "mouth",
+   "hex": "#B04A5A",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "cheek",
+   "hex": "#F29A8E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "gh_pale",
+   "hex": "#FBDDE8",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "gh_mid",
+   "hex": "#F3A3BF",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "gh_deep",
+   "hex": "#E26E96",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "pink_deep",
+   "hex": "#D9667F",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "cream",
+   "hex": "#FFF2DC",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "coral",
+   "hex": "#E8505B",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "navy",
+   "hex": "#3A5684",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "shoe",
+   "hex": "#7A5238",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wicker",
+   "hex": "#D2A877",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "wicker_dark",
+   "hex": "#B07A4C",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "egg_pink",
+   "hex": "#F7B3CB",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "egg_yellow",
+   "hex": "#FFD65F",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "egg_lilac",
+   "hex": "#C3AEEE",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "egg_blue",
+   "hex": "#A9D3E7",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "egg_mint",
+   "hex": "#B5E3C4",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "brass",
+   "hex": "#D4A73E",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "brass_dark",
+   "hex": "#A0782A",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "pencil",
+   "hex": "#FFC21F",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "pencil_wood",
+   "hex": "#E9C9A0",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "eraser",
+   "hex": "#F48FB1",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "pm_skin",
+   "hex": "#C98B63",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "pm_hair",
+   "hex": "#3A2A25",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "pm_purple",
+   "hex": "#5A2D82",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "pm_purple_dark",
+   "hex": "#3B1E57",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "pm_velvet",
+   "hex": "#7B3FA6",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "pm_gold",
+   "hex": "#F0C04A",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "pm_gold_dark",
+   "hex": "#C08A2E",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "pm_glass",
+   "hex": "#CFE9F4",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "pm_cheek",
+   "hex": "#D9785E",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "pm_egg",
+   "hex": "#E2A21A",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "pm_sleeve",
+   "hex": "#E4DAF0",
+   "column": 36,
+   "emissive": false
+  }
+ ],
+ "characters": {
+  "premium": {
+   "label": "Premium Eggs",
+   "order": [
+    "Body",
+    "Torso",
+    "Head",
+    "ArmR",
+    "ArmL",
+    "ForeR",
+    "ForeL",
+    "Hat",
+    "Dome",
+    "Egg"
+   ],
+   "pieces": {
+    "Body": {
+     "mesh": "vn3_premium_Body.mesh",
+     "parent": null,
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "tris": 252,
+     "verts": 552,
+     "bbox": [
+      [
+       -3.408,
+       0.0,
+       -2.388
+      ],
+      [
+       1.15,
+       3.184,
+       0.6
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "eye",
+      "pm_gold",
+      "pm_purple_dark",
+      "pm_velvet"
+     ],
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "Torso": {
+     "mesh": "vn3_premium_Torso.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      3.05,
+      0.0
+     ],
+     "tris": 256,
+     "verts": 578,
+     "bbox": [
+      [
+       -1.15,
+       2.91,
+       -0.785
+      ],
+      [
+       1.15,
+       5.218,
+       0.66
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_gold",
+      "pm_gold_dark",
+      "pm_purple",
+      "pm_purple_dark",
+      "pm_sleeve",
+      "white"
+     ],
+     "color": [
+      240,
+      192,
+      74
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "Head": {
+     "mesh": "vn3_premium_Head.mesh",
+     "parent": "Torso",
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      5.15,
+      0.0
+     ],
+     "tris": 360,
+     "verts": 657,
+     "bbox": [
+      [
+       -0.79,
+       5.15,
+       -0.75
+      ],
+      [
+       0.79,
+       6.7,
+       0.73
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "eye",
+      "mouth",
+      "pm_cheek",
+      "pm_hair",
+      "pm_skin",
+      "white"
+     ],
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ArmR": {
+     "mesh": "vn3_premium_ArmR.mesh",
+     "parent": "Torso",
+     "group": "Anim",
+     "pivot": [
+      1.65,
+      4.85,
+      0.0
+     ],
+     "tris": 32,
+     "verts": 56,
+     "bbox": [
+      [
+       1.12,
+       3.504,
+       -0.932
+      ],
+      [
+       2.18,
+       5.315,
+       0.576
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_sleeve",
+      "pm_velvet"
+     ],
+     "color": [
+      228,
+      218,
+      240
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ArmL": {
+     "mesh": "vn3_premium_ArmL.mesh",
+     "parent": "Torso",
+     "group": "Anim",
+     "pivot": [
+      -1.65,
+      4.85,
+      0.0
+     ],
+     "tris": 32,
+     "verts": 56,
+     "bbox": [
+      [
+       -2.18,
+       3.504,
+       -0.932
+      ],
+      [
+       -1.12,
+       5.315,
+       0.576
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_sleeve",
+      "pm_velvet"
+     ],
+     "color": [
+      228,
+      218,
+      240
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ForeR": {
+     "mesh": "vn3_premium_ForeR.mesh",
+     "parent": "ArmR",
+     "group": "Anim",
+     "pivot": [
+      1.65,
+      3.7374,
+      -0.4495
+     ],
+     "tris": 64,
+     "verts": 120,
+     "bbox": [
+      [
+       1.19,
+       2.91,
+       -1.771
+      ],
+      [
+       2.11,
+       4.142,
+       -0.045
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_gold",
+      "pm_sleeve",
+      "white"
+     ],
+     "color": [
+      240,
+      192,
+      74
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "ForeL": {
+     "mesh": "vn3_premium_ForeL.mesh",
+     "parent": "ArmL",
+     "group": "Anim",
+     "pivot": [
+      -1.65,
+      3.7374,
+      -0.4495
+     ],
+     "tris": 64,
+     "verts": 120,
+     "bbox": [
+      [
+       -2.11,
+       2.91,
+       -1.771
+      ],
+      [
+       -1.19,
+       4.142,
+       -0.045
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_gold",
+      "pm_sleeve",
+      "white"
+     ],
+     "color": [
+      240,
+      192,
+      74
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "Hat": {
+     "mesh": "vn3_premium_Hat.mesh",
+     "parent": "Head",
+     "group": "Anim",
+     "pivot": [
+      0.0,
+      6.42,
+      -0.05
+     ],
+     "tris": 184,
+     "verts": 324,
+     "bbox": [
+      [
+       -1.05,
+       6.42,
+       -0.91
+      ],
+      [
+       1.05,
+       7.58,
+       0.81
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_gold",
+      "pm_purple_dark",
+      "pm_velvet"
+     ],
+     "color": [
+      240,
+      192,
+      74
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    },
+    "Dome": {
+     "mesh": "vn3_premium_Dome.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      -2.82,
+      3.132,
+      -1.8
+     ],
+     "tris": 162,
+     "verts": 324,
+     "bbox": [
+      [
+       -3.269,
+       3.132,
+       -2.249
+      ],
+      [
+       -2.372,
+       4.42,
+       -1.352
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_glass",
+      "pm_gold"
+     ],
+     "color": [
+      207,
+      233,
+      244
+     ],
+     "scaled": false,
+     "transparency": 0.7
+    },
+    "Egg": {
+     "mesh": "vn3_premium_Egg.mesh",
+     "parent": "Body",
+     "group": "Anim",
+     "pivot": [
+      -2.82,
+      3.6173,
+      -1.8
+     ],
+     "tris": 180,
+     "verts": 408,
+     "bbox": [
+      [
+       -3.137,
+       3.184,
+       -2.145
+      ],
+      [
+       -2.503,
+       4.051,
+       -1.455
+      ]
+     ],
+     "emissive": false,
+     "starStage": 0,
+     "colours": [
+      "pm_egg",
+      "pm_gold_dark",
+      "pm_purple",
+      "white"
+     ],
+     "color": [
+      226,
+      162,
+      26
+     ],
+     "scaled": false,
+     "transparency": 0.0
+    }
+   },
+   "gameHeight": 6.7,
+   "stall": "egg_shop",
+   "height": 6.7,
+   "headTop": 6.7,
+   "top": 7.58,
+   "tris": 1586,
+   "clips": {
+    "idle": {
+     "carry": [
+      {
+       "piece": "Dome",
+       "by": "ForeL",
+       "t0": 2.4,
+       "t1": 3.58
+      }
+     ],
+     "busy": [
+      {
+       "piece": "ForeL",
+       "t0": 2.4,
+       "t1": 3.7
+      }
+     ]
+    },
+    "greet": {
+     "carry": [],
+     "busy": []
+    },
+    "thanks": {
+     "carry": [
+      {
+       "piece": "Hat",
+       "by": "ForeR",
+       "t0": 0.38,
+       "t1": 1.0
+      }
+     ],
+     "busy": []
+    },
+    "shrug": {
+     "carry": [],
+     "busy": []
+    },
+    "action": {
+     "carry": [
+      {
+       "piece": "Dome",
+       "by": "ForeL",
+       "t0": 0.06,
+       "t1": 1.24
+      }
+     ],
+     "busy": []
+    }
+   },
+   "bbox": [
+    [
+     -3.408,
+     0.0,
+     -2.388
+    ],
+    [
+     2.18,
+     7.58,
+     0.81
+    ]
+   ],
+   "size": [
+    5.588,
+    7.58,
+    3.198
+   ]
+  }
+ },
+ "tris": 1586
+}

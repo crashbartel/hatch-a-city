@@ -1,0 +1,241 @@
+{
+ "stats": {
+  "ww_adobe_casita": {
+   "tris": 1484,
+   "budget": 1600,
+   "parts": 4,
+   "objects": {
+    "ww_adobe_casita_Base": 880,
+    "ww_adobe_casita_stage1_lights": 60,
+    "ww_adobe_casita_stage2_extras": 336,
+    "ww_adobe_casita_stage3_resident": 208
+   },
+   "size": [
+    6.25,
+    6.1,
+    4.42
+   ],
+   "min": [
+    -2.95,
+    -2.5,
+    0.0
+   ],
+   "max": [
+    3.3,
+    3.6,
+    4.42
+   ],
+   "hmax": 11.0
+  },
+  "ww_general_store": {
+   "tris": 1488,
+   "budget": 1600,
+   "parts": 4,
+   "objects": {
+    "ww_general_store_Base": 1004,
+    "ww_general_store_stage1_lights": 60,
+    "ww_general_store_stage2_extras": 204,
+    "ww_general_store_stage3_resident": 220
+   },
+   "size": [
+    7.05,
+    6.62,
+    6.32
+   ],
+   "min": [
+    -3.5,
+    -3.1,
+    0.0
+   ],
+   "max": [
+    3.55,
+    3.53,
+    6.32
+   ],
+   "hmax": 11.0
+  },
+  "ww_pueblo_tower": {
+   "tris": 2304,
+   "budget": 2400,
+   "parts": 4,
+   "objects": {
+    "ww_pueblo_tower_Base": 1656,
+    "ww_pueblo_tower_stage1_lights": 96,
+    "ww_pueblo_tower_stage2_extras": 344,
+    "ww_pueblo_tower_stage3_resident": 208
+   },
+   "size": [
+    7.27,
+    7.0,
+    11.08
+   ],
+   "min": [
+    -3.6,
+    -3.4,
+    0.0
+   ],
+   "max": [
+    3.67,
+    3.6,
+    11.08
+   ],
+   "hmax": 15.0
+  },
+  "ww_soda_parlor": {
+   "tris": 2324,
+   "budget": 2400,
+   "parts": 4,
+   "objects": {
+    "ww_soda_parlor_Base": 1632,
+    "ww_soda_parlor_stage1_lights": 136,
+    "ww_soda_parlor_stage2_extras": 356,
+    "ww_soda_parlor_stage3_resident": 200
+   },
+   "size": [
+    7.0,
+    6.8,
+    10.18
+   ],
+   "min": [
+    -3.5,
+    -3.2,
+    0.0
+   ],
+   "max": [
+    3.5,
+    3.6,
+    10.18
+   ],
+   "hmax": 15.0
+  },
+  "ww_goldwind_mill": {
+   "tris": 2632,
+   "budget": 3200,
+   "parts": 9,
+   "objects": {
+    "ww_goldwind_mill_Base": 1540,
+    "ww_goldwind_mill_stage1_lights": 84,
+    "ww_goldwind_mill_stage2_extras": 408,
+    "ww_goldwind_mill_stage3_resident": 208,
+    "ww_goldwind_mill_anim_Hub": 56,
+    "ww_goldwind_mill_anim_Sail1": 84,
+    "ww_goldwind_mill_anim_Sail2": 84,
+    "ww_goldwind_mill_anim_Sail3": 84,
+    "ww_goldwind_mill_anim_Sail4": 84
+   },
+   "size": [
+    6.99,
+    6.99,
+    14.71
+   ],
+   "min": [
+    -3.5,
+    -3.5,
+    0.0
+   ],
+   "max": [
+    3.5,
+    3.5,
+    14.71
+   ],
+   "hmax": 19.0
+  },
+  "ww_sunset_depot": {
+   "tris": 2368,
+   "budget": 3200,
+   "parts": 10,
+   "objects": {
+    "ww_sunset_depot_Base": 1660,
+    "ww_sunset_depot_stage1_lights": 84,
+    "ww_sunset_depot_stage2_extras": 264,
+    "ww_sunset_depot_stage3_resident": 200,
+    "ww_sunset_depot_anim_HourHand": 12,
+    "ww_sunset_depot_anim_MinuteHand": 12,
+    "ww_sunset_depot_anim_Lantern1": 20,
+    "ww_sunset_depot_anim_Lantern2": 20,
+    "ww_sunset_depot_anim_Lantern3": 20,
+    "ww_sunset_depot_anim_SteamCap": 76
+   },
+   "size": [
+    7.25,
+    6.8,
+    14.77
+   ],
+   "min": [
+    -3.62,
+    -3.4,
+    0.0
+   ],
+   "max": [
+    3.62,
+    3.4,
+    14.77
+   ],
+   "hmax": 19.0
+  },
+  "ww_starfall_lodge": {
+   "tris": 3936,
+   "budget": 4200,
+   "parts": 8,
+   "objects": {
+    "ww_starfall_lodge_Base": 1440,
+    "ww_starfall_lodge_stage1_lights": 236,
+    "ww_starfall_lodge_stage2_extras": 444,
+    "ww_starfall_lodge_stage3_resident": 208,
+    "ww_starfall_lodge_anim_Tier1": 508,
+    "ww_starfall_lodge_anim_Tier2": 528,
+    "ww_starfall_lodge_anim_Tier3": 532,
+    "ww_starfall_lodge_anim_StarLantern": 40
+   },
+   "size": [
+    7.35,
+    7.2,
+    22.83
+   ],
+   "min": [
+    -3.67,
+    -3.6,
+    0.0
+   ],
+   "max": [
+    3.67,
+    3.6,
+    22.83
+   ],
+   "hmax": 27.0
+  },
+  "ww_sunstone_observatory": {
+   "tris": 3500,
+   "budget": 4200,
+   "parts": 9,
+   "objects": {
+    "ww_sunstone_observatory_Base": 2076,
+    "ww_sunstone_observatory_stage1_lights": 120,
+    "ww_sunstone_observatory_stage2_extras": 664,
+    "ww_sunstone_observatory_stage3_resident": 200,
+    "ww_sunstone_observatory_anim_Petal1": 80,
+    "ww_sunstone_observatory_anim_Petal2": 80,
+    "ww_sunstone_observatory_anim_Petal3": 80,
+    "ww_sunstone_observatory_anim_Petal4": 80,
+    "ww_sunstone_observatory_anim_Sunstone": 120
+   },
+   "size": [
+    7.14,
+    7.32,
+    19.1
+   ],
+   "min": [
+    -3.57,
+    -3.66,
+    0.0
+   ],
+   "max": [
+    3.57,
+    3.66,
+    19.1
+   ],
+   "hmax": 27.0
+  }
+ },
+ "problems": []
+}

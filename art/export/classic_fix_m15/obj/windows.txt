@@ -1,0 +1,13 @@
+cozy_cottage front 2.5 -1.45 1.95 0.525 0.575
+cozy_cottage front 2.5 1.45 1.95 0.525 0.575
+cozy_cottage attic 2.5 0.0 4.3 0.5 0.5
+cozy_cottage right 2.2 0.0 1.95 0.65 0.6
+cozy_cottage left 2.2 0.0 1.95 0.65 0.6
+cozy_cottage back 2.5 0.0 1.95 0.6 0.6
+corner_bakery front 2.3 0.75 1.7 1.35 0.85
+corner_bakery front 2.2 -1.25 4.55 0.55 0.55
+corner_bakery front 2.2 1.25 4.55 0.55 0.55
+corner_bakery right 2.7 0.0 1.7 1.45 0.85
+corner_bakery right 2.6 0.0 4.55 0.55 0.55
+corner_bakery left 2.7 0.0 1.8 0.65 0.65
+corner_bakery back 2.3 0.0 1.8 0.65 0.65

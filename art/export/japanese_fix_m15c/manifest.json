@@ -1,0 +1,620 @@
+{
+ "format": "hac-japanese-v1/1",
+ "theme": "japanese",
+ "part": "japanese",
+ "generator": "art/blender/hac_japanese_v1.py + art/blender/hac_suburban_kit.py (read-only, re-pointed) (Blender 5.2.2 LTS)",
+ "axes": "Roblox axes, studs: +Y up, building front faces -Z (Blender +Y); origin = bottom centre of the footprint; geometry is stored relative to the building origin (not recentred); World turns the model 180 degrees at clone time so the front faces the porch",
+ "mesh_id_prefix": "rbxasset://HAC/",
+ "texture": "rbxasset://HAC/japanese_v1/hac_japanese_palette.png",
+ "vertex_size": 36,
+ "foot": 7.4,
+ "palette": [
+  {
+   "name": "roof_slate",
+   "hex": "#5D7391",
+   "column": 0,
+   "emissive": false
+  },
+  {
+   "name": "roof_slate_dark",
+   "hex": "#455672",
+   "column": 1,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal",
+   "hex": "#51555F",
+   "column": 2,
+   "emissive": false
+  },
+  {
+   "name": "roof_charcoal_dark",
+   "hex": "#3A3D45",
+   "column": 3,
+   "emissive": false
+  },
+  {
+   "name": "siding_cream",
+   "hex": "#F3E4C4",
+   "column": 4,
+   "emissive": false
+  },
+  {
+   "name": "siding_sage",
+   "hex": "#AFC49E",
+   "column": 5,
+   "emissive": false
+  },
+  {
+   "name": "siding_blue",
+   "hex": "#97B1CC",
+   "column": 6,
+   "emissive": false
+  },
+  {
+   "name": "siding_grey",
+   "hex": "#C2B6A6",
+   "column": 7,
+   "emissive": false
+  },
+  {
+   "name": "shingle_honey",
+   "hex": "#D2A877",
+   "column": 8,
+   "emissive": false
+  },
+  {
+   "name": "trim_white",
+   "hex": "#FBF8F0",
+   "column": 9,
+   "emissive": false
+  },
+  {
+   "name": "stone_light",
+   "hex": "#CFC5B4",
+   "column": 10,
+   "emissive": false
+  },
+  {
+   "name": "stone_dark",
+   "hex": "#978B7C",
+   "column": 11,
+   "emissive": false
+  },
+  {
+   "name": "brick",
+   "hex": "#B9654B",
+   "column": 12,
+   "emissive": false
+  },
+  {
+   "name": "porch_wood",
+   "hex": "#BE8758",
+   "column": 13,
+   "emissive": false
+  },
+  {
+   "name": "wood_dark",
+   "hex": "#7A5238",
+   "column": 14,
+   "emissive": false
+  },
+  {
+   "name": "door_red",
+   "hex": "#C9483E",
+   "column": 15,
+   "emissive": false
+  },
+  {
+   "name": "door_teal",
+   "hex": "#3F8F8B",
+   "column": 16,
+   "emissive": false
+  },
+  {
+   "name": "door_navy",
+   "hex": "#3A5684",
+   "column": 17,
+   "emissive": false
+  },
+  {
+   "name": "shutter_green",
+   "hex": "#50805C",
+   "column": 18,
+   "emissive": false
+  },
+  {
+   "name": "shutter_navy",
+   "hex": "#3E5276",
+   "column": 19,
+   "emissive": false
+  },
+  {
+   "name": "glass_dark",
+   "hex": "#3E5876",
+   "column": 20,
+   "emissive": false
+  },
+  {
+   "name": "glass_light",
+   "hex": "#A9D3E7",
+   "column": 21,
+   "emissive": false
+  },
+  {
+   "name": "lawn",
+   "hex": "#8DC765",
+   "column": 22,
+   "emissive": false
+  },
+  {
+   "name": "hedge",
+   "hex": "#56A24A",
+   "column": 23,
+   "emissive": false
+  },
+  {
+   "name": "leaf_dark",
+   "hex": "#3D7D39",
+   "column": 24,
+   "emissive": false
+  },
+  {
+   "name": "maple",
+   "hex": "#E9783D",
+   "column": 25,
+   "emissive": false
+  },
+  {
+   "name": "maple_dark",
+   "hex": "#C35B2F",
+   "column": 26,
+   "emissive": false
+  },
+  {
+   "name": "flower_pink",
+   "hex": "#F592B3",
+   "column": 27,
+   "emissive": false
+  },
+  {
+   "name": "flower_yellow",
+   "hex": "#FFD65F",
+   "column": 28,
+   "emissive": false
+  },
+  {
+   "name": "flower_lilac",
+   "hex": "#B89DEA",
+   "column": 29,
+   "emissive": false
+  },
+  {
+   "name": "path_stone",
+   "hex": "#D8CDBA",
+   "column": 30,
+   "emissive": false
+  },
+  {
+   "name": "concrete",
+   "hex": "#C9C3B8",
+   "column": 31,
+   "emissive": false
+  },
+  {
+   "name": "metal",
+   "hex": "#4C505B",
+   "column": 32,
+   "emissive": false
+  },
+  {
+   "name": "skin",
+   "hex": "#FFC9A0",
+   "column": 33,
+   "emissive": false
+  },
+  {
+   "name": "hair",
+   "hex": "#6E4428",
+   "column": 34,
+   "emissive": false
+  },
+  {
+   "name": "shirt",
+   "hex": "#5C90D8",
+   "column": 35,
+   "emissive": false
+  },
+  {
+   "name": "eye",
+   "hex": "#2A2230",
+   "column": 36,
+   "emissive": false
+  },
+  {
+   "name": "lit",
+   "hex": "#FFC85E",
+   "column": 37,
+   "emissive": true
+  },
+  {
+   "name": "lit_warm",
+   "hex": "#FFAA4A",
+   "column": 38,
+   "emissive": true
+  },
+  {
+   "name": "tile_slate",
+   "hex": "#56657C",
+   "column": 39,
+   "emissive": false
+  },
+  {
+   "name": "tile_dark",
+   "hex": "#3B4456",
+   "column": 40,
+   "emissive": false
+  },
+  {
+   "name": "vermilion",
+   "hex": "#D8462F",
+   "column": 41,
+   "emissive": false
+  },
+  {
+   "name": "vermilion_dark",
+   "hex": "#A8331F",
+   "column": 42,
+   "emissive": false
+  },
+  {
+   "name": "plaster",
+   "hex": "#F7F1E3",
+   "column": 43,
+   "emissive": false
+  },
+  {
+   "name": "wood_natural",
+   "hex": "#C99A66",
+   "column": 44,
+   "emissive": false
+  },
+  {
+   "name": "wood_deep",
+   "hex": "#5E4130",
+   "column": 45,
+   "emissive": false
+  },
+  {
+   "name": "gold",
+   "hex": "#EDBB45",
+   "column": 46,
+   "emissive": false
+  },
+  {
+   "name": "gold_dark",
+   "hex": "#C08F2C",
+   "column": 47,
+   "emissive": false
+  },
+  {
+   "name": "lantern_stone",
+   "hex": "#B9B4A8",
+   "column": 48,
+   "emissive": false
+  },
+  {
+   "name": "lantern_stone_dk",
+   "hex": "#8E897F",
+   "column": 49,
+   "emissive": false
+  },
+  {
+   "name": "gravel",
+   "hex": "#E6DFCD",
+   "column": 50,
+   "emissive": false
+  },
+  {
+   "name": "moss",
+   "hex": "#7DAA55",
+   "column": 51,
+   "emissive": false
+  },
+  {
+   "name": "pine",
+   "hex": "#3F7A4A",
+   "column": 52,
+   "emissive": false
+  },
+  {
+   "name": "blossom",
+   "hex": "#F6B3C8",
+   "column": 53,
+   "emissive": false
+  },
+  {
+   "name": "blossom_light",
+   "hex": "#FCD6E2",
+   "column": 54,
+   "emissive": false
+  },
+  {
+   "name": "blossom_deep",
+   "hex": "#E48AA8",
+   "column": 55,
+   "emissive": false
+  },
+  {
+   "name": "bamboo",
+   "hex": "#9DC25B",
+   "column": 56,
+   "emissive": false
+  },
+  {
+   "name": "bamboo_dark",
+   "hex": "#6E9440",
+   "column": 57,
+   "emissive": false
+  },
+  {
+   "name": "water",
+   "hex": "#6DBACB",
+   "column": 58,
+   "emissive": false
+  },
+  {
+   "name": "koi",
+   "hex": "#F28A3A",
+   "column": 59,
+   "emissive": false
+  },
+  {
+   "name": "indigo",
+   "hex": "#34497A",
+   "column": 60,
+   "emissive": false
+  }
+ ],
+ "buildings": {
+  "jp_tea_stall": {
+   "name": "Tea Stall",
+   "family": "Shop",
+   "rarity": "Common",
+   "signature": null,
+   "maxHeight": 8.0,
+   "budget": 1300,
+   "objects": {
+    "jp_tea_stall_Base": {
+     "mesh": "japanese_fix_m15c/jp_tea_stall_Base_m15c.mesh",
+     "role": "Base",
+     "group": "Base",
+     "animPart": null,
+     "tris": 582,
+     "verts": 1377,
+     "bbox": [
+      [
+       -3.6,
+       0.0,
+       -3.6
+      ],
+      [
+       3.6,
+       5.357,
+       3.6
+      ]
+     ],
+     "size": [
+      7.2,
+      5.357,
+      7.2
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      237,
+      187,
+      69
+     ],
+     "colours": [
+      "gold",
+      "gravel",
+      "indigo",
+      "lantern_stone_dk",
+      "moss",
+      "plaster",
+      "tile_dark",
+      "tile_slate",
+      "vermilion",
+      "vermilion_dark",
+      "wood_deep",
+      "wood_natural"
+     ]
+    },
+    "jp_tea_stall_stage1_lights": {
+     "mesh": "japanese_v1/jp_tea_stall_stage1_lights.mesh",
+     "role": "stage1_lights",
+     "group": "stage1_lights",
+     "animPart": null,
+     "tris": 32,
+     "verts": 60,
+     "bbox": [
+      [
+       -2.75,
+       1.075,
+       -1.193
+      ],
+      [
+       0.9,
+       3.15,
+       2.34
+      ]
+     ],
+     "size": [
+      3.65,
+      2.075,
+      3.533
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": true,
+     "starStage": null,
+     "color": [
+      255,
+      200,
+      94
+     ],
+     "colours": [
+      "lit"
+     ]
+    },
+    "jp_tea_stall_stage2_extras": {
+     "mesh": "japanese_v1/jp_tea_stall_stage2_extras.mesh",
+     "role": "stage2_extras",
+     "group": "stage2_extras",
+     "animPart": null,
+     "tris": 136,
+     "verts": 292,
+     "bbox": [
+      [
+       -3.3,
+       0.076,
+       -3.315
+      ],
+      [
+       3.343,
+       2.35,
+       -1.15
+      ]
+     ],
+     "size": [
+      6.643,
+      2.274,
+      2.165
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      157,
+      194,
+      91
+     ],
+     "colours": [
+      "bamboo",
+      "bamboo_dark",
+      "lantern_stone_dk",
+      "moss",
+      "pine",
+      "vermilion",
+      "wood_natural"
+     ]
+    },
+    "jp_tea_stall_stage3_resident": {
+     "mesh": "japanese_v1/jp_tea_stall_stage3_resident.mesh",
+     "role": "stage3_resident",
+     "group": "stage3_resident",
+     "animPart": null,
+     "tris": 128,
+     "verts": 264,
+     "bbox": [
+      [
+       -1.195,
+       0.35,
+       0.205
+      ],
+      [
+       -0.45,
+       1.447,
+       0.605
+      ]
+     ],
+     "size": [
+      0.745,
+      1.097,
+      0.4
+     ],
+     "pivot": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "emissive": false,
+     "starStage": null,
+     "color": [
+      42,
+      34,
+      48
+     ],
+     "colours": [
+      "eye",
+      "hair",
+      "metal",
+      "plaster",
+      "skin",
+      "vermilion"
+     ]
+    }
+   },
+   "tris": 878,
+   "parts": 4,
+   "bbox": [
+    [
+     -3.6,
+     0.0,
+     -3.6
+    ],
+    [
+     3.6,
+     5.357,
+     3.6
+    ]
+   ],
+   "size": [
+    7.2,
+    5.357,
+    7.2
+   ],
+   "subset": "japanese"
+  }
+ },
+ "copy": "art/export/japanese_v1/rbxmesh/*.mesh + art/export/japanese_v1/hac_japanese_palette.png into <Studio content>/HAC/japanese_v1/ (one flat folder)",
+ "order": [
+  "jp_tea_stall"
+ ],
+ "heightBands": {
+  "Common": [
+   5.0,
+   8.0
+  ],
+  "Rare": [
+   8.5,
+   10.0
+  ],
+  "Legendary": [
+   12.0,
+   14.5
+  ],
+  "Mythic": [
+   17.0,
+   18.5
+  ],
+  "Celestial": [
+   21.0,
+   26.0
+  ]
+ },
+ "fix": "M15 Part B FK6 (_m15c): hac_japanese_v1.b_tea_stall: the two corner posts `base.bounds(X0, X0 + 0.2, Y0, Y1 - 0.7, ...)` and `base.bounds(X1 - 0.2, X1, Y0, Y1 - 0.7, ...)` -> `base.bounds(X0 - 0.02, X0 + 0.2, Y0 - 0.02, Y1 - 0.7, ...)` and `base.bounds(X1 - 0.2, X1 + 0.02, Y0 - 0.02, Y1 - 0.7, ...)`; only the Base mesh changed; generated by art/blender/hac_watchlist_fk6_m15.py from the lane manifest JapaneseManifest.luau"
+}
